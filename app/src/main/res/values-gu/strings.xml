@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">સેટિંગ્સ</string>
+    <string name="settings_contact_tap_email">ઇમેઇલ લખવા ટૅપ કરો</string>
+    <string name="settings_vibration">વાઇબ્રેશન</string>
+    <string name="coming_soon_copied">ઇમેઇલ કૉપિ થયો</string>
+    <string name="feedback_body">નમસ્તે! મારો પ્રતિસાદ:\n\n</string>
+    <string name="settings_about">ઍપ વિશે</string>
+    <string name="settings_section_app">ઍપ</string>
+    <string name="back">પાછળ</string>
+    <string name="cancel">રદ કરો</string>
+    <string name="settings_language">ભાષા</string>
+    <string name="language_system_default">સિસ્ટમની ભાષા</string>
+    <string name="language_more">વધુ ભાષાઓ</string>
+    <string name="language_search">શોધો</string>
+    <string name="language_search_hint">ભાષા શોધો</string>
+    <string name="language_clear_search">શોધ સાફ કરો</string>
+    <string name="language_no_results">કોઈ ભાષા મળી નથી</string>
+    <string name="about_title">ઍપ વિશે</string>
+    <string name="about_version">વર્ઝન %1$s</string>
+    <string name="about_made_by">નિર્માતા:</string>
+    <string name="about_privacy">ગોપનીયતા</string>
+    <string name="about_terms">ઉપયોગની શરતો</string>
+    <string name="about_licenses">ઓપન સોર્સ લાઇસન્સ</string>
+    <string name="about_tip_jar">ટિપ</string>
+    <string name="privacy_offline_title">ઑફલાઇન ઉપયોગ</string>
+    <string name="privacy_offline">%1$s નેટવર્ક વિના ચાલે છે. તેની પાસે ઇન્ટરનેટની પરવાનગી નથી અને તે ક્યારેય ક્યાંય કનેક્ટ થતી નથી.</string>
+    <string name="privacy_permissions_title">પરવાનગીઓ</string>
+    <string name="privacy_permissions">ઍપ કોઈ પરવાનગી માગતી નથી.</string>
+    <string name="privacy_links_title">લિંક</string>
+    <string name="privacy_links">સંપર્ક સરનામું ફક્ત તમારી ઇમેઇલ ઍપ ખોલે છે અથવા સરનામું કૉપિ કરે છે. ટિપ ફક્ત બીજા ફોનથી સ્કૅન કરવાનો કોડ બતાવે છે. ત્યાં જે થાય છે તે આ ઍપની બહાર છે.</string>
+    <string name="terms_free_title">મફત અને વૉરંટી વિના</string>
+    <string name="terms_free">%1$s મફત છે અને જેમ છે તેમ, કોઈ વૉરંટી વિના આપવામાં આવે છે. ટિપ સ્વૈચ્છિક છે અને કંઈ અનલૉક કરતી નથી.</string>
+    <string name="terms_liability_title">જવાબદારી</string>
+    <string name="terms_liability">કાયદો મંજૂરી આપે ત્યાં સુધી ડેવલપર (%1$s, %2$s) ઍપના ઉપયોગથી થતા નુકસાન માટે જવાબદાર નથી. આનાથી ગ્રાહક તરીકે તમારા કાનૂની અધિકારો પર અસર થતી નથી.</string>
+    <string name="licenses_intro">%1$s આ ઓપન સોર્સ ભાગોથી બનેલી છે:</string>
+    <string name="license_text">લાઇસન્સનો ટેક્સ્ટ: %1$s</string>
+    <string name="runtime_libraries">રનટાઇમ લાઇબ્રેરીઓ</string>
+    <string name="tip_jar_text">%1$s ગમી? %2$s પર ટિપ આપવા માટે બીજા ફોનથી કોડ સ્કૅન કરો. ટિપ સ્વૈચ્છિક છે અને કંઈ અનલૉક કરતી નથી.</string>
+    <string name="privacy_data_title">તમારો ડેટા</string>
+    <string name="privacy_data">સેટિંગ્સ ફક્ત આ જ ફોનમાં સચવાય છે અને ઍપ દૂર કરતાં ભૂંસાઈ જાય છે. કંઈ પણ એકત્ર, મોકલવામાં કે બીજા સાથે શેર કરવામાં આવતું નથી.</string>
+    <string name="about_legal">કાનૂની માહિતી</string>
+    <string name="legal_notes">%1$s એક સ્વતંત્ર ઍપ છે. તેમાં ત્રીજા પક્ષના ટ્રેડમાર્ક નથી.</string>
+</resources>

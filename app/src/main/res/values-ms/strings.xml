@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_contact_tap_email">Ketik untuk menulis e-mel</string>
+    <string name="settings_vibration">Getaran</string>
+    <string name="coming_soon_copied">E-mel disalin</string>
+    <string name="feedback_body">Hai! Maklum balas saya:\n\n</string>
+    <string name="settings_about">Perihal</string>
+    <string name="settings_section_app">Aplikasi</string>
+    <string name="back">Kembali</string>
+    <string name="cancel">Batal</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="language_system_default">Lalai sistem</string>
+    <string name="language_more">Lebih banyak bahasa</string>
+    <string name="language_search">Cari</string>
+    <string name="language_search_hint">Cari bahasa</string>
+    <string name="language_clear_search">Kosongkan carian</string>
+    <string name="language_no_results">Tiada bahasa ditemui</string>
+    <string name="about_title">Perihal</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_made_by">Dibuat oleh:</string>
+    <string name="about_privacy">Privasi</string>
+    <string name="about_terms">Terma penggunaan</string>
+    <string name="about_licenses">Lesen sumber terbuka</string>
+    <string name="about_tip_jar">Tip</string>
+    <string name="privacy_offline_title">Penggunaan luar talian</string>
+    <string name="privacy_offline">%1$s berfungsi tanpa rangkaian. Aplikasi ini tiada kebenaran internet dan tidak pernah bersambung ke mana-mana.</string>
+    <string name="privacy_permissions_title">Kebenaran</string>
+    <string name="privacy_permissions">Aplikasi ini tidak meminta sebarang kebenaran.</string>
+    <string name="privacy_links_title">Pautan</string>
+    <string name="privacy_links">Alamat hubungan hanya membuka aplikasi e-mel anda atau menyalin alamat. Tip hanya memaparkan kod untuk diimbas dengan telefon lain. Apa yang berlaku di sana adalah di luar aplikasi ini.</string>
+    <string name="terms_free_title">Percuma dan tanpa jaminan</string>
+    <string name="terms_free">%1$s adalah percuma dan disediakan seadanya, tanpa jaminan. Tip adalah sukarela dan tidak membuka apa-apa.</string>
+    <string name="terms_liability_title">Liabiliti</string>
+    <string name="terms_liability">Setakat yang dibenarkan oleh undang-undang, pembangun (%1$s, %2$s) tidak bertanggungjawab atas kerosakan akibat penggunaan aplikasi. Hak pengguna anda di sisi undang-undang tidak terjejas.</string>
+    <string name="licenses_intro">%1$s dibina dengan komponen sumber terbuka ini:</string>
+    <string name="license_text">Teks lesen: %1$s</string>
+    <string name="runtime_libraries">Pustaka masa jalan</string>
+    <string name="tip_jar_text">Suka %1$s? Imbas kod dengan telefon lain untuk memberi tip di %2$s. Tip adalah sukarela dan tidak membuka apa-apa.</string>
+    <string name="privacy_data_title">Data anda</string>
+    <string name="privacy_data">Tetapan disimpan hanya pada telefon ini dan dipadam apabila anda menyahpasang aplikasi. Tiada apa-apa yang dikumpul, dihantar atau dikongsi dengan pihak ketiga.</string>
+    <string name="about_legal">Nota undang-undang</string>
+    <string name="legal_notes">%1$s ialah aplikasi bebas. Ia tidak mengandungi tanda dagangan pihak ketiga.</string>
+</resources>

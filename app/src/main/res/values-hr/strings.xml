@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Postavke</string>
+    <string name="settings_contact_tap_email">Dodirni za pisanje e-pošte</string>
+    <string name="settings_vibration">Vibracija</string>
+    <string name="coming_soon_copied">E-pošta kopirana</string>
+    <string name="feedback_body">Bok! Moja povratna informacija:\n\n</string>
+    <string name="settings_about">O aplikaciji</string>
+    <string name="settings_section_app">Aplikacija</string>
+    <string name="back">Natrag</string>
+    <string name="cancel">Odustani</string>
+    <string name="settings_language">Jezik</string>
+    <string name="language_system_default">Jezik sustava</string>
+    <string name="language_more">Više jezika</string>
+    <string name="language_search">Pretraži</string>
+    <string name="language_search_hint">Pretraži jezike</string>
+    <string name="language_clear_search">Očisti pretraživanje</string>
+    <string name="language_no_results">Nije pronađen nijedan jezik</string>
+    <string name="about_title">O aplikaciji</string>
+    <string name="about_version">Verzija %1$s</string>
+    <string name="about_made_by">Izradio:</string>
+    <string name="about_privacy">Privatnost</string>
+    <string name="about_terms">Uvjeti korištenja</string>
+    <string name="about_licenses">Licence otvorenog koda</string>
+    <string name="about_tip_jar">Napojnica</string>
+    <string name="privacy_offline_title">Korištenje izvan mreže</string>
+    <string name="privacy_offline">%1$s radi bez mreže. Nema dopuštenje za internet i nikad se nikamo ne spaja.</string>
+    <string name="privacy_permissions_title">Dopuštenja</string>
+    <string name="privacy_permissions">Aplikacija ne traži nikakva dopuštenja.</string>
+    <string name="privacy_links_title">Poveznice</string>
+    <string name="privacy_links">Kontaktna adresa samo otvara tvoju aplikaciju za e-poštu ili kopira adresu. Napojnica samo prikazuje kôd za skeniranje drugim telefonom. Ono što se ondje događa izvan je ove aplikacije.</string>
+    <string name="terms_free_title">Besplatno i bez jamstva</string>
+    <string name="terms_free">%1$s je besplatan i nudi se takav kakav jest, bez jamstava. Napojnice su dobrovoljne i ništa ne otključavaju.</string>
+    <string name="terms_liability_title">Odgovornost</string>
+    <string name="terms_liability">U mjeri dopuštenoj zakonom razvojni programer (%1$s, %2$s) nije odgovoran za štetu nastalu korištenjem aplikacije. To ne utječe na tvoja zakonska potrošačka prava.</string>
+    <string name="licenses_intro">%1$s je izrađen s ovim dijelovima otvorenog koda:</string>
+    <string name="license_text">Tekst licence: %1$s</string>
+    <string name="runtime_libraries">Biblioteke za izvođenje</string>
+    <string name="tip_jar_text">Sviđa ti se %1$s? Skeniraj kôd drugim telefonom i ostavi napojnicu na %2$sju. Napojnice su dobrovoljne i ništa ne otključavaju.</string>
+    <string name="privacy_data_title">Tvoji podaci</string>
+    <string name="privacy_data">Postavke se spremaju samo na ovom telefonu i brišu se kad deinstaliraš aplikaciju. Ništa se ne prikuplja, ne šalje niti dijeli s trećim stranama.</string>
+    <string name="about_legal">Pravne napomene</string>
+    <string name="legal_notes">%1$s je neovisna aplikacija. Ne sadrži tuđe zaštitne znakove.</string>
+</resources>

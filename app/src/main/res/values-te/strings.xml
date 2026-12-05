@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="settings_contact_tap_email">ఇమెయిల్ రాయడానికి నొక్కండి</string>
+    <string name="settings_vibration">వైబ్రేషన్</string>
+    <string name="coming_soon_copied">ఇమెయిల్ కాపీ అయింది</string>
+    <string name="feedback_body">నమస్కారం! నా అభిప్రాయం:\n\n</string>
+    <string name="settings_about">యాప్ గురించి</string>
+    <string name="settings_section_app">యాప్</string>
+    <string name="back">వెనుకకు</string>
+    <string name="cancel">రద్దు చేయి</string>
+    <string name="settings_language">భాష</string>
+    <string name="language_system_default">సిస్టమ్ భాష</string>
+    <string name="language_more">మరిన్ని భాషలు</string>
+    <string name="language_search">శోధించండి</string>
+    <string name="language_search_hint">భాషను శోధించండి</string>
+    <string name="language_clear_search">శోధనను క్లియర్ చేయండి</string>
+    <string name="language_no_results">భాషలు ఏవీ కనిపించలేదు</string>
+    <string name="about_title">యాప్ గురించి</string>
+    <string name="about_version">వెర్షన్ %1$s</string>
+    <string name="about_made_by">రూపొందించినవారు:</string>
+    <string name="about_privacy">గోప్యత</string>
+    <string name="about_terms">వినియోగ నిబంధనలు</string>
+    <string name="about_licenses">ఓపెన్ సోర్స్ లైసెన్స్‌లు</string>
+    <string name="about_tip_jar">టిప్</string>
+    <string name="privacy_offline_title">ఆఫ్‌లైన్ వినియోగం</string>
+    <string name="privacy_offline">%1$s నెట్‌వర్క్ లేకుండా పనిచేస్తుంది. దీనికి ఇంటర్నెట్ అనుమతి లేదు, ఇది ఎప్పుడూ ఎక్కడికీ కనెక్ట్ అవ్వదు.</string>
+    <string name="privacy_permissions_title">అనుమతులు</string>
+    <string name="privacy_permissions">యాప్ ఎలాంటి అనుమతులూ అడగదు.</string>
+    <string name="privacy_links_title">లింక్‌లు</string>
+    <string name="privacy_links">సంప్రదింపు చిరునామా మీ ఇమెయిల్ యాప్‌ను తెరుస్తుంది లేదా చిరునామాను కాపీ చేస్తుంది, అంతే. టిప్ వేరే ఫోన్‌తో స్కాన్ చేయడానికి ఒక కోడ్‌ను మాత్రమే చూపుతుంది. అక్కడ జరిగేది ఈ యాప్‌కు వెలుపల ఉంటుంది.</string>
+    <string name="terms_free_title">ఉచితం, వారంటీ లేదు</string>
+    <string name="terms_free">%1$s ఉచితం, ఉన్నది ఉన్నట్లుగా వారంటీ లేకుండా అందించబడుతుంది. టిప్‌లు స్వచ్ఛందం, ఏదీ అన్‌లాక్ చేయవు.</string>
+    <string name="terms_liability_title">బాధ్యత</string>
+    <string name="terms_liability">చట్టం అనుమతించిన మేరకు, యాప్ వినియోగం వల్ల కలిగే నష్టానికి డెవలపర్ (%1$s, %2$s) బాధ్యులు కారు. దీని వల్ల వినియోగదారుగా మీ చట్టపరమైన హక్కులు ప్రభావితం కావు.</string>
+    <string name="licenses_intro">%1$s ఈ ఓపెన్ సోర్స్ భాగాలతో రూపొందింది:</string>
+    <string name="license_text">లైసెన్స్ పాఠం: %1$s</string>
+    <string name="runtime_libraries">రన్‌టైమ్ లైబ్రరీలు</string>
+    <string name="tip_jar_text">%1$s నచ్చిందా? %2$sలో టిప్ ఇవ్వడానికి వేరే ఫోన్‌తో కోడ్‌ను స్కాన్ చేయండి. టిప్‌లు స్వచ్ఛందం, ఏదీ అన్‌లాక్ చేయవు.</string>
+    <string name="privacy_data_title">మీ డేటా</string>
+    <string name="privacy_data">సెట్టింగ్‌లు ఈ ఫోన్‌లో మాత్రమే సేవ్ అవుతాయి, యాప్‌ను తీసివేసినప్పుడు తొలగిపోతాయి. ఏదీ సేకరించబడదు, పంపబడదు లేదా ఇతరులతో షేర్ చేయబడదు.</string>
+    <string name="about_legal">చట్టపరమైన సమాచారం</string>
+    <string name="legal_notes">%1$s ఒక స్వతంత్ర యాప్. ఇందులో మూడవ పక్ష ట్రేడ్‌మార్క్‌లు లేవు.</string>
+</resources>

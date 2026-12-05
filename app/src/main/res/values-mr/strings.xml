@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_contact_tap_email">ईमेल लिहिण्यासाठी टॅप करा</string>
+    <string name="settings_vibration">व्हायब्रेशन</string>
+    <string name="coming_soon_copied">ईमेल कॉपी झाला</string>
+    <string name="feedback_body">नमस्कार! माझा अभिप्राय:\n\n</string>
+    <string name="settings_about">ॲपबद्दल</string>
+    <string name="settings_section_app">अ‍ॅप</string>
+    <string name="back">मागे</string>
+    <string name="cancel">रद्द करा</string>
+    <string name="settings_language">भाषा</string>
+    <string name="language_system_default">सिस्टमची भाषा</string>
+    <string name="language_more">आणखी भाषा</string>
+    <string name="language_search">शोधा</string>
+    <string name="language_search_hint">भाषा शोधा</string>
+    <string name="language_clear_search">शोध साफ करा</string>
+    <string name="language_no_results">कोणतीही भाषा सापडली नाही</string>
+    <string name="about_title">ॲपबद्दल</string>
+    <string name="about_version">आवृत्ती %1$s</string>
+    <string name="about_made_by">निर्माते:</string>
+    <string name="about_privacy">गोपनीयता</string>
+    <string name="about_terms">वापराच्या अटी</string>
+    <string name="about_licenses">ओपन सोर्स परवाने</string>
+    <string name="about_tip_jar">टिप</string>
+    <string name="privacy_offline_title">ऑफलाइन वापर</string>
+    <string name="privacy_offline">%1$s नेटवर्कशिवाय चालते. त्याला इंटरनेटची परवानगी नाही आणि ते कधीही कुठेही कनेक्ट होत नाही.</string>
+    <string name="privacy_permissions_title">परवानग्या</string>
+    <string name="privacy_permissions">ॲप कोणतीही परवानगी मागत नाही.</string>
+    <string name="privacy_links_title">लिंक</string>
+    <string name="privacy_links">संपर्क पत्ता फक्त तुमचे ईमेल ॲप उघडतो किंवा पत्ता कॉपी करतो. टिप फक्त दुसऱ्या फोनने स्कॅन करण्यासाठी कोड दाखवते. तिथे जे घडते ते या ॲपच्या बाहेर आहे.</string>
+    <string name="terms_free_title">मोफत आणि वॉरंटीशिवाय</string>
+    <string name="terms_free">%1$s मोफत आहे आणि जसे आहे तसे, कोणत्याही वॉरंटीशिवाय दिले जाते. टिप ऐच्छिक आहे आणि काहीही अनलॉक करत नाही.</string>
+    <string name="terms_liability_title">उत्तरदायित्व</string>
+    <string name="terms_liability">कायद्याने परवानगी दिलेल्या मर्यादेपर्यंत डेव्हलपर (%1$s, %2$s) ॲपच्या वापरामुळे झालेल्या नुकसानीस जबाबदार नाही. यामुळे ग्राहक म्हणून तुमच्या कायदेशीर हक्कांवर परिणाम होत नाही.</string>
+    <string name="licenses_intro">%1$s या ओपन सोर्स भागांनी बनले आहे:</string>
+    <string name="license_text">परवान्याचा मजकूर: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लायब्ररी</string>
+    <string name="tip_jar_text">%1$s आवडले? %2$s वर टिप देण्यासाठी दुसऱ्या फोनने कोड स्कॅन करा. टिप ऐच्छिक आहे आणि काहीही अनलॉक करत नाही.</string>
+    <string name="privacy_data_title">तुमचा डेटा</string>
+    <string name="privacy_data">सेटिंग्ज फक्त याच फोनमध्ये जतन होतात आणि ॲप काढल्यावर हटतात. काहीही गोळा, पाठवले किंवा इतरांशी शेअर केले जात नाही.</string>
+    <string name="about_legal">कायदेशीर माहिती</string>
+    <string name="legal_notes">%1$s हे स्वतंत्र ॲप आहे. त्यात तृतीय पक्षाचे ट्रेडमार्क नाहीत.</string>
+</resources>

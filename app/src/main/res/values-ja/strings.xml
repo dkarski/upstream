@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">設定</string>
+    <string name="settings_contact_tap_email">タップしてメールを書く</string>
+    <string name="settings_vibration">バイブレーション</string>
+    <string name="coming_soon_copied">メールアドレスをコピーしました</string>
+    <string name="feedback_body">こんにちは！ご意見：\n\n</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_section_app">アプリ</string>
+    <string name="back">戻る</string>
+    <string name="cancel">キャンセル</string>
+    <string name="settings_language">言語</string>
+    <string name="language_system_default">システムのデフォルト</string>
+    <string name="language_more">その他の言語</string>
+    <string name="language_search">検索</string>
+    <string name="language_search_hint">言語を検索</string>
+    <string name="language_clear_search">検索をクリア</string>
+    <string name="language_no_results">言語が見つかりません</string>
+    <string name="about_title">このアプリについて</string>
+    <string name="about_version">バージョン %1$s</string>
+    <string name="about_made_by">開発者：</string>
+    <string name="about_privacy">プライバシー</string>
+    <string name="about_terms">利用規約</string>
+    <string name="about_licenses">オープンソースライセンス</string>
+    <string name="about_tip_jar">チップ</string>
+    <string name="privacy_offline_title">オフラインで利用</string>
+    <string name="privacy_offline">%1$s はネットワークなしで動作します。インターネットの権限はなく、どこにも接続しません。</string>
+    <string name="privacy_permissions_title">権限</string>
+    <string name="privacy_permissions">このアプリは権限を要求しません。</string>
+    <string name="privacy_links_title">リンク</string>
+    <string name="privacy_links">連絡先アドレスはメールアプリを開くか、アドレスをコピーするだけです。チップは別のスマートフォンで読み取るコードを表示するだけです。その先で起きることはこのアプリの範囲外です。</string>
+    <string name="terms_free_title">無料・無保証</string>
+    <string name="terms_free">%1$s は無料で、現状のまま無保証で提供されます。チップは任意で、何も解除されません。</string>
+    <string name="terms_liability_title">責任</string>
+    <string name="terms_liability">法律で認められる範囲で、開発者（%1$s、%2$s）はアプリの使用により生じた損害について責任を負いません。消費者としての法的権利には影響しません。</string>
+    <string name="licenses_intro">%1$s は次のオープンソースコンポーネントを使用しています：</string>
+    <string name="license_text">ライセンス全文：%1$s</string>
+    <string name="runtime_libraries">ランタイムライブラリ</string>
+    <string name="tip_jar_text">%1$s を気に入りましたか？別のスマートフォンでコードを読み取ると、%2$s でチップを送れます。チップは任意で、何も解除されません。</string>
+    <string name="privacy_data_title">あなたのデータ</string>
+    <string name="privacy_data">設定はこのスマートフォンにのみ保存され、アプリをアンインストールすると削除されます。収集、送信、第三者との共有は一切ありません。</string>
+    <string name="about_legal">法的情報</string>
+    <string name="legal_notes">%1$s は独立したアプリです。第三者の商標は含みません。</string>
+</resources>

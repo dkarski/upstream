@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Поставки</string>
+    <string name="settings_contact_tap_email">Допрете за да напишете е-пошта</string>
+    <string name="settings_vibration">Вибрации</string>
+    <string name="coming_soon_copied">Е-поштата е копирана</string>
+    <string name="feedback_body">Здраво! Мојата повратна информација:\n\n</string>
+    <string name="settings_about">За апликацијата</string>
+    <string name="settings_section_app">Апликација</string>
+    <string name="back">Назад</string>
+    <string name="cancel">Откажи</string>
+    <string name="settings_language">Јазик</string>
+    <string name="language_system_default">Јазик на системот</string>
+    <string name="language_more">Повеќе јазици</string>
+    <string name="language_search">Пребарај</string>
+    <string name="language_search_hint">Пребарај јазик</string>
+    <string name="language_clear_search">Исчисти пребарување</string>
+    <string name="language_no_results">Не се пронајдени јазици</string>
+    <string name="about_title">За апликацијата</string>
+    <string name="about_version">Верзија %1$s</string>
+    <string name="about_made_by">Автор:</string>
+    <string name="about_privacy">Приватност</string>
+    <string name="about_terms">Услови за користење</string>
+    <string name="about_licenses">Лиценци со отворен код</string>
+    <string name="about_tip_jar">Бакшиш</string>
+    <string name="privacy_offline_title">Користење без мрежа</string>
+    <string name="privacy_offline">%1$s работи без мрежа. Нема дозвола за интернет и никогаш не се поврзува никаде.</string>
+    <string name="privacy_permissions_title">Дозволи</string>
+    <string name="privacy_permissions">Апликацијата не бара никакви дозволи.</string>
+    <string name="privacy_links_title">Врски</string>
+    <string name="privacy_links">Адресата за контакт само ја отвора вашата апликација за е-пошта или ја копира адресата. Бакшишот само прикажува код за скенирање со друг телефон. Она што се случува таму е надвор од оваа апликација.</string>
+    <string name="terms_free_title">Бесплатно и без гаранција</string>
+    <string name="terms_free">%1$s е бесплатна и се нуди таква каква што е, без гаранции. Бакшишите се доброволни и не отклучуваат ништо.</string>
+    <string name="terms_liability_title">Одговорност</string>
+    <string name="terms_liability">Во мера дозволена со закон, развивачот (%1$s, %2$s) не одговара за штета од користењето на апликацијата. Ова не влијае на вашите законски права како потрошувач.</string>
+    <string name="licenses_intro">%1$s е изработена со овие делови со отворен код:</string>
+    <string name="license_text">Текст на лиценцата: %1$s</string>
+    <string name="runtime_libraries">Библиотеки за извршување</string>
+    <string name="tip_jar_text">Ви се допаѓа %1$s? Скенирајте го кодот со друг телефон за да оставите бакшиш на %2$s. Бакшишите се доброволни и не отклучуваат ништо.</string>
+    <string name="privacy_data_title">Вашите податоци</string>
+    <string name="privacy_data">Поставките се зачувуваат само на овој телефон и се бришат кога ќе ја деинсталирате апликацијата. Ништо не се собира, испраќа или споделува со трети страни.</string>
+    <string name="about_legal">Правни информации</string>
+    <string name="legal_notes">%1$s е независна апликација. Не содржи заштитни знаци на трети страни.</string>
+</resources>

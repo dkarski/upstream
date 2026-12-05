@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_contact_tap_email">ईमेल लिखने के लिए टैप करें</string>
+    <string name="settings_vibration">वाइब्रेशन</string>
+    <string name="coming_soon_copied">ईमेल कॉपी हो गया</string>
+    <string name="feedback_body">नमस्ते! मेरा सुझाव:\n\n</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_section_app">ऐप</string>
+    <string name="back">वापस</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="settings_language">भाषा</string>
+    <string name="language_system_default">सिस्टम की भाषा</string>
+    <string name="language_more">और भाषाएँ</string>
+    <string name="language_search">खोजें</string>
+    <string name="language_search_hint">भाषा खोजें</string>
+    <string name="language_clear_search">खोज साफ़ करें</string>
+    <string name="language_no_results">कोई भाषा नहीं मिली</string>
+    <string name="about_title">ऐप के बारे में</string>
+    <string name="about_version">वर्शन %1$s</string>
+    <string name="about_made_by">निर्माता:</string>
+    <string name="about_privacy">निजता</string>
+    <string name="about_terms">उपयोग की शर्तें</string>
+    <string name="about_licenses">ओपन सोर्स लाइसेंस</string>
+    <string name="about_tip_jar">टिप</string>
+    <string name="privacy_offline_title">ऑफ़लाइन उपयोग</string>
+    <string name="privacy_offline">%1$s बिना नेटवर्क के काम करता है। इसके पास इंटरनेट की अनुमति नहीं है और यह कभी कहीं कनेक्ट नहीं होता।</string>
+    <string name="privacy_permissions_title">अनुमतियाँ</string>
+    <string name="privacy_permissions">ऐप कोई अनुमति नहीं माँगता।</string>
+    <string name="privacy_links_title">लिंक</string>
+    <string name="privacy_links">संपर्क पता सिर्फ़ आपका ईमेल ऐप खोलता है या पता कॉपी करता है। टिप सिर्फ़ एक कोड दिखाता है जिसे दूसरे फ़ोन से स्कैन करना है। वहाँ जो होता है, वह इस ऐप से बाहर है।</string>
+    <string name="terms_free_title">मुफ़्त और बिना वारंटी</string>
+    <string name="terms_free">%1$s मुफ़्त है और जैसा है वैसा, बिना किसी वारंटी के दिया जाता है। टिप स्वैच्छिक है और कुछ भी अनलॉक नहीं करती।</string>
+    <string name="terms_liability_title">दायित्व</string>
+    <string name="terms_liability">कानून द्वारा अनुमत सीमा तक डेवलपर (%1$s, %2$s) ऐप के उपयोग से हुए नुकसान के लिए ज़िम्मेदार नहीं है। इससे उपभोक्ता के रूप में आपके कानूनी अधिकार प्रभावित नहीं होते।</string>
+    <string name="licenses_intro">%1$s इन ओपन सोर्स हिस्सों से बना है:</string>
+    <string name="license_text">लाइसेंस का पाठ: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लाइब्रेरी</string>
+    <string name="tip_jar_text">%1$s पसंद आया? %2$s पर टिप देने के लिए कोड को दूसरे फ़ोन से स्कैन करें। टिप स्वैच्छिक है और कुछ भी अनलॉक नहीं करती।</string>
+    <string name="privacy_data_title">आपका डेटा</string>
+    <string name="privacy_data">सेटिंग्स सिर्फ़ इसी फ़ोन में सहेजी जाती हैं और ऐप हटाने पर मिट जाती हैं। कुछ भी इकट्ठा, भेजा या किसी और से साझा नहीं किया जाता।</string>
+    <string name="about_legal">कानूनी जानकारी</string>
+    <string name="legal_notes">%1$s एक स्वतंत्र ऐप है। इसमें किसी तीसरे पक्ष के ट्रेडमार्क नहीं हैं।</string>
+</resources>

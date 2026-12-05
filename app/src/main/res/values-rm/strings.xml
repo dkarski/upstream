@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Parameters</string>
+    <string name="settings_contact_tap_email">Tutgar per scriver in e-mail</string>
+    <string name="settings_vibration">Vibraziun</string>
+    <string name="coming_soon_copied">E-mail copià</string>
+    <string name="feedback_body">Allegra! Mes resun:\n\n</string>
+    <string name="settings_about">Davart</string>
+    <string name="settings_section_app">App</string>
+    <string name="back">Enavos</string>
+    <string name="cancel">Interrumper</string>
+    <string name="settings_language">Lingua</string>
+    <string name="language_system_default">Lingua dal sistem</string>
+    <string name="language_more">Ulteriuras linguas</string>
+    <string name="language_search">Tschertgar</string>
+    <string name="language_search_hint">Tschertgar ina lingua</string>
+    <string name="language_clear_search">Stizzar la tschertga</string>
+    <string name="language_no_results">Nagina lingua chattada</string>
+    <string name="about_title">Davart</string>
+    <string name="about_version">Versiun %1$s</string>
+    <string name="about_made_by">Fatg da:</string>
+    <string name="about_privacy">Protecziun da datas</string>
+    <string name="about_terms">Cundiziuns d\'utilisaziun</string>
+    <string name="about_licenses">Licenzas open source</string>
+    <string name="about_tip_jar">Bunamaun</string>
+    <string name="privacy_offline_title">Utilisaziun offline</string>
+    <string name="privacy_offline">%1$s funcziuna senza rait. L\'app n\'ha nagina permissiun d\'internet e na sa collia mai cun nagut.</string>
+    <string name="privacy_permissions_title">Permissiuns</string>
+    <string name="privacy_permissions">L\'app na dumonda naginas permissiuns.</string>
+    <string name="privacy_links_title">Colliaziuns</string>
+    <string name="privacy_links">L\'adressa da contact avra mo tia app dad e-mail u copiescha l\'adressa. Il bunamaun mussa mo in code per scannar cun in auter telefon. Quai che capita là è ordaifer questa app.</string>
+    <string name="terms_free_title">Gratuit e senza garanzia</string>
+    <string name="terms_free">%1$s è gratuita e vegn porschida sco ch\'ella è, senza garanzias. Ils bunamauns èn voluntaris e na deblocheschan nagut.</string>
+    <string name="terms_liability_title">Responsabladad</string>
+    <string name="terms_liability">Uschenavant che la lescha lubescha, n\'è il sviluppader (%1$s, %2$s) betg responsabel per donns causads da l\'utilisaziun da l\'app. Tes dretgs legals da consument na vegnan betg pertutgads.</string>
+    <string name="licenses_intro">%1$s è fatga cun questas parts open source:</string>
+    <string name="license_text">Text da la licenza: %1$s</string>
+    <string name="runtime_libraries">Bibliotecas da runtime</string>
+    <string name="tip_jar_text">Ta plascha %1$s? Scanna il code cun in auter telefon per laschar in bunamaun sin %2$s. Ils bunamauns èn voluntaris e na deblocheschan nagut.</string>
+    <string name="privacy_data_title">Tias datas</string>
+    <string name="privacy_data">Ils parameters vegnan memorisads mo sin quest telefon e vegnan stizzads cura che ti deinstalleschas l\'app. Nagut na vegn rimnà, tramess u partà cun terzas persunas.</string>
+    <string name="about_legal">Indicaziuns giuridicas</string>
+    <string name="legal_notes">%1$s è ina app independenta. Ella na cuntegna naginas marcas da terzas persunas.</string>
+</resources>

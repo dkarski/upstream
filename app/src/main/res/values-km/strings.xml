@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">ការកំណត់</string>
+    <string name="settings_contact_tap_email">ចុចដើម្បីសរសេរអ៊ីមែល</string>
+    <string name="settings_vibration">ការញ័រ</string>
+    <string name="coming_soon_copied">បានចម្លងអ៊ីមែល</string>
+    <string name="feedback_body">សួស្ដី! មតិយោបល់របស់ខ្ញុំ៖\n\n</string>
+    <string name="settings_about">អំពី</string>
+    <string name="settings_section_app">កម្មវិធី</string>
+    <string name="back">ថយក្រោយ</string>
+    <string name="cancel">បោះបង់</string>
+    <string name="settings_language">ភាសា</string>
+    <string name="language_system_default">ភាសាប្រព័ន្ធ</string>
+    <string name="language_more">ភាសាផ្សេងទៀត</string>
+    <string name="language_search">ស្វែងរក</string>
+    <string name="language_search_hint">ស្វែងរកភាសា</string>
+    <string name="language_clear_search">សម្អាតការស្វែងរក</string>
+    <string name="language_no_results">រកមិនឃើញភាសា</string>
+    <string name="about_title">អំពី</string>
+    <string name="about_version">កំណែ %1$s</string>
+    <string name="about_made_by">បង្កើតដោយ៖</string>
+    <string name="about_privacy">ឯកជនភាព</string>
+    <string name="about_terms">លក្ខខណ្ឌប្រើប្រាស់</string>
+    <string name="about_licenses">អាជ្ញាប័ណ្ណកូដចំហ</string>
+    <string name="about_tip_jar">ទឹកតែ</string>
+    <string name="privacy_offline_title">ប្រើក្រៅបណ្ដាញ</string>
+    <string name="privacy_offline">%1$s ដំណើរការដោយគ្មានបណ្ដាញ។ វាគ្មានសិទ្ធិប្រើអ៊ីនធឺណិត ហើយមិនដែលភ្ជាប់ទៅកន្លែងណាឡើយ។</string>
+    <string name="privacy_permissions_title">សិទ្ធិ</string>
+    <string name="privacy_permissions">កម្មវិធីមិនស្នើសុំសិទ្ធិណាមួយទេ។</string>
+    <string name="privacy_links_title">តំណ</string>
+    <string name="privacy_links">អាសយដ្ឋានទំនាក់ទំនងគ្រាន់តែបើកកម្មវិធីអ៊ីមែលរបស់អ្នក ឬចម្លងអាសយដ្ឋានប៉ុណ្ណោះ។ ទឹកតែគ្រាន់តែបង្ហាញកូដសម្រាប់ស្កេនដោយទូរសព្ទផ្សេង។ អ្វីដែលកើតឡើងនៅទីនោះគឺនៅក្រៅកម្មវិធីនេះ។</string>
+    <string name="terms_free_title">ឥតគិតថ្លៃ និងគ្មានការធានា</string>
+    <string name="terms_free">%1$s ឥតគិតថ្លៃ ហើយផ្ដល់ជូនតាមស្ថានភាពជាក់ស្ដែង ដោយគ្មានការធានា។ ទឹកតែជាការស្ម័គ្រចិត្ត ហើយមិនដោះសោអ្វីទេ។</string>
+    <string name="terms_liability_title">ការទទួលខុសត្រូវ</string>
+    <string name="terms_liability">ក្នុងកម្រិតដែលច្បាប់អនុញ្ញាត អ្នកអភិវឌ្ឍ (%1$s, %2$s) មិនទទួលខុសត្រូវចំពោះការខូចខាតដែលបណ្ដាលមកពីការប្រើកម្មវិធីទេ។ សិទ្ធិស្របច្បាប់របស់អ្នកជាអ្នកប្រើប្រាស់មិនរងផលប៉ះពាល់ឡើយ។</string>
+    <string name="licenses_intro">%1$s ត្រូវបានបង្កើតជាមួយផ្នែកកូដចំហទាំងនេះ៖</string>
+    <string name="license_text">អត្ថបទអាជ្ញាប័ណ្ណ៖ %1$s</string>
+    <string name="runtime_libraries">បណ្ណាល័យពេលដំណើរការ</string>
+    <string name="tip_jar_text">ចូលចិត្ត %1$s ទេ? ស្កេនកូដដោយទូរសព្ទផ្សេងដើម្បីផ្ដល់ទឹកតែនៅលើ %2$s។ ទឹកតែជាការស្ម័គ្រចិត្ត ហើយមិនដោះសោអ្វីទេ។</string>
+    <string name="privacy_data_title">ទិន្នន័យរបស់អ្នក</string>
+    <string name="privacy_data">ការកំណត់ត្រូវបានរក្សាទុកតែក្នុងទូរសព្ទនេះប៉ុណ្ណោះ ហើយត្រូវលុបនៅពេលអ្នកលុបកម្មវិធី។ គ្មានអ្វីត្រូវបានប្រមូល ផ្ញើ ឬចែករំលែកជាមួយភាគីទីបីឡើយ។</string>
+    <string name="about_legal">ព័ត៌មានផ្លូវច្បាប់</string>
+    <string name="legal_notes">%1$s ជាកម្មវិធីឯករាជ្យ។ វាមិនមានពាណិជ្ជសញ្ញារបស់ភាគីទីបីឡើយ។</string>
+</resources>

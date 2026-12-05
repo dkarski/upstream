@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_contact_tap_email">Нажмите, чтобы написать письмо</string>
+    <string name="settings_vibration">Вибрация</string>
+    <string name="coming_soon_copied">Адрес скопирован</string>
+    <string name="feedback_body">Здравствуйте! Мой отзыв:\n\n</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_section_app">Приложение</string>
+    <string name="back">Назад</string>
+    <string name="cancel">Отмена</string>
+    <string name="settings_language">Язык</string>
+    <string name="language_system_default">Как в системе</string>
+    <string name="language_more">Другие языки</string>
+    <string name="language_search">Поиск</string>
+    <string name="language_search_hint">Поиск языка</string>
+    <string name="language_clear_search">Очистить поиск</string>
+    <string name="language_no_results">Языки не найдены</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_made_by">Автор:</string>
+    <string name="about_privacy">Конфиденциальность</string>
+    <string name="about_terms">Условия использования</string>
+    <string name="about_licenses">Лицензии открытого ПО</string>
+    <string name="about_tip_jar">Чаевые</string>
+    <string name="privacy_offline_title">Работа без сети</string>
+    <string name="privacy_offline">%1$s работает без сети. У приложения нет доступа к интернету, и оно никуда не подключается.</string>
+    <string name="privacy_permissions_title">Разрешения</string>
+    <string name="privacy_permissions">Приложение не запрашивает разрешений.</string>
+    <string name="privacy_links_title">Ссылки</string>
+    <string name="privacy_links">Контактный адрес только открывает ваше почтовое приложение или копирует адрес. Чаевые только показывают код для сканирования другим телефоном. Всё, что происходит дальше, — за пределами этого приложения.</string>
+    <string name="terms_free_title">Бесплатно и без гарантий</string>
+    <string name="terms_free">%1$s бесплатно и предоставляется «как есть», без гарантий. Чаевые добровольны и ничего не открывают.</string>
+    <string name="terms_liability_title">Ответственность</string>
+    <string name="terms_liability">В пределах, допустимых законом, разработчик (%1$s, %2$s) не несёт ответственности за ущерб от использования приложения. Ваши законные права потребителя при этом не затрагиваются.</string>
+    <string name="licenses_intro">%1$s создано с использованием этих компонентов открытого ПО:</string>
+    <string name="license_text">Текст лицензии: %1$s</string>
+    <string name="runtime_libraries">Библиотеки среды выполнения</string>
+    <string name="tip_jar_text">Нравится %1$s? Отсканируйте код другим телефоном, чтобы оставить чаевые на %2$s. Чаевые добровольны и ничего не открывают.</string>
+    <string name="privacy_data_title">Ваши данные</string>
+    <string name="privacy_data">Настройки хранятся только на этом телефоне и удаляются вместе с приложением. Ничего не собирается, не отправляется и не передаётся третьим лицам.</string>
+    <string name="about_legal">Правовая информация</string>
+    <string name="legal_notes">%1$s — независимое приложение. Оно не содержит товарных знаков третьих лиц.</string>
+</resources>

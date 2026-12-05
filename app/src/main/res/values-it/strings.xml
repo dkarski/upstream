@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_contact_tap_email">Tocca per scrivere un\'email</string>
+    <string name="settings_vibration">Vibrazione</string>
+    <string name="coming_soon_copied">Email copiata</string>
+    <string name="feedback_body">Ciao! Il mio feedback:\n\n</string>
+    <string name="settings_about">Informazioni</string>
+    <string name="settings_section_app">App</string>
+    <string name="back">Indietro</string>
+    <string name="cancel">Annulla</string>
+    <string name="settings_language">Lingua</string>
+    <string name="language_system_default">Lingua di sistema</string>
+    <string name="language_more">Altre lingue</string>
+    <string name="language_search">Cerca</string>
+    <string name="language_search_hint">Cerca lingua</string>
+    <string name="language_clear_search">Cancella ricerca</string>
+    <string name="language_no_results">Nessuna lingua trovata</string>
+    <string name="about_title">Informazioni</string>
+    <string name="about_version">Versione %1$s</string>
+    <string name="about_made_by">Creata da:</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_terms">Condizioni d\'uso</string>
+    <string name="about_licenses">Licenze open source</string>
+    <string name="about_tip_jar">Mancia</string>
+    <string name="privacy_offline_title">Uso offline</string>
+    <string name="privacy_offline">%1$s funziona senza rete. Non ha il permesso di accedere a internet e non si connette mai a nulla.</string>
+    <string name="privacy_permissions_title">Permessi</string>
+    <string name="privacy_permissions">L\'app non richiede alcun permesso.</string>
+    <string name="privacy_links_title">Link</string>
+    <string name="privacy_links">L\'indirizzo di contatto apre solo la tua app email o copia l\'indirizzo. La mancia mostra solo un codice da scansionare con un altro telefono. Ciò che accade lì è al di fuori di questa app.</string>
+    <string name="terms_free_title">Gratuita e senza garanzia</string>
+    <string name="terms_free">%1$s è gratuita e fornita così com\'è, senza garanzie. Le mance sono volontarie e non sbloccano nulla.</string>
+    <string name="terms_liability_title">Responsabilità</string>
+    <string name="terms_liability">Nei limiti consentiti dalla legge, lo sviluppatore (%1$s, %2$s) non è responsabile dei danni derivanti dall\'uso dell\'app. I tuoi diritti di consumatore previsti dalla legge non sono pregiudicati.</string>
+    <string name="licenses_intro">%1$s è realizzata con questi componenti open source:</string>
+    <string name="license_text">Testo della licenza: %1$s</string>
+    <string name="runtime_libraries">Librerie di runtime</string>
+    <string name="tip_jar_text">Ti piace %1$s? Scansiona il codice con un altro telefono per lasciare una mancia su %2$s. Le mance sono volontarie e non sbloccano nulla.</string>
+    <string name="privacy_data_title">I tuoi dati</string>
+    <string name="privacy_data">Le impostazioni sono salvate solo su questo telefono e vengono eliminate quando disinstalli l\'app. Nulla viene raccolto, inviato o condiviso con terzi.</string>
+    <string name="about_legal">Note legali</string>
+    <string name="legal_notes">%1$s è un\'app indipendente. Non contiene marchi di terzi.</string>
+</resources>

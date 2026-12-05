@@ -1,0 +1,24 @@
+Upstream
+Copyright 2026 Daniel Karski.
+The source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Not covered by that licence:
+- the puzzle data in app/src/main/assets/levels.txt (docs/levels/SOURCE.md);
+- the name "Upstream" and the app icon;
+- the illustrations of the game and of "The Real River";
+- the texts of "The Real River" (inspiration_strings.xml in every language).
+The name, icon, illustrations and texts are reserved by their author.
+
+Built from the Kompakt App Template, Copyright 2026 Daniel Karski, Apache License, Version 2.0.
+Puzzle data: 120 levels selected from the database of Michael Fogleman (michaelfogleman.com/rush).
+
+Includes application shell components adapted from LifePoints and Unfurling,
+Copyright 2026 Daniel Karski, Apache License, Version 2.0.
+Modifications: generalized app configuration, domain slots, navigation and localized
+resources; added local support QR encoding and template initialization checks.
+
+Third-party library and font attributions and license texts are available
+in Settings > About. Third-party material retains its original license.
+
+Maps of Europe and Poland: Natural Earth (public domain); the Wisłoka river © OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright.
+Vimba engraving: Die Süsswasserfauna Deutschlands, 1909 (public domain).

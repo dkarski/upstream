@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Налады</string>
+    <string name="settings_contact_tap_email">Націсніце, каб напісаць ліст</string>
+    <string name="settings_vibration">Вібрацыя</string>
+    <string name="coming_soon_copied">Адрас скапіяваны</string>
+    <string name="feedback_body">Вітаю! Мой водгук:\n\n</string>
+    <string name="settings_about">Пра праграму</string>
+    <string name="settings_section_app">Праграма</string>
+    <string name="back">Назад</string>
+    <string name="cancel">Скасаваць</string>
+    <string name="settings_language">Мова</string>
+    <string name="language_system_default">Як у сістэме</string>
+    <string name="language_more">Іншыя мовы</string>
+    <string name="language_search">Пошук</string>
+    <string name="language_search_hint">Пошук мовы</string>
+    <string name="language_clear_search">Ачысціць пошук</string>
+    <string name="language_no_results">Моў не знойдзена</string>
+    <string name="about_title">Пра праграму</string>
+    <string name="about_version">Версія %1$s</string>
+    <string name="about_made_by">Аўтар:</string>
+    <string name="about_privacy">Прыватнасць</string>
+    <string name="about_terms">Умовы выкарыстання</string>
+    <string name="about_licenses">Ліцэнзіі адкрытага кода</string>
+    <string name="about_tip_jar">Чаявыя</string>
+    <string name="privacy_offline_title">Праца без сеткі</string>
+    <string name="privacy_offline">%1$s працуе без сеткі. Праграма не мае доступу да інтэрнэту і нікуды не падключаецца.</string>
+    <string name="privacy_permissions_title">Дазволы</string>
+    <string name="privacy_permissions">Праграма не запытвае ніякіх дазволаў.</string>
+    <string name="privacy_links_title">Спасылкі</string>
+    <string name="privacy_links">Кантактны адрас толькі адкрывае вашу паштовую праграму або капіюе адрас. Чаявыя толькі паказваюць код для сканавання іншым тэлефонам. Усё, што адбываецца далей, — за межамі гэтай праграмы.</string>
+    <string name="terms_free_title">Бясплатна і без гарантый</string>
+    <string name="terms_free">%1$s бясплатная і даецца «як ёсць», без гарантый. Чаявыя добраахвотныя і нічога не адкрываюць.</string>
+    <string name="terms_liability_title">Адказнасць</string>
+    <string name="terms_liability">У межах, дазволеных законам, распрацоўшчык (%1$s, %2$s) не адказвае за шкоду ад выкарыстання праграмы. Вашы законныя правы спажыўца пры гэтым не абмяжоўваюцца.</string>
+    <string name="licenses_intro">%1$s створана з выкарыстаннем гэтых кампанентаў адкрытага кода:</string>
+    <string name="license_text">Тэкст ліцэнзіі: %1$s</string>
+    <string name="runtime_libraries">Бібліятэкі асяроддзя выканання</string>
+    <string name="tip_jar_text">Падабаецца %1$s? Адскануйце код іншым тэлефонам, каб пакінуць чаявыя на %2$s. Чаявыя добраахвотныя і нічога не адкрываюць.</string>
+    <string name="privacy_data_title">Вашы даныя</string>
+    <string name="privacy_data">Налады захоўваюцца толькі на гэтым тэлефоне і выдаляюцца разам з праграмай. Нічога не збіраецца, не адпраўляецца і не перадаецца трэцім асобам.</string>
+    <string name="about_legal">Прававая інфармацыя</string>
+    <string name="legal_notes">%1$s — незалежная праграма. Яна не змяшчае гандлёвых марак трэціх асоб.</string>
+</resources>

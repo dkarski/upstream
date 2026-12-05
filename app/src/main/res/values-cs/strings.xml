@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_contact_tap_email">Klepnutím napíšete e-mail</string>
+    <string name="settings_vibration">Vibrace</string>
+    <string name="coming_soon_copied">E-mail zkopírován</string>
+    <string name="feedback_body">Dobrý den! Moje zpětná vazba:\n\n</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_section_app">Aplikace</string>
+    <string name="back">Zpět</string>
+    <string name="cancel">Zrušit</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="language_system_default">Jazyk systému</string>
+    <string name="language_more">Další jazyky</string>
+    <string name="language_search">Hledat</string>
+    <string name="language_search_hint">Hledat jazyk</string>
+    <string name="language_clear_search">Vymazat hledání</string>
+    <string name="language_no_results">Žádný jazyk nenalezen</string>
+    <string name="about_title">O aplikaci</string>
+    <string name="about_version">Verze %1$s</string>
+    <string name="about_made_by">Autor:</string>
+    <string name="about_privacy">Soukromí</string>
+    <string name="about_terms">Podmínky použití</string>
+    <string name="about_licenses">Licence open source</string>
+    <string name="about_tip_jar">Spropitné</string>
+    <string name="privacy_offline_title">Bez internetu</string>
+    <string name="privacy_offline">%1$s funguje bez sítě. Nemá oprávnění k internetu a nikam se nepřipojuje.</string>
+    <string name="privacy_permissions_title">Oprávnění</string>
+    <string name="privacy_permissions">Aplikace nežádá o žádná oprávnění.</string>
+    <string name="privacy_links_title">Odkazy</string>
+    <string name="privacy_links">Kontaktní adresa pouze otevře vaši e-mailovou aplikaci nebo adresu zkopíruje. Spropitné zobrazí jen kód k naskenování jiným telefonem. Co se děje dál, je mimo tuto aplikaci.</string>
+    <string name="terms_free_title">Zdarma a bez záruky</string>
+    <string name="terms_free">%1$s je zdarma a poskytuje se tak, jak je, bez záruk. Spropitné je dobrovolné a nic neodemyká.</string>
+    <string name="terms_liability_title">Odpovědnost</string>
+    <string name="terms_liability">V rozsahu povoleném zákonem vývojář (%1$s, %2$s) neodpovídá za škody způsobené používáním aplikace. Vaše zákonná práva spotřebitele tím nejsou dotčena.</string>
+    <string name="licenses_intro">%1$s využívá tyto části open source:</string>
+    <string name="license_text">Text licence: %1$s</string>
+    <string name="runtime_libraries">Běhové knihovny</string>
+    <string name="tip_jar_text">Líbí se vám %1$s? Naskenujte kód jiným telefonem a nechte spropitné na %2$s. Spropitné je dobrovolné a nic neodemyká.</string>
+    <string name="privacy_data_title">Vaše data</string>
+    <string name="privacy_data">Nastavení jsou uložena pouze v tomto telefonu a po odinstalování aplikace se smažou. Nic se neshromažďuje, neodesílá ani nesdílí s třetími stranami.</string>
+    <string name="about_legal">Právní informace</string>
+    <string name="legal_notes">%1$s je nezávislá aplikace. Neobsahuje ochranné známky třetích stran.</string>
+</resources>

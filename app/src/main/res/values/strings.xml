@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Upstream</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_contact_tap_email">Tap to write an email</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="coming_soon_copied">Email copied</string>
+    <string name="feedback_body">Hi! My feedback:\n\n</string>
+    <string name="settings_about">About</string>
+    <string name="settings_section_app">App</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_more">More languages</string>
+    <string name="language_search">Search</string>
+    <string name="language_search_hint">Search languages</string>
+    <string name="language_clear_search">Clear search</string>
+    <string name="language_no_results">No languages found</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_made_by">Made by:</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_terms">Terms of use</string>
+    <string name="about_licenses">Open source licenses</string>
+    <string name="about_tip_jar">Tip jar</string>
+    <string name="privacy_offline_title">Offline use</string>
+    <string name="privacy_offline">%1$s works without a network. It has no internet permission and never connects to anything.</string>
+    <string name="privacy_permissions_title">Permissions</string>
+    <string name="privacy_permissions">The app asks for no permissions.</string>
+    <string name="privacy_links_title">Links</string>
+    <string name="privacy_links">The contact address only opens your e-mail app or copies the address. The Tip jar only shows a code to scan with another phone. What happens there is outside this app.</string>
+    <string name="terms_free_title">Free and without warranty</string>
+    <string name="terms_free">%1$s is free and provided as is, without warranties. Tips are voluntary and unlock nothing.</string>
+    <string name="terms_liability_title">Liability</string>
+    <string name="terms_liability">To the extent permitted by law, the developer (%1$s, %2$s) is not liable for damage caused by using the app. Your statutory consumer rights are not affected.</string>
+    <string name="licenses_intro">%1$s is built with these open source parts:</string>
+    <string name="license_text">License text: %1$s</string>
+    <string name="runtime_libraries">Runtime libraries</string>
+    <string name="tip_jar_text">Enjoying %1$s? Scan the code with another phone to leave a tip on %2$s. Tips are voluntary and unlock nothing.</string>
+    <!-- Legal texts shared by apps from this starter; an app may override privacy_data / legal_notes with its own wording. -->
+    <string name="privacy_data_title">Your data</string>
+    <string name="privacy_data">Your settings are stored only on this phone and are deleted when you uninstall the app. Nothing is collected, sent anywhere or shared with third parties.</string>
+    <string name="about_legal">Legal notes</string>
+    <string name="legal_notes">%1$s is an independent app. It contains no third-party trademarks.</string>
+</resources>

@@ -1,0 +1,28 @@
+{
+  "note": "Glossary for machine translation (scripts/translate.py). 'terms' keep one translation per concept across the app; the model gets the English term, the Polish term as an anchor and the meaning. 'keep' are names and technical tokens that stay as they are in every language. 'app' is shown to the translator. 'verbatim' lists texts that are the same in every language on purpose (they are exempt from the quality warnings).",
+  "keep": [
+    "Kompakt",
+    "Mudita",
+    "Mudita Kompakt",
+    "InkApps",
+    "Mudita InkApps",
+    "E Ink",
+    "QR",
+    "A4",
+    "PDF",
+    "MuditaOS",
+    "GitHub"
+  ],
+  "terms": [],
+  "style": [
+    "Calm, plain, second person, no pressure: never congratulate, never scold, no exclamation marks unless the English has one.",
+    "Use the form that fits a button (short imperative or infinitive as the language normally does on buttons).",
+    "Keep every placeholder token such as {1}, {2} exactly; keep HTML-like tags such as <nw>...</nw> and their content order meaningful.",
+    "Keep runs of underscores (____) exactly as in the source: they are writing lines on the printed sheet."
+  ],
+  "app": {
+    "name": "My App",
+    "description": "describe the app in one line for the translator (what it is, who uses it, the screen)"
+  },
+  "verbatim": []
+}
