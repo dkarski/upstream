@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 0
+solved 1
+history oooCoDoooCoDAAoCoDooooooooooooBBBooo,oooooDoooooDAAoooDoooCoooooCooBBBCoo,ooooooooooooAAoooooooCoDoooCoDBBBCoD,ooooooooooooooooAAoooCoDoooCoDBBBCoD
+crc 80ea0a07

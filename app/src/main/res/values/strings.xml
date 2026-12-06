@@ -40,7 +40,7 @@
     <string name="tip_jar_text">Enjoying %1$s? Scan the code with another phone to leave a tip on %2$s. Tips are voluntary and unlock nothing.</string>
     <!-- Legal texts shared by apps from this starter; an app may override privacy_data / legal_notes with its own wording. -->
     <string name="privacy_data_title">Your data</string>
-    <string name="privacy_data">Your settings are stored only on this phone and are deleted when you uninstall the app. Nothing is collected, sent anywhere or shared with third parties.</string>
+    <string name="privacy_data">Your settings and game progress are stored only on this phone and are deleted when you uninstall the app. Nothing is collected, sent anywhere or shared with third parties.</string>
     <string name="about_legal">Legal notes</string>
-    <string name="legal_notes">%1$s is an independent app. It contains no third-party trademarks.</string>
+    <string name="legal_notes">%1$s is an independent app. It contains no third-party trademarks. The illustrations were generated with AI and edited by the author.</string>
 </resources>

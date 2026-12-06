@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 2
+solved 1
+history ooooooBBBooEAADooEooDooooooCCCoooooo
+crc 7277be69

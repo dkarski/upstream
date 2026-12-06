@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 0
+solved 1
+history oooCoDoooCoDAAoCoDooooooooooooBBBooo
+crc ec15ef60

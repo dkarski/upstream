@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 119
+solved 1
+history ooooooooooooooooAAoooCoDoooCoDBBBCoD
+crc 7d187c35

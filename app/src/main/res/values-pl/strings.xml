@@ -38,7 +38,7 @@
     <string name="runtime_libraries">Biblioteki aplikacji</string>
     <string name="tip_jar_text">Podoba Ci się %1$s? Zeskanuj kod innym telefonem, żeby zostawić napiwek na %2$s. Napiwki są dobrowolne i niczego nie odblokowują.</string>
     <string name="privacy_data_title">Twoje dane</string>
-    <string name="privacy_data">Ustawienia są zapisane tylko w tym telefonie i znikają po odinstalowaniu aplikacji. Nic nie jest zbierane, wysyłane ani udostępniane innym.</string>
+    <string name="privacy_data">Ustawienia i postęp gry są zapisane tylko w tym telefonie i znikają po odinstalowaniu aplikacji. Nic nie jest zbierane, wysyłane ani udostępniane innym.</string>
     <string name="about_legal">Informacje prawne</string>
-    <string name="legal_notes">%1$s to niezależna aplikacja. Nie zawiera cudzych znaków towarowych.</string>
+    <string name="legal_notes">%1$s to niezależna aplikacja. Nie zawiera cudzych znaków towarowych. Ilustracje zostały wygenerowane przy użyciu AI i zredagowane przez autora.</string>
 </resources>

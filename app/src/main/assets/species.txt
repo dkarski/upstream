@@ -1,0 +1,8 @@
+# Illustrations of each place: <place key> <2H fish> <3H fish> <2V plant> <3V plant>.
+# Names are folders in assets/chapter-family (final family: fish-contours-v03, plants v02 + three v03 corrections).
+# The hero is always "certa". Editing this file changes only the pictures.
+gdansk_bay          ciernik  ciosa     widlik     grzebieniasta
+lower_vistula       leszcz   troc      moczarka   wywlocznik
+middle_vistula      okon     szczupak  osoka      rdestnica
+foothills           swinka   brzana    rogatek    polyskujaca
+carpathian_streams  glowacz  lipien    zdrojek    wlosienicznik

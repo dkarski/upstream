@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 0
+solved 0
+history oooCoDoooCoDAAoCoDooooooooooooBBBooo,oooooDoooooDAAoooDoooCoooooCooBBBCoo,ooooooooooooAAoooooooCoDoooCoDBBBCoD
+crc 565ab8ca

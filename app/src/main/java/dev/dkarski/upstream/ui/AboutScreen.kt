@@ -60,6 +60,8 @@ private val OPEN_SOURCE_PARTS = listOf(
     OpenSourcePart("Mudita Mindful Design (MMD)", "Apache 2.0", "© Mudita Sp. z o.o."),
     OpenSourcePart("ZXing Core", "Apache 2.0", "© ZXing authors"),
     OpenSourcePart("Lato", "SIL Open Font License 1.1", "© Łukasz Dziedzic"),
+    // The 120 puzzles are selected from this database; the source is credited. No code of the
+    OpenSourcePart("Puzzle source: Michael Fogleman", "michaelfogleman.com/rush", ""),
 )
 
 /** The pages About links to; each is its own screen, so About itself never scrolls. */
@@ -154,7 +156,7 @@ fun AboutPageScreen(page: AboutPage, about: AboutInfo, contact: ContactState?, c
                     text {
                         Column {
                             TextMMD(part.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                            TextMMD("${part.license} · ${part.copyright}", style = MaterialTheme.typography.bodySmall)
+                            TextMMD(listOf(part.license, part.copyright).filter { it.isNotBlank() }.joinToString(" · "), style = MaterialTheme.typography.bodySmall)
                         }
                     }
                 }
@@ -172,7 +174,10 @@ fun AboutPageScreen(page: AboutPage, about: AboutInfo, contact: ContactState?, c
 }
 
 /** Full licence texts after the generated runtime notices. Add the licence of every bundled asset (font, icon set). */
-private val Licenses = listOf("Apache 2.0" to R.raw.license_apache_2_0, "SIL OFL 1.1" to R.raw.license_ofl_1_1)
+private val Licenses = listOf(
+    "Apache 2.0" to R.raw.license_apache_2_0,
+    "SIL OFL 1.1" to R.raw.license_ofl_1_1,
+)
 
 /**
  * The app icon ([showIcon]), name and version, then "Made by", the author and the contact address.
