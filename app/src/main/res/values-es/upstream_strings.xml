@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Puzle %1$d</string>
+    <string name="game_header_description">%1$s, puzle %2$d. Abre los puzles</string>
+    <string name="game_board_description">Tablero del puzle</string>
+    <string name="game_undo">Deshacer</string>
+    <string name="game_restart">Reiniciar</string>
+    <string name="game_restart_ask">¿Reiniciar este puzle? Se borrarán tus movimientos.</string>
+    <string name="game_restart_confirm">Reiniciar</string>
+    <string name="game_solved">Resuelto.</string>
+    <string name="game_next">Siguiente puzle</string>
+    <string name="menu_puzzles">Puzles</string>
+    <string name="menu_how_to_play">Cómo se juega</string>
+    <string name="catalog_previous_place">Lugar anterior</string>
+    <string name="catalog_next_place">Lugar siguiente</string>
+    <string name="catalog_puzzle_description">Puzle %1$d</string>
+    <string name="catalog_state_open">abierto ahora</string>
+    <string name="catalog_state_started">empezado</string>
+    <string name="catalog_state_solved">ya resuelto</string>
+    <string name="settings_controls">Controles</string>
+    <string name="control_both">Ambas formas</string>
+    <string name="control_drag">Arrastrar</string>
+    <string name="control_tap">Tocar</string>
+    <string name="place_gdansk_bay">Bahía de Gdansk</string>
+    <string name="place_lower_vistula">Bajo Vístula</string>
+    <string name="place_middle_vistula">Curso medio del Vístula</string>
+    <string name="place_foothills">Piedemonte</string>
+    <string name="place_carpathian_streams">Arroyos de los Cárpatos</string>
+    <string name="control_both_hint">Arrastra una pieza, o tócala y después toca un círculo</string>
+    <string name="control_drag_hint">Arrastra una pieza a lo largo de su línea</string>
+    <string name="control_tap_hint">Toca una pieza y después un círculo</string>
+    <string name="tutorial_skip">Omitir</string>
+    <string name="tutorial_next">Siguiente</string>
+    <string name="tutorial_back">Atrás</string>
+    <string name="tutorial_done">Jugar</string>
+    <string name="tutorial_step">Paso %1$d de %2$d</string>
+    <string name="catalog_place_position">Lugar %1$d de %2$d</string>
+    <string name="tutorial_1">El pez principal tiene que salir nadando por el hueco de la derecha, pero hay una planta en medio.</string>
+    <string name="tutorial_2">Las piezas solo se deslizan por su línea: los peces hacia los lados, las plantas arriba y abajo. Las flechas muestran adónde puede ir cada una.</string>
+    <string name="tutorial_3">Toca la planta para seleccionarla. Los círculos muestran los sitios libres a los que puede deslizarse. También puedes arrastrarla.</string>
+    <string name="tutorial_4">Toca un círculo y la planta se desliza hasta allí. El camino está libre.</string>
+    <string name="tutorial_5">Ahora selecciona el pez principal. El último círculo, fuera del marco, es la salida.</string>
+    <string name="tutorial_6">Toca ese círculo y el pez se aleja nadando. ¡Resuelto! No hay prisa: cada puzle te espera.</string>
+    <string name="tutorial_7">El nombre del lugar con el icono sobre el tablero abre todos los rompecabezas.</string>
+    <string name="tutorial_return">Volver al juego</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Rätsel %1$d</string>
+    <string name="game_header_description">%1$s, Rätsel %2$d. Öffnet die Rätsel</string>
+    <string name="game_board_description">Rätselbrett</string>
+    <string name="game_undo">Rückgängig</string>
+    <string name="game_restart">Neu starten</string>
+    <string name="game_restart_ask">Dieses Rätsel neu starten? Deine Züge werden gelöscht.</string>
+    <string name="game_restart_confirm">Neu starten</string>
+    <string name="game_solved">Gelöst.</string>
+    <string name="game_next">Nächstes Rätsel</string>
+    <string name="menu_puzzles">Rätsel</string>
+    <string name="menu_how_to_play">So wird gespielt</string>
+    <string name="catalog_previous_place">Vorheriger Ort</string>
+    <string name="catalog_next_place">Nächster Ort</string>
+    <string name="catalog_puzzle_description">Rätsel %1$d</string>
+    <string name="catalog_state_open">jetzt geöffnet</string>
+    <string name="catalog_state_started">begonnen</string>
+    <string name="catalog_state_solved">früher gelöst</string>
+    <string name="settings_controls">Steuerung</string>
+    <string name="control_both">Beide Arten</string>
+    <string name="control_drag">Ziehen</string>
+    <string name="control_tap">Tippen</string>
+    <string name="place_gdansk_bay">Danziger Bucht</string>
+    <string name="place_lower_vistula">Untere Weichsel</string>
+    <string name="place_middle_vistula">Mittlere Weichsel</string>
+    <string name="place_foothills">Vorgebirge</string>
+    <string name="place_carpathian_streams">Karpatenbäche</string>
+    <string name="control_both_hint">Ein Teil ziehen oder antippen, dann einen Ring</string>
+    <string name="control_drag_hint">Ein Teil entlang seiner Linie ziehen</string>
+    <string name="control_tap_hint">Ein Teil antippen, dann einen Ring</string>
+    <string name="tutorial_skip">Überspringen</string>
+    <string name="tutorial_next">Weiter</string>
+    <string name="tutorial_back">Zurück</string>
+    <string name="tutorial_done">Spielen</string>
+    <string name="tutorial_step">Schritt %1$d von %2$d</string>
+    <string name="catalog_place_position">Ort %1$d von %2$d</string>
+    <string name="tutorial_1">Der Hauptfisch soll durch die Lücke rechts hinausschwimmen, aber eine Pflanze ist im Weg.</string>
+    <string name="tutorial_2">Teile gleiten nur entlang ihrer Linie: Fische seitwärts, Pflanzen auf und ab. Die Pfeile zeigen, wohin jedes kann.</string>
+    <string name="tutorial_3">Tippe die Pflanze an, um sie auszuwählen. Ringe zeigen die freien Plätze, zu denen sie gleiten kann. Du kannst sie auch ziehen.</string>
+    <string name="tutorial_4">Tippe auf einen Ring, und die Pflanze gleitet dorthin. Der Weg ist frei.</string>
+    <string name="tutorial_5">Wähle jetzt den Hauptfisch aus. Der letzte Ring außerhalb des Rahmens ist der Ausgang.</string>
+    <string name="tutorial_6">Tippe auf diesen Ring, und der Fisch schwimmt davon. Gelöst! Es eilt nicht: Jedes Rätsel wartet auf dich.</string>
+    <string name="tutorial_7">Der Ortsname mit dem Symbol über dem Spielfeld öffnet alle Rätsel.</string>
+    <string name="tutorial_return">Zurück zum Spiel</string>
+</resources>

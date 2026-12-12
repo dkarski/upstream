@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Puzzle %1$d</string>
+    <string name="game_header_description">%1$s, puzzle %2$d. Binubuksan ang mga puzzle</string>
+    <string name="game_board_description">Board ng puzzle</string>
+    <string name="game_undo">Ibalik</string>
+    <string name="game_restart">I-restart</string>
+    <string name="game_restart_ask">Ulitin ang puzzle na ito? Mabubura ang iyong mga galaw.</string>
+    <string name="game_restart_confirm">I-restart</string>
+    <string name="game_solved">Nalutas.</string>
+    <string name="game_next">Susunod na puzzle</string>
+    <string name="menu_puzzles">Mga puzzle</string>
+    <string name="menu_how_to_play">Paano maglaro</string>
+    <string name="catalog_previous_place">Nakaraang lugar</string>
+    <string name="catalog_next_place">Susunod na lugar</string>
+    <string name="catalog_puzzle_description">Puzzle %1$d</string>
+    <string name="catalog_state_open">bukas ngayon</string>
+    <string name="catalog_state_started">nasimulan</string>
+    <string name="catalog_state_solved">nalutas na dati</string>
+    <string name="settings_controls">Mga kontrol</string>
+    <string name="control_both">Parehong paraan</string>
+    <string name="control_drag">Hilahin</string>
+    <string name="control_tap">Pindutin</string>
+    <string name="place_gdansk_bay">Look ng Gdańsk</string>
+    <string name="place_lower_vistula">Mababang Vistula</string>
+    <string name="place_middle_vistula">Gitnang Vistula</string>
+    <string name="place_foothills">Paanan ng bundok</string>
+    <string name="place_carpathian_streams">Mga batis ng Carpathian</string>
+    <string name="control_both_hint">Hilahin ang piyesa, o pindutin ito at saka ang bilog</string>
+    <string name="control_drag_hint">Hilahin ang piyesa sa sarili nitong linya</string>
+    <string name="control_tap_hint">Pindutin ang piyesa, saka ang bilog</string>
+    <string name="tutorial_skip">Laktawan</string>
+    <string name="tutorial_next">Susunod</string>
+    <string name="tutorial_back">Bumalik</string>
+    <string name="tutorial_done">Maglaro</string>
+    <string name="tutorial_step">Hakbang %1$d ng %2$d</string>
+    <string name="catalog_place_position">Lugar %1$d ng %2$d</string>
+    <string name="tutorial_1">Kailangang lumangoy palabas ng pangunahing isda sa puwang sa kanan, pero may halamang nakaharang.</string>
+    <string name="tutorial_2">Dumudulas ang mga piyesa sa sarili nilang linya lang: pagilid ang mga isda, pataas at pababa ang mga halaman. Ipinapakita ng mga arrow kung saan puwedeng pumunta ang bawat isa.</string>
+    <string name="tutorial_3">Pindutin ang halaman para piliin ito. Ipinapakita ng mga bilog ang mga bakanteng puwestong madudulasan nito. Puwede mo rin itong hilahin.</string>
+    <string name="tutorial_4">Pindutin ang isang bilog at dudulas doon ang halaman. Bukas na ang daan.</string>
+    <string name="tutorial_5">Ngayon, piliin ang pangunahing isda. Ang huling bilog, sa labas ng frame, ang labasan.</string>
+    <string name="tutorial_6">Pindutin ang bilog na iyon at lalangoy palayo ang isda. Nalutas! Walang pagmamadali: naghihintay sa iyo ang bawat puzzle.</string>
+    <string name="tutorial_7">Ang pangalan ng lugar at icon sa itaas ng board ay nagbubukas ng lahat ng palaisipan.</string>
+    <string name="tutorial_return">Bumalik sa laro</string>
+</resources>

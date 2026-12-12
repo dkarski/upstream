@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">ပဟေဠိ %1$d</string>
+    <string name="game_header_description">%1$s၊ ပဟေဠိ %2$d။ ပဟေဠိများကို ဖွင့်သည်</string>
+    <string name="game_board_description">ပဟေဠိ ကစားကွက်</string>
+    <string name="game_undo">ပြန်ဖျက်</string>
+    <string name="game_restart">ပြန်စမည်</string>
+    <string name="game_restart_ask">ဤပဟေဠိကို ပြန်စမလား။ သင့်ရွှေ့ကွက်များကို ရှင်းပစ်ပါမည်။</string>
+    <string name="game_restart_confirm">ပြန်စမည်</string>
+    <string name="game_solved">ဖြေရှင်းပြီး။</string>
+    <string name="game_next">နောက်ပဟေဠိ</string>
+    <string name="menu_puzzles">ပဟေဠိများ</string>
+    <string name="menu_how_to_play">ကစားနည်း</string>
+    <string name="catalog_previous_place">ယခင်နေရာ</string>
+    <string name="catalog_next_place">နောက်နေရာ</string>
+    <string name="catalog_puzzle_description">ပဟေဠိ %1$d</string>
+    <string name="catalog_state_open">ယခု ဖွင့်ထားသည်</string>
+    <string name="catalog_state_started">စတင်ထားသည်</string>
+    <string name="catalog_state_solved">ယခင်က ဖြေရှင်းပြီး</string>
+    <string name="settings_controls">ထိန်းချုပ်မှု</string>
+    <string name="control_both">နှစ်မျိုးလုံး</string>
+    <string name="control_drag">ဖိဆွဲ</string>
+    <string name="control_tap">တို့</string>
+    <string name="place_gdansk_bay">ဂဒန်စ့် ပင်လယ်အော်</string>
+    <string name="place_lower_vistula">ဗစ်စတူလာ အောက်ပိုင်း</string>
+    <string name="place_middle_vistula">ဗစ်စတူလာ အလယ်ပိုင်း</string>
+    <string name="place_foothills">တောင်ခြေဒေသ</string>
+    <string name="place_carpathian_streams">ကာပေသီယန် ချောင်းများ</string>
+    <string name="control_both_hint">အတုံးကို ဖိဆွဲပါ၊ သို့မဟုတ် အတုံးကို တို့ပြီး စက်ဝိုင်းကို တို့ပါ</string>
+    <string name="control_drag_hint">အတုံးကို ၎င်း၏ လမ်းကြောင်းအတိုင်း ဖိဆွဲပါ</string>
+    <string name="control_tap_hint">အတုံးကို တို့ပြီး စက်ဝိုင်းကို တို့ပါ</string>
+    <string name="tutorial_skip">ကျော်ရန်</string>
+    <string name="tutorial_next">ရှေ့သို့</string>
+    <string name="tutorial_back">နောက်သို့</string>
+    <string name="tutorial_done">ကစားမည်</string>
+    <string name="tutorial_step">အဆင့် %1$d / %2$d</string>
+    <string name="catalog_place_position">နေရာ %1$d / %2$d</string>
+    <string name="tutorial_1">အဓိကငါးသည် ညာဘက်ရှိ အပေါက်မှ ကူးထွက်ရမည်၊ သို့သော် ရေပင်တစ်ပင်က လမ်းပိတ်နေသည်။</string>
+    <string name="tutorial_2">အတုံးများသည် ၎င်းတို့၏ လမ်းကြောင်းအတိုင်းသာ ရွေ့သည်- ငါးများ ဘေးတိုက်၊ ရေပင်များ အပေါ်အောက်။ မြားများက တစ်ခုစီ သွားနိုင်ရာကို ပြသည်။</string>
+    <string name="tutorial_3">ရေပင်ကို ရွေးရန် တို့ပါ။ ၎င်းရွေ့နိုင်သော နေရာလွတ်များကို စက်ဝိုင်းများက ပြသည်။ ဖိဆွဲ၍လည်း ရသည်။</string>
+    <string name="tutorial_4">စက်ဝိုင်းတစ်ခုကို တို့လျှင် ရေပင် ထိုနေရာသို့ ရွေ့သွားမည်။ လမ်းပွင့်ပြီ။</string>
+    <string name="tutorial_5">ယခု အဓိကငါးကို ရွေးပါ။ ဘောင်အပြင်ဘက်ရှိ နောက်ဆုံးစက်ဝိုင်းသည် ထွက်ပေါက်ဖြစ်သည်။</string>
+    <string name="tutorial_6">ထိုစက်ဝိုင်းကို တို့လျှင် ငါး ကူးထွက်သွားမည်။ ဖြေရှင်းပြီး။ အလျင်လိုစရာမရှိပါ- ပဟေဠိတိုင်းက သင့်ကို စောင့်နေမည်။</string>
+    <string name="tutorial_7">ကစားကွက်အထက်ရှိ နေရာအမည်နှင့် အိုင်ကွန်ကို နှိပ်လျှင် ပဟေဠိအားလုံးကို ဖွင့်နိုင်သည်။</string>
+    <string name="tutorial_return">ဂိမ်းသို့ ပြန်သွားရန်</string>
+</resources>

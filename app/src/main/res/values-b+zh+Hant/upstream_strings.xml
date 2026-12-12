@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">謎題 %1$d</string>
+    <string name="game_header_description">%1$s，謎題 %2$d。開啟謎題列表</string>
+    <string name="game_board_description">謎題盤面</string>
+    <string name="game_undo">復原</string>
+    <string name="game_restart">重新開始</string>
+    <string name="game_restart_ask">重新開始這道謎題？你的移動將會清除。</string>
+    <string name="game_restart_confirm">重新開始</string>
+    <string name="game_solved">已解開。</string>
+    <string name="game_next">下一題</string>
+    <string name="menu_puzzles">謎題</string>
+    <string name="menu_how_to_play">玩法</string>
+    <string name="catalog_previous_place">上一個地點</string>
+    <string name="catalog_next_place">下一個地點</string>
+    <string name="catalog_puzzle_description">謎題 %1$d</string>
+    <string name="catalog_state_open">目前開啟</string>
+    <string name="catalog_state_started">已開始</string>
+    <string name="catalog_state_solved">曾解開</string>
+    <string name="settings_controls">操作方式</string>
+    <string name="control_both">兩種皆可</string>
+    <string name="control_drag">拖曳</string>
+    <string name="control_tap">點按</string>
+    <string name="place_gdansk_bay">格但斯克灣</string>
+    <string name="place_lower_vistula">維斯瓦河下游</string>
+    <string name="place_middle_vistula">維斯瓦河中游</string>
+    <string name="place_foothills">山麓</string>
+    <string name="place_carpathian_streams">喀爾巴阡溪流</string>
+    <string name="control_both_hint">拖曳棋子，或先點按棋子再點按圓圈</string>
+    <string name="control_drag_hint">沿棋子所在的直線拖曳</string>
+    <string name="control_tap_hint">點按棋子，再點按圓圈</string>
+    <string name="tutorial_skip">略過</string>
+    <string name="tutorial_next">下一步</string>
+    <string name="tutorial_back">返回</string>
+    <string name="tutorial_done">開始遊戲</string>
+    <string name="tutorial_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="catalog_place_position">第 %1$d 個地點，共 %2$d 個</string>
+    <string name="tutorial_1">主角魚要從右側的缺口游出去，但一株水草擋住了去路。</string>
+    <string name="tutorial_2">棋子只能沿自己的直線滑動：魚左右移動，水草上下移動。箭頭指示各自可去的方向。</string>
+    <string name="tutorial_3">點按水草即可選取。圓圈表示它可以滑到的空位。你也可以拖曳它。</string>
+    <string name="tutorial_4">點按圓圈，水草就會滑過去。路通了。</string>
+    <string name="tutorial_5">現在選取主角魚。框外的最後一個圓圈就是出口。</string>
+    <string name="tutorial_6">點按那個圓圈，魚就會游走。解開了！不用急：每道謎題都會等你。</string>
+    <string name="tutorial_7">點按盤面上方的地點名稱與圖示，可開啟所有謎題。</string>
+    <string name="tutorial_return">返回遊戲</string>
+</resources>

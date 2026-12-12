@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Puzzle %1$d</string>
+    <string name="game_header_description">%1$s, puzzle %2$d. Deschide lista de puzzle-uri</string>
+    <string name="game_board_description">Tabla puzzle-ului</string>
+    <string name="game_undo">Anulează</string>
+    <string name="game_restart">Reîncepe</string>
+    <string name="game_restart_ask">Reluați acest puzzle? Mutările dumneavoastră vor fi șterse.</string>
+    <string name="game_restart_confirm">Reîncepe</string>
+    <string name="game_solved">Rezolvat.</string>
+    <string name="game_next">Următorul puzzle</string>
+    <string name="menu_puzzles">Puzzle-uri</string>
+    <string name="menu_how_to_play">Cum se joacă</string>
+    <string name="catalog_previous_place">Locul anterior</string>
+    <string name="catalog_next_place">Locul următor</string>
+    <string name="catalog_puzzle_description">Puzzle %1$d</string>
+    <string name="catalog_state_open">deschis acum</string>
+    <string name="catalog_state_started">început</string>
+    <string name="catalog_state_solved">rezolvat anterior</string>
+    <string name="settings_controls">Comenzi</string>
+    <string name="control_both">Ambele moduri</string>
+    <string name="control_drag">Tragere</string>
+    <string name="control_tap">Atingere</string>
+    <string name="place_gdansk_bay">Golful Gdańsk</string>
+    <string name="place_lower_vistula">Vistula Inferioară</string>
+    <string name="place_middle_vistula">Vistula Mijlocie</string>
+    <string name="place_foothills">Poalele munților</string>
+    <string name="place_carpathian_streams">Pâraiele carpatice</string>
+    <string name="control_both_hint">Trageți o piesă sau atingeți-o, apoi un cerc</string>
+    <string name="control_drag_hint">Trageți o piesă de-a lungul liniei ei</string>
+    <string name="control_tap_hint">Atingeți o piesă, apoi un cerc</string>
+    <string name="tutorial_skip">Omiteți</string>
+    <string name="tutorial_next">Înainte</string>
+    <string name="tutorial_back">Înapoi</string>
+    <string name="tutorial_done">Joacă</string>
+    <string name="tutorial_step">Pasul %1$d din %2$d</string>
+    <string name="catalog_place_position">Locul %1$d din %2$d</string>
+    <string name="tutorial_1">Peștele principal trebuie să iasă înot prin deschiderea din dreapta, dar o plantă îi stă în cale.</string>
+    <string name="tutorial_2">Piesele alunecă doar de-a lungul liniei lor: peștii lateral, plantele în sus și în jos. Săgețile arată unde poate merge fiecare.</string>
+    <string name="tutorial_3">Atingeți planta pentru a o selecta. Cercurile arată locurile libere unde poate aluneca. O puteți și trage.</string>
+    <string name="tutorial_4">Atingeți un cerc și planta alunecă acolo. Drumul este liber.</string>
+    <string name="tutorial_5">Selectați acum peștele principal. Ultimul cerc, în afara ramei, este ieșirea.</string>
+    <string name="tutorial_6">Atingeți acel cerc și peștele pleacă înot. Rezolvat! Nu este nicio grabă: fiecare puzzle vă așteaptă.</string>
+    <string name="tutorial_7">Numele locului cu pictograma de deasupra tablei deschide toate puzzle-urile.</string>
+    <string name="tutorial_return">Înapoi la joc</string>
+</resources>

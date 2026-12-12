@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">કોયડો %1$d</string>
+    <string name="game_header_description">%1$s, કોયડો %2$d. કોયડાઓ ખોલે છે</string>
+    <string name="game_board_description">કોયડાનું બોર્ડ</string>
+    <string name="game_undo">પાછું લો</string>
+    <string name="game_restart">ફરી શરૂ કરો</string>
+    <string name="game_restart_ask">આ કોયડો ફરીથી શરૂ કરવો છે? તમારી ચાલ ભૂંસાઈ જશે.</string>
+    <string name="game_restart_confirm">ફરી શરૂ કરો</string>
+    <string name="game_solved">ઉકેલાયો.</string>
+    <string name="game_next">આગલો કોયડો</string>
+    <string name="menu_puzzles">કોયડા</string>
+    <string name="menu_how_to_play">કેવી રીતે રમવું</string>
+    <string name="catalog_previous_place">પાછલું સ્થળ</string>
+    <string name="catalog_next_place">આગલું સ્થળ</string>
+    <string name="catalog_puzzle_description">કોયડો %1$d</string>
+    <string name="catalog_state_open">હાલ ખુલ્લો</string>
+    <string name="catalog_state_started">શરૂ કરેલો</string>
+    <string name="catalog_state_solved">અગાઉ ઉકેલેલો</string>
+    <string name="settings_controls">નિયંત્રણો</string>
+    <string name="control_both">બંને રીતે</string>
+    <string name="control_drag">ખેંચો</string>
+    <string name="control_tap">ટૅપ</string>
+    <string name="place_gdansk_bay">ગ્ડાન્સ્કનો અખાત</string>
+    <string name="place_lower_vistula">નીચલી વિસ્ચુલા</string>
+    <string name="place_middle_vistula">મધ્ય વિસ્ચુલા</string>
+    <string name="place_foothills">તળેટી</string>
+    <string name="place_carpathian_streams">કાર્પેથિયન ઝરણાં</string>
+    <string name="control_both_hint">મહોરું ખેંચો, અથવા તેને ટૅપ કરી પછી વર્તુળ પર ટૅપ કરો</string>
+    <string name="control_drag_hint">મહોરાને તેની રેખામાં ખેંચો</string>
+    <string name="control_tap_hint">મહોરા પર, પછી વર્તુળ પર ટૅપ કરો</string>
+    <string name="tutorial_skip">છોડો</string>
+    <string name="tutorial_next">આગળ</string>
+    <string name="tutorial_back">પાછળ</string>
+    <string name="tutorial_done">રમો</string>
+    <string name="tutorial_step">પગલું %1$d / %2$d</string>
+    <string name="catalog_place_position">સ્થળ %1$d / %2$d</string>
+    <string name="tutorial_1">મુખ્ય માછલીએ જમણી બાજુના ગાળામાંથી તરીને બહાર નીકળવાનું છે, પણ એક છોડ વચ્ચે આવે છે.</string>
+    <string name="tutorial_2">મહોરાં ફક્ત પોતાની રેખામાં જ સરકે છે: માછલીઓ આડી, છોડ ઉપર-નીચે. તીર બતાવે છે કે દરેક ક્યાં જઈ શકે.</string>
+    <string name="tutorial_3">છોડ પસંદ કરવા તેને ટૅપ કરો. વર્તુળો બતાવે છે કે તે કઈ ખાલી જગ્યાએ સરકી શકે. તમે તેને ખેંચી પણ શકો છો.</string>
+    <string name="tutorial_4">વર્તુળ પર ટૅપ કરો એટલે છોડ ત્યાં સરકી જશે. રસ્તો ખુલ્લો છે.</string>
+    <string name="tutorial_5">હવે મુખ્ય માછલી પસંદ કરો. ફ્રેમની બહારનું છેલ્લું વર્તુળ બહાર જવાનો રસ્તો છે.</string>
+    <string name="tutorial_6">તે વર્તુળ પર ટૅપ કરો એટલે માછલી તરીને જતી રહેશે. ઉકેલાયો! કોઈ ઉતાવળ નથી: દરેક કોયડો તમારી રાહ જુએ છે.</string>
+    <string name="tutorial_7">બોર્ડની ઉપરનું સ્થળનું નામ અને ચિહ્ન બધી કોયડાઓ ખોલે છે.</string>
+    <string name="tutorial_return">રમતમાં પાછા જાઓ</string>
+</resources>

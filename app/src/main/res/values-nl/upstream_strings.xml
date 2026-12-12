@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Puzzel %1$d</string>
+    <string name="game_header_description">%1$s, puzzel %2$d. Opent de puzzels</string>
+    <string name="game_board_description">Puzzelbord</string>
+    <string name="game_undo">Ongedaan</string>
+    <string name="game_restart">Herstart</string>
+    <string name="game_restart_ask">Deze puzzel opnieuw beginnen? Je zetten worden gewist.</string>
+    <string name="game_restart_confirm">Herstart</string>
+    <string name="game_solved">Opgelost.</string>
+    <string name="game_next">Volgende puzzel</string>
+    <string name="menu_puzzles">Puzzels</string>
+    <string name="menu_how_to_play">Zo speel je</string>
+    <string name="catalog_previous_place">Vorige plaats</string>
+    <string name="catalog_next_place">Volgende plaats</string>
+    <string name="catalog_puzzle_description">Puzzel %1$d</string>
+    <string name="catalog_state_open">nu geopend</string>
+    <string name="catalog_state_started">begonnen</string>
+    <string name="catalog_state_solved">eerder opgelost</string>
+    <string name="settings_controls">Bediening</string>
+    <string name="control_both">Beide manieren</string>
+    <string name="control_drag">Slepen</string>
+    <string name="control_tap">Tikken</string>
+    <string name="place_gdansk_bay">Golf van Gdańsk</string>
+    <string name="place_lower_vistula">Beneden-Wisła</string>
+    <string name="place_middle_vistula">Midden-Wisła</string>
+    <string name="place_foothills">Uitlopers</string>
+    <string name="place_carpathian_streams">Karpatenbeken</string>
+    <string name="control_both_hint">Sleep een stuk, of tik erop en dan op een rondje</string>
+    <string name="control_drag_hint">Sleep een stuk langs zijn lijn</string>
+    <string name="control_tap_hint">Tik op een stuk, dan op een rondje</string>
+    <string name="tutorial_skip">Overslaan</string>
+    <string name="tutorial_next">Volgende</string>
+    <string name="tutorial_back">Terug</string>
+    <string name="tutorial_done">Spelen</string>
+    <string name="tutorial_step">Stap %1$d van %2$d</string>
+    <string name="catalog_place_position">Plaats %1$d van %2$d</string>
+    <string name="tutorial_1">De hoofdvis moet door de opening rechts naar buiten zwemmen, maar er staat een plant in de weg.</string>
+    <string name="tutorial_2">Stukken schuiven alleen langs hun eigen lijn: vissen zijwaarts, planten omhoog en omlaag. De pijlen tonen waar elk heen kan.</string>
+    <string name="tutorial_3">Tik op de plant om die te kiezen. De rondjes tonen de vrije plekken waar de plant heen kan schuiven. Je kunt de plant ook slepen.</string>
+    <string name="tutorial_4">Tik op een rondje en de plant schuift erheen. De weg is vrij.</string>
+    <string name="tutorial_5">Kies nu de hoofdvis. Het laatste rondje, buiten het kader, is de uitgang.</string>
+    <string name="tutorial_6">Tik op dat rondje en de vis zwemt weg. Opgelost! Er is geen haast: elke puzzel wacht op je.</string>
+    <string name="tutorial_7">De plaatsnaam met het pictogram boven het bord opent alle puzzels.</string>
+    <string name="tutorial_return">Terug naar het spel</string>
+</resources>

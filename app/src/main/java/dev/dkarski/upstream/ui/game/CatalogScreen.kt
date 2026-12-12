@@ -134,7 +134,7 @@ private fun PuzzleTile(number: Int, isCurrent: Boolean, solved: Boolean, attempt
 }
 
 @Composable
-private fun PageArrow(mirrored: Boolean, description: String, onClick: () -> Unit) {
+internal fun PageArrow(mirrored: Boolean, description: String, onClick: () -> Unit) {
     Box(
         Modifier.size(64.dp).clickable(role = Role.Button, onClickLabel = description, interactionSource = null, indication = null, onClick = onClick),
         contentAlignment = Alignment.Center,

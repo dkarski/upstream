@@ -14,17 +14,20 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.upstream.AppConfig
 import dev.dkarski.upstream.R
 import dev.dkarski.upstream.data.AppLanguages
 import dev.dkarski.upstream.data.ControlMode
+import dev.dkarski.upstream.game.Species
 import dev.dkarski.upstream.ui.components.HeaderOutlinedButton
 import dev.dkarski.upstream.ui.components.SecondaryLayout
 import dev.dkarski.upstream.ui.game.CatalogScreen
-import dev.dkarski.upstream.game.Species
 import dev.dkarski.upstream.ui.game.GameController
-import dev.dkarski.upstream.ui.game.IllustrationAtlas
 import dev.dkarski.upstream.ui.game.GameScreen
+import dev.dkarski.upstream.ui.game.IllustrationAtlas
 
 enum class Screen { Game, Catalog, HowToPlay, Settings, Control, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
@@ -87,10 +90,13 @@ fun App(
                 Screen.Catalog -> CatalogScreen(game, atlas, species, onBack = back, onChoose = { id -> game.open(id); screen = Screen.Game })
                 Screen.HowToPlay -> SecondaryLayout(
                     stringResource(R.string.menu_how_to_play), back,
+                    showBack = !firstRunIntro,
+                    // Beside Skip a long translated title takes a second line instead of being cut.
+                    titleContent = { TextMMD(stringResource(R.string.menu_how_to_play), fontWeight = FontWeight.Black, maxLines = 2, overflow = TextOverflow.Ellipsis) },
                     // First launch: Skip in the bar. Later: the ordinary back arrow of a Settings row.
                     actions = { if (firstRunIntro) HeaderOutlinedButton(stringResource(R.string.tutorial_skip), back) },
                 ) { padding ->
-                    TutorialScreen(atlas, species.getValue(game.catalog.places[0].key), onDone = back, contentPadding = padding)
+                    TutorialScreen(atlas, species.getValue(game.catalog.places[0].key), game.catalog.places[0].key, firstPuzzle = game.levels[game.catalog.first].start, onDone = { if (firstRunIntro) back() else screen = Screen.Game }, firstRun = firstRunIntro, contentPadding = padding)
                 }
                 Screen.Settings -> SecondaryLayout(stringResource(R.string.settings_title), back) { padding ->
                     SettingsScreen(
@@ -99,8 +105,9 @@ fun App(
                         controlName = controlLabel(control),
                         onControl = { screen = Screen.Control },
                         languageName = AppLanguages.find(languageTag)?.nativeName ?: stringResource(R.string.language_system_default),
-                        onLanguage = { screen = Screen.Language },
+                        onLanguage = { screenStates.removeState(Screen.Language.name); screen = Screen.Language }, // a fresh list, not the last search
                         onHowToPlay = { screen = Screen.HowToPlay },
+                        onInspiration = {},
                         onTipJar = if (supportEnabled && !AppConfig.TIP_JAR_IN_ABOUT) { { screen = Screen.TipJar } } else null,
                         onAbout = { contactCopied = false; screen = Screen.About },
                         contentPadding = padding,

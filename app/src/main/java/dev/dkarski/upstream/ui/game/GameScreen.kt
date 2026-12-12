@@ -97,7 +97,7 @@ fun GameScreen(game: GameController, atlas: IllustrationAtlas, species: Map<Stri
     val headerDescription = stringResource(R.string.game_header_description, place, game.number) + if (game.isSolved) " " + stringResource(R.string.game_solved) else ""
     val boardDescription = stringResource(R.string.game_board_description)
 
-    val openCatalog = { selected = -1; onCatalog() }
+    val openCatalog = { selected = -1; confirmRestart = false; onCatalog() }
     val next = { selected = -1; game.next() }
     val undo = { selected = -1; game.undo() }
     val restart = { selected = -1; confirmRestart = true }
@@ -166,7 +166,7 @@ private fun BottomPanel(modifier: Modifier, content: @Composable ColumnScope.() 
  * name's visual centre.
  */
 @Composable
-private fun PlaceTitle(place: String, number: Int, solved: String?, description: String, modifier: Modifier, onCatalog: () -> Unit) {
+internal fun PlaceTitle(place: String, number: Int, solved: String?, description: String, modifier: Modifier, onCatalog: () -> Unit, catalogIconModifier: Modifier = Modifier) {
     val ink = MaterialTheme.colorScheme.onSurface
     val arrow = 36.dp
     Column(
@@ -176,7 +176,7 @@ private fun PlaceTitle(place: String, number: Int, solved: String?, description:
         Row(verticalAlignment = Alignment.CenterVertically) {
             Spacer(Modifier.width(arrow))
             TextMMD(place, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Black, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Icon(painterResource(R.drawable.ic_chevron_down), null, Modifier.width(arrow).height(32.dp).padding(start = 4.dp), tint = ink)
+            Icon(painterResource(R.drawable.ic_chevron_down), null, catalogIconModifier.width(arrow).height(32.dp).padding(start = 4.dp), tint = ink)
         }
         val line = stringResource(R.string.game_number, number)
         TextMMD(if (solved == null) line else "$line · $solved", style = MaterialTheme.typography.bodyLarge, fontWeight = if (solved == null) null else FontWeight.Bold, maxLines = 1)

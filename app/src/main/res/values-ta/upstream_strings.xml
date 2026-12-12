@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">புதிர் %1$d</string>
+    <string name="game_header_description">%1$s, புதிர் %2$d. புதிர்களைத் திறக்கும்</string>
+    <string name="game_board_description">புதிர்ப் பலகை</string>
+    <string name="game_undo">செயல்தவிர்</string>
+    <string name="game_restart">மீண்டும்</string>
+    <string name="game_restart_ask">இந்தப் புதிரை மீண்டும் தொடங்கவா? உங்கள் நகர்த்தல்கள் அழிக்கப்படும்.</string>
+    <string name="game_restart_confirm">மீண்டும்</string>
+    <string name="game_solved">தீர்ந்தது.</string>
+    <string name="game_next">அடுத்த புதிர்</string>
+    <string name="menu_puzzles">புதிர்கள்</string>
+    <string name="menu_how_to_play">ஆடும் முறை</string>
+    <string name="catalog_previous_place">முந்தைய இடம்</string>
+    <string name="catalog_next_place">அடுத்த இடம்</string>
+    <string name="catalog_puzzle_description">புதிர் %1$d</string>
+    <string name="catalog_state_open">இப்போது திறந்துள்ளது</string>
+    <string name="catalog_state_started">தொடங்கப்பட்டது</string>
+    <string name="catalog_state_solved">முன்பு தீர்க்கப்பட்டது</string>
+    <string name="settings_controls">கட்டுப்பாடு</string>
+    <string name="control_both">இரு வழிகளும்</string>
+    <string name="control_drag">இழுத்தல்</string>
+    <string name="control_tap">தட்டுதல்</string>
+    <string name="place_gdansk_bay">கதான்ஸ்க் விரிகுடா</string>
+    <string name="place_lower_vistula">கீழ் விஸ்துலா</string>
+    <string name="place_middle_vistula">நடு விஸ்துலா</string>
+    <string name="place_foothills">அடிவாரம்</string>
+    <string name="place_carpathian_streams">கார்பேத்திய ஓடைகள்</string>
+    <string name="control_both_hint">ஒரு காயை இழுக்கவும், அல்லது அதைத் தட்டி பிறகு ஒரு வளையத்தைத் தட்டவும்</string>
+    <string name="control_drag_hint">ஒரு காயை அதன் கோட்டில் இழுக்கவும்</string>
+    <string name="control_tap_hint">ஒரு காயைத் தட்டி, பிறகு ஒரு வளையத்தைத் தட்டவும்</string>
+    <string name="tutorial_skip">தவிர்</string>
+    <string name="tutorial_next">அடுத்து</string>
+    <string name="tutorial_back">பின்செல்</string>
+    <string name="tutorial_done">விளையாடு</string>
+    <string name="tutorial_step">படி %1$d / %2$d</string>
+    <string name="catalog_place_position">இடம் %1$d / %2$d</string>
+    <string name="tutorial_1">முதன்மை மீன் வலப்புற இடைவெளி வழியாக நீந்தி வெளியேற வேண்டும், ஆனால் ஒரு செடி வழியில் உள்ளது.</string>
+    <string name="tutorial_2">காய்கள் தங்கள் கோட்டில் மட்டுமே நகரும்: மீன்கள் பக்கவாட்டில், செடிகள் மேலும் கீழும். ஒவ்வொன்றும் எங்கே செல்லலாம் என்பதை அம்புகள் காட்டும்.</string>
+    <string name="tutorial_3">செடியைத் தேர்ந்தெடுக்க அதைத் தட்டவும். அது நகரக்கூடிய காலி இடங்களை வளையங்கள் காட்டும். அதை இழுக்கவும் செய்யலாம்.</string>
+    <string name="tutorial_4">ஒரு வளையத்தைத் தட்டினால் செடி அங்கே நகரும். வழி திறந்துவிட்டது.</string>
+    <string name="tutorial_5">இப்போது முதன்மை மீனைத் தேர்ந்தெடுக்கவும். சட்டத்திற்கு வெளியே உள்ள கடைசி வளையமே வெளியேறும் வழி.</string>
+    <string name="tutorial_6">அந்த வளையத்தைத் தட்டினால் மீன் நீந்திச் சென்றுவிடும். தீர்ந்தது! அவசரம் இல்லை: ஒவ்வொரு புதிரும் உங்களுக்காகக் காத்திருக்கும்.</string>
+    <string name="tutorial_7">பலகைக்கு மேலே உள்ள இடத்தின் பெயரும் சின்னமும் எல்லாப் புதிர்களையும் திறக்கும்.</string>
+    <string name="tutorial_return">விளையாட்டுக்குத் திரும்பு</string>
+</resources>
