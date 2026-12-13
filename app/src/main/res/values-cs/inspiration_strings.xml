@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Víte, že…</string>
+    <string name="inspiration_facts_back">Zpět</string>
+    <string name="inspiration_position">Strana %1$d z %2$d</string>
+    <string name="inspiration_route_description">Řeka spojuje hory s mořem a podoustve v ní plavou proti proudu.</string>
+    <string name="inspiration_europe_description">Mapa Evropy: Polsko je vyplněné černě, s Vislou.</string>
+    <string name="inspiration_places_description">Mapa Polska s Vislou a pěti místy: od 1 u ústí řeky po 5 v Karpatech.</string>
+    <string name="inspiration_label_sea">Baltské moře</string>
+    <string name="inspiration_label_river">Visla</string>
+    <string name="inspiration_label_mountains">Karpaty</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Mapy: Natural Earth, © OpenStreetMap (ODbL). Rytina: 1909.</string>
+    <string name="inspiration_river_title">Skutečná řeka</string>
+    <string name="inspiration_river_text">Ryby a rostliny, které posouváte po herní ploše, žijí i mimo ni. Světem této hry je Visla, nejdelší řeka Polska, a cesta, kterou po generace překonávala ryba zvaná podoustev: od moře až k úpatí hor. Další stránky představují tuto rybu a místa na herních plochách.</string>
+    <string name="inspiration_hero_title">Malá ryba proti proudu</string>
+    <string name="inspiration_hero_text">Když autor hru navrhoval, zkoušel pro hlavolam různá témata. Ryby nabízely na černobílé obrazovce nejvíc možností. Jejich posouvání ale muselo mít nějaký smysl. A tak začalo hledání ryb, které opravdu putují daleko proti proudu. Vedlo k Visle a k podoustvi. Pokud vám to jméno nic neříká, není se čemu divit.</string>
+    <string name="inspiration_certa_title">A takhle vypadá doopravdy</string>
+    <string name="inspiration_certa_text">Podoustev je štíhlá, stříbřitá příbuzná cejna. Poznáte ji podle nosu: masitý a zaoblený vyčnívá nad ústy, která se otevírají zespodu. Pod koncem těla u ocasu má dlouhou ploutev. Většinu roku je nenápadná, ale na tření se vyparádí: samcům ztmavnou hřbety a tváře zoranžoví.</string>
+    <string name="inspiration_journey_title">Od moře do hor</string>
+    <string name="inspiration_journey_text">Život podoustve z Visly začínal na štěrku v karpatských přítocích. Jen několik centimetrů dlouhá rybka doputovala k moři a několik let rostla v mírně slané vodě bohaté na potravu před ústím řeky. Dospělá se vydala zpátky: stovky kilometrů proti proudu ke štěrkovým peřejím, kde mohla začít nová generace.</string>
+    <string name="inspiration_poland_title">Země Visly</string>
+    <string name="inspiration_poland_text">Visla protéká Polskem, zemí ve střední Evropě mezi Baltským mořem na severu a horami na jihu.</string>
+    <string name="inspiration_places_title">Pět míst</string>
+    <string name="inspiration_places_text">Herní plochy vycházejí z pěti prostředí na cestě podoustve. Vyrůstala v brakické vodě, kterou má Gdaňský záliv (1). Dolní Visla (2) je široký proud s písčinami; Střední Visla (3) má ostrovy, vrby a mrtvá ramena. V Podhůří (4) se dno mění ve štěrk a voda zrychluje. Cílem byly chladné, kamenité Karpatské potoky (5).</string>
+    <string name="inspiration_neighbours_title">Kdo žije v řece</string>
+    <string name="inspiration_neighbours_text">I ryby a rostliny na herních plochách mají skutečné předlohy. Cestou proti proudu míjela podoustev stále nové sousedy, protože každý potřebuje něco jiného. Cejni mají rádi pomalou vodu a bahnité dno. Parmy se drží nad štěrkem v proudu. Lipan a vranka vyhledávají chladnou, čistou vodu. Rostliny dávají kyslík a úkryty a mnoho ryb na ně klade jikry.</string>
+    <string name="inspiration_dam_title">Přehrazená cesta</string>
+    <string name="inspiration_dam_text">Po generace táhla podoustev touto cestou. Koncem 60. let ji na dolní Visle přehradila hráz ve Włocławku. Rybí přechod selhal. Ryby se zastavily před betonem a jejich trdliště ležela na druhé straně. Později se lidé pokoušeli cestu znovu otevřít. Dnes se část podouství zase dostane přes hráz, ale dávné putování se úplně neobnovilo.</string>
+    <string name="inspiration_thanks_title">Poděkování</string>
+    <string name="inspiration_thanks_text">Upstream vychází z klasických hlavolamů, v nichž se posouvají dílky, aby se jednomu z nich uvolnila cesta. Srdečné poděkování patří Michaelu Foglemanovi za to, že sbírku takových hlavolamů připravil a zveřejnil. Herní plochy, které ve hře řešíte, pocházejí z ní.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>Podoustev není jediná ryba, která takto putuje. Také losos, mořský pstruh a jeseter vyrůstají v moři a plavou se třít, tedy klást jikry, do řek. Moře nabízí víc potravy; výše na řece chrání jikry čistý štěrk a rychlá voda a dodávají jim kyslík.</item>
+        <item>Některé ryby to dělají obráceně, například úhoř říční: vyrůstá v řekách a jezerech a rozmnožuje se v moři. Tahu z moře do řek za třením se říká anadromní, opačným směrem katadromní.\n\nÚhoř plave asi 5000 km, někdy mnohem víc, do Sargasového moře v Atlantiku. Předpokládá se, že se tam tře, jednou za život, a zahyne. Proudy unášejí larvy k Evropě. Proč právě tam? To nikdo s jistotou neví.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>Latinský název podoustve je Vimba vimba. Carl Linné tento druh popsal v roce 1758.</item>
+        <item>Žije v řekách tekoucích do Baltského moře (i ve Švédsku a Finsku), do Černého a Kaspického moře a v řekách od Labe po Emži u Severního moře.</item>
+        <item>Ze dna sbírá hlavně drobné mlže, plže a larvy hmyzu.</item>
+        <item>Dorůstá délky asi půl metru a hmotnosti téměř 1,5 kg a může se dožít 15 let.</item>
+        <item>V Polsku samice neklade všechny jikry najednou, ale ve dvou nebo třech dávkách během jedné sezony.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Rychlá řeka je pro jikry dobré místo, ale nabízí méně potravy než ústí řeky, kde mohou mladé podoustve rychle růst.\n\nV moři se podoustev třít nemůže: její jikry potřebují sladkou, tekoucí vodu. Proud stále přináší kyslík a kameny poskytují úkryt.</item>
+        <item>Podoustve z Visly se dříve ve velkém počtu vracely z moře, aby se vytřely, a to ve věku 6 nebo 7 let. Po tření se podoustev vrací za potravou a v dalších letech se může vydat na cestu znovu. Od ústí Visly k Dunajci, karpatské řece, a zpět je to přes 1500 km, takže po několika takových výpravách má tato malá ryba za sebou tisíce kilometrů.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Téměř všechna voda z Polska odtéká do Baltského moře. Déšť, který spadne na Krakov, Varšavu nebo Vratislav, se tam dostane řekami, většinou Vislou nebo Odrou.</item>
+        <item>Kdysi dávno pokrýval sever Polska ledovcový štít: velmi silná vrstva ledu, která se rozšířila ze Skandinávie. Když roztál, zůstaly po něm kopce z písku a balvanů a prohlubně plné vody. Tak vznikly Mazury a další jezerní oblasti.</item>
+        <item>I přes množství jezer má Polsko málo sladké vody. Jeho obnovitelné zásoby sladké vody činí v průměru asi 1600 m³ na osobu a rok. Pod 1700 m³ hrozí nedostatek. Chorvatsko má na osobu téměř 20krát víc obnovitelné sladké vody.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>Visla pramení na hoře Barania Góra v Beskydech a teče 1022 km kolem Krakova, Varšavy a Toruně. Odvádí vodu z více než poloviny Polska a do moře vlévá v průměru asi milion litrů za sekundu.</item>
+        <item>Visla je jednou z posledních velkých evropských řek, které na dlouhých úsecích tečou téměř přirozeně, zejména na středním toku. Sama si vytváří písčiny a ostrovy a povodně je přemisťují.</item>
+        <item>Gdaňský záliv má brakickou vodu: asi pětkrát méně slanou než oceán. Říční voda se tu mísí s mořskou.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Od hor k moři se řeka mění: nejprve je úzká, rychlá, studená a plná kyslíku; níže zpomaluje, otepluje se a nese víc bahna. Proto přírodovědci už více než sto let dělí řeky na pásma pojmenovaná podle typických ryb: pstruhové, lipanové, parmové a cejnové.</item>
+        <item>V polských řekách, jezerech a pobřežním moři žije asi 120 druhů ryb, z nichž některé vysadili lidé.\n\nVětšina stráví celý život v jednom druhu vody: sladkovodní ryby v řekách a jezerech, mořské ve slané vodě. Jen hrstka poutníků, mezi nimi losos, mořský pstruh, podoustev, jeseter a úhoř, se mezi nimi pravidelně přesouvá.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>Hráz stojí ve Włocławku na dolní Visle, asi 270 km od moře. Byla postavena hlavně kvůli výrobě elektřiny.</item>
+        <item>Nad hrází se lovilo v průměru 16 tun podouství ročně; po postavení hráze asi 100 kg.</item>
+        <item>Na záchranu podoustve se v letech 1973–1982 převezlo po silnici za hráz asi 50 tun živých ryb, aby se dostaly na trdliště a založily novou generaci. O několik let později úlovky výrazně stouply. Když došly peníze, převážení skončilo.</item>
+        <item>V roce 2014 byl přestavěn rybí přechod, cesta kolem hráze s nízkými stupni. Využívá ho 24 druhů ryb. V jedné studii většina označených podouství, které do rybího přechodu vpluly, jím proplula až na konec.</item>
+    </string-array>
+    <string name="inspiration_author_title">Od autora</string>
+    <string name="inspiration_author_text">Chtěl jsem vytvořit víc než hlavolam. Cesta malé ryby mi dala příběh, který stojí za vyprávění.\n\nNejsem přírodovědec. Vycházel jsem z vědeckých prací a dalších textů o přírodě. Umělá inteligence mi pomohla materiály vyhledat, rozebrat a zpracovat.\n\nNašli jste chybu, nebo se chcete podělit o příběh od řeky, znalosti či ilustrace? Napište mi, prosím. Mám nápady na ilustrované album o přírodě, nové hlavolamy a prostředí. Rád bych hru rozvíjel spolu s dalšími a probouzel zvědavost na přírodu, zejména u dětí.</string>
+    <string name="inspiration_author_contact">Kontaktovat autora</string>
+</resources>

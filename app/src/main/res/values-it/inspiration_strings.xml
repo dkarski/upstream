@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Lo sapevi…</string>
+    <string name="inspiration_facts_back">Indietro</string>
+    <string name="inspiration_position">Pagina %1$d di %2$d</string>
+    <string name="inspiration_route_description">Un fiume unisce i monti e il mare, con le vimbe che nuotano controcorrente.</string>
+    <string name="inspiration_europe_description">Una mappa dell\'Europa: la Polonia colorata di nero, con la Vistola.</string>
+    <string name="inspiration_places_description">Una mappa della Polonia con la Vistola e cinque luoghi: da 1 alla foce del fiume a 5 nei Carpazi.</string>
+    <string name="inspiration_label_sea">Mar Baltico</string>
+    <string name="inspiration_label_river">Vistola</string>
+    <string name="inspiration_label_mountains">Carpazi</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Mappe: Natural Earth, © OpenStreetMap (ODbL). Incisione: 1909.</string>
+    <string name="inspiration_river_title">Il fiume vero</string>
+    <string name="inspiration_river_text">I pesci e le piante che fai scorrere sulla tavola vivono anche al di fuori di essa. Il mondo di questo gioco è la Vistola, il fiume più lungo della Polonia, e la strada che un pesce chiamato vimba ha percorso per generazioni: dal mare ai piedi dei monti. Le pagine seguenti presentano il pesce e i luoghi delle tavole.</string>
+    <string name="inspiration_hero_title">Un piccolo pesce controcorrente</string>
+    <string name="inspiration_hero_text">Mentre progettava il gioco, il suo autore ha provato vari temi per il rompicapo. I pesci offrivano più possibilità di tutti su uno schermo in bianco e nero. Ma spostarli doveva avere un senso. Così è cominciata la ricerca di pesci che risalgono davvero la corrente per un lungo tratto. La ricerca ha portato alla Vistola e alla vimba. Se questo nome non ti dice nulla, non c\'è da stupirsi.</string>
+    <string name="inspiration_certa_title">Ed ecco quella vera</string>
+    <string name="inspiration_certa_text">La vimba è una parente dell\'abramide, snella e argentata. La riconosci dal naso: carnoso e arrotondato, sporge sopra una bocca che si apre verso il basso. Una lunga pinna corre sotto la parte del corpo vicina alla coda. Poco appariscente per gran parte dell\'anno, per la frega si veste a festa: i maschi diventano scuri sul dorso e arancioni sulle guance.</string>
+    <string name="inspiration_journey_title">Dal mare ai monti</string>
+    <string name="inspiration_journey_text">Una vimba della Vistola cominciava la sua vita sulla ghiaia, negli affluenti dei Carpazi. Lunga solo pochi centimetri, scendeva fino al mare e cresceva per diversi anni nell\'acqua leggermente salata e ricca di cibo al largo della foce. Diventata adulta, ripartiva per tornare indietro: centinaia di chilometri controcorrente fino alle rapide sul fondo di ghiaia, dove poteva nascere una nuova generazione.</string>
+    <string name="inspiration_poland_title">La terra della Vistola</string>
+    <string name="inspiration_poland_text">La Vistola scorre attraverso la Polonia, un paese dell\'Europa centrale tra il Mar Baltico a nord e le montagne a sud.</string>
+    <string name="inspiration_places_title">Cinque luoghi</string>
+    <string name="inspiration_places_text">Le tavole si ispirano a cinque ambienti lungo la strada della vimba. La vimba cresceva nell\'acqua salmastra della Baia di Danzica (1). La Bassa Vistola (2) è un\'ampia corrente con banchi di sabbia; la Media Vistola (3) ha isole, salici e lanche. Nella Zona pedemontana (4) il letto diventa ghiaioso e l\'acqua accelera. I Torrenti dei Carpazi (5), freschi e sassosi, erano la meta.</string>
+    <string name="inspiration_neighbours_title">Chi vive nel fiume</string>
+    <string name="inspiration_neighbours_text">Anche i pesci e le piante delle tavole hanno modelli veri. Risalendo la corrente, la vimba incontrava sempre nuovi vicini, perché ognuno ha bisogno di cose diverse. L\'abramide ama l\'acqua lenta e i fondi fangosi. Il barbo resta sopra la ghiaia, nella corrente. Il temolo e lo scazzone cercano acqua fresca e pulita. Le piante danno ossigeno e nascondigli, e molti pesci vi depongono le uova.</string>
+    <string name="inspiration_dam_title">La strada sbarrata</string>
+    <string name="inspiration_dam_text">Per generazioni le vimbe hanno percorso questa strada. Alla fine degli anni Sessanta la diga di Włocławek l\'ha sbarrata sulla Bassa Vistola. Il passaggio per i pesci non ha funzionato. I pesci si fermavano davanti al cemento, e le loro zone di frega erano dall\'altra parte. Più tardi si è provato a riaprire la strada. Oggi alcune vimbe superano di nuovo la diga, ma l\'antico viaggio non è tornato del tutto.</string>
+    <string name="inspiration_thanks_title">Grazie</string>
+    <string name="inspiration_thanks_text">Upstream nasce dai classici rompicapo in cui si fanno scorrere dei pezzi per liberare la strada a uno di loro. Un sentito grazie va a Michael Fogleman, che ha preparato una raccolta di questi rompicapo e l\'ha messa a disposizione di tutti. Le tavole che risolvi nel gioco vengono da lì.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>La vimba non è l\'unico pesce che viaggia così. Anche il salmone, la trota di mare e lo storione crescono in mare e risalgono i fiumi per la frega, cioè per deporre le uova. Il mare offre più cibo; a monte, la ghiaia pulita e l\'acqua veloce proteggono le uova e portano loro ossigeno.</item>
+        <item>Alcuni pesci fanno il contrario, come l\'anguilla europea: cresce nei fiumi e nei laghi e si riproduce in mare. La migrazione dal mare ai fiumi per la frega si chiama anadroma; quella in senso opposto, catadroma.\n\nL\'anguilla nuota per circa 5.000 km, a volte molti di più, fino al Mar dei Sargassi, nell\'Oceano Atlantico. Si ritiene che lì deponga le uova, una sola volta nella vita, e poi muoia. Le correnti portano le larve verso l\'Europa. Perché proprio lì? Nessuno lo sa con certezza.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>Il nome latino della vimba è Vimba vimba. Carlo Linneo ha descritto la specie nel 1758.</item>
+        <item>Vive nei fiumi che sfociano nel Mar Baltico (anche in Svezia e Finlandia), nel Mar Nero e nel Mar Caspio, e, sul Mare del Nord, dall\'Elba all\'Ems.</item>
+        <item>Raccoglie dal fondo soprattutto piccole vongole, chiocciole e larve di insetti.</item>
+        <item>Arriva a circa mezzo metro e quasi 1,5 kg, e può vivere 15 anni.</item>
+        <item>In Polonia la femmina non depone tutte le uova in una volta, ma in due o tre riprese nella stessa stagione.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Un fiume veloce è un buon posto per le uova, ma offre meno cibo della foce, dove le giovani vimbe possono crescere in fretta.\n\nLa vimba non può deporre le uova in mare: le uova hanno bisogno di acqua dolce che scorre. La corrente porta di continuo ossigeno, e i sassi offrono riparo.</item>
+        <item>Un tempo le vimbe della Vistola tornavano numerose dal mare per la frega all\'età di 6 o 7 anni. Dopo la frega, la vimba torna a nutrirsi e può ripartire negli anni successivi. Dalla foce della Vistola al Dunajec, un fiume dei Carpazi, andata e ritorno sono più di 1.500 km: dopo alcuni viaggi così, questo piccolo pesce ha quindi migliaia di chilometri alle spalle.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Quasi tutta l\'acqua della Polonia scorre verso il Mar Baltico. La pioggia che cade su Cracovia, Varsavia o Wrocław ci arriva lungo i fiumi, soprattutto la Vistola o l\'Oder.</item>
+        <item>Molto tempo fa una calotta glaciale copriva il nord della Polonia: uno strato di ghiaccio molto spesso arrivato dalla Scandinavia. Sciogliendosi, ha lasciato colline di sabbia e massi, e conche piene d\'acqua. Così si sono formate la Masuria e altre regioni di laghi.</item>
+        <item>Nonostante i suoi tanti laghi, la Polonia ha poca acqua dolce. Le sue risorse rinnovabili di acqua dolce sono in media di circa 1.600 m³ a persona all\'anno. Sotto i 1.700 m³ c\'è il rischio di scarsità. La Croazia ha quasi 20 volte più acqua dolce rinnovabile per persona.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>La Vistola nasce sul monte Barania Góra, nei Beschidi, e scorre per 1.022 km passando per Cracovia, Varsavia e Toruń. Raccoglie le acque di più di metà della Polonia e riversa in mare in media circa un milione di litri al secondo.</item>
+        <item>La Vistola è uno degli ultimi grandi fiumi d\'Europa che scorrono quasi in modo naturale per lunghi tratti, soprattutto nel corso medio. Costruisce da sola i suoi banchi di sabbia e le sue isole, e le piene li spostano.</item>
+        <item>La Baia di Danzica è salmastra: circa cinque volte meno salata dell\'oceano. Qui l\'acqua del fiume si mescola con quella del mare.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Dai monti al mare un fiume cambia: all\'inizio è stretto, veloce, freddo e pieno di ossigeno; più in basso rallenta, si scalda e trasporta più fango. Per questo, da più di cento anni, i naturalisti dividono i fiumi in zone che prendono il nome da pesci tipici: la trota, il temolo, il barbo e l\'abramide.</item>
+        <item>Nei fiumi, nei laghi e nel mare lungo le coste della Polonia vivono circa 120 specie di pesci, alcune portate dalle persone.\n\nLa maggior parte passa tutta la vita in un solo tipo di acqua: i pesci d\'acqua dolce nei fiumi e nei laghi, i pesci di mare nell\'acqua salata. Solo pochi viaggiatori, tra cui salmone, trota di mare, vimba, storione e anguilla, si spostano regolarmente tra i due ambienti.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>La diga si trova a Włocławek, sulla Bassa Vistola, a circa 270 km dal mare. È stata costruita soprattutto per produrre elettricità.</item>
+        <item>A monte della diga si pescavano in media 16 tonnellate di vimbe all\'anno; dopo la sua costruzione, circa 100 kg.</item>
+        <item>Per salvare la vimba, tra il 1973 e il 1982 circa 50 tonnellate di pesci vivi sono state trasportate su strada oltre la diga, perché raggiungessero le zone di frega e dessero vita a una nuova generazione. Diversi anni dopo, il pescato è aumentato in modo evidente. Il trasporto è cessato quando sono finiti i fondi.</item>
+        <item>Nel 2014 il passaggio per i pesci, una via a piccoli gradini che aggira la diga, è stato ricostruito. Lo usano ventiquattro specie di pesci. In uno studio, la maggior parte delle vimbe marcate entrate nel passaggio è riuscita ad attraversarlo.</item>
+    </string-array>
+    <string name="inspiration_author_title">Dall\'autore</string>
+    <string name="inspiration_author_text">Volevo creare qualcosa di più di un rompicapo. Il viaggio di un piccolo pesce mi ha dato una storia che vale la pena raccontare.\n\nNon sono un naturalista. Ho usato articoli scientifici e altri scritti sulla natura. L\'intelligenza artificiale mi ha aiutato a trovare, analizzare e preparare il materiale.\n\nHai notato un errore, o hai una storia di fiume, conoscenze o illustrazioni da condividere? Scrivimi. Ho idee per un album illustrato sulla natura, nuovi rompicapo e nuovi ambienti. Mi piacerebbe sviluppare il gioco insieme ad altri e accendere la curiosità per la natura, soprattutto nei bambini.</string>
+    <string name="inspiration_author_contact">Contatta l\'autore</string>
+</resources>

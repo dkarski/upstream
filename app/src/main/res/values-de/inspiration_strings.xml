@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Wusstest du schon …</string>
+    <string name="inspiration_facts_back">Zurück</string>
+    <string name="inspiration_position">Seite %1$d von %2$d</string>
+    <string name="inspiration_route_description">Ein Fluss verbindet die Berge mit dem Meer, und Zährten schwimmen flussaufwärts.</string>
+    <string name="inspiration_europe_description">Eine Europakarte: Polen ist schwarz ausgefüllt, mit der Weichsel.</string>
+    <string name="inspiration_places_description">Eine Polenkarte mit der Weichsel und fünf Orten: von 1 an der Mündung bis 5 in den Karpaten.</string>
+    <string name="inspiration_label_sea">Ostsee</string>
+    <string name="inspiration_label_river">Weichsel</string>
+    <string name="inspiration_label_mountains">Karpaten</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Karten: Natural Earth, © OpenStreetMap (ODbL). Stich: 1909.</string>
+    <string name="inspiration_river_title">Der echte Fluss</string>
+    <string name="inspiration_river_text">Die Fische und Pflanzen, die du über das Brett schiebst, leben auch außerhalb davon. Die Welt dieses Spiels ist die Weichsel, der längste Fluss Polens, und der Weg, den ein Fisch namens Zährte über Generationen nahm: vom Meer bis an den Fuß der Berge. Die nächsten Seiten stellen den Fisch und die Orte auf den Brettern vor.</string>
+    <string name="inspiration_hero_title">Ein kleiner Fisch gegen den Strom</string>
+    <string name="inspiration_hero_text">Beim Entwickeln des Spiels probierte sein Autor verschiedene Themen für das Rätsel aus. Fische boten auf einem Schwarz-Weiß-Bildschirm die meisten Möglichkeiten. Doch sie zu verschieben musste einen Sinn haben. So begann die Suche nach Fischen, die wirklich weit flussaufwärts wandern. Sie führte zur Weichsel und zur Zährte. Falls dir der Name nichts sagt, ist das kein Wunder.</string>
+    <string name="inspiration_certa_title">Und so sieht sie wirklich aus</string>
+    <string name="inspiration_certa_text">Die Zährte ist eine schlanke, silbrige Verwandte der Brachse. Man erkennt sie an ihrer Nase: Fleischig und rundlich ragt sie über ein Maul, das sich nach unten öffnet. Unter dem Schwanzende verläuft eine lange Flosse. Die meiste Zeit des Jahres ist sie unauffällig, doch zum Laichen macht sie sich schick: Bei den Männchen wird der Rücken dunkel und die Wangen werden orange.</string>
+    <string name="inspiration_journey_title">Vom Meer in die Berge</string>
+    <string name="inspiration_journey_text">Das Leben einer Weichsel-Zährte begann auf Kies in den Nebenflüssen der Karpaten. Nur wenige Zentimeter lang, wanderte sie zum Meer hinab und wuchs mehrere Jahre lang im nahrungsreichen, leicht salzigen Wasser vor der Flussmündung. Ausgewachsen machte sie sich auf den Rückweg: Hunderte Kilometer flussaufwärts zu den Kiesschnellen, wo eine neue Generation entstehen konnte.</string>
+    <string name="inspiration_poland_title">Das Land der Weichsel</string>
+    <string name="inspiration_poland_text">Die Weichsel fließt durch Polen, ein Land in Mitteleuropa zwischen der Ostsee im Norden und Bergen im Süden.</string>
+    <string name="inspiration_places_title">Fünf Orte</string>
+    <string name="inspiration_places_text">Die Bretter greifen fünf Lebensräume auf dem Weg der Zährte auf. Aufgewachsen ist sie im brackigen Wasser der Danziger Bucht (1). Die Untere Weichsel (2) ist ein breiter Strom mit Sandbänken; die Mittlere Weichsel (3) hat Inseln, Weiden und Altarme. Im Vorgebirge (4) wird der Grund kiesig und das Wasser schneller. Die kühlen, steinigen Karpatenbäche (5) waren das Ziel.</string>
+    <string name="inspiration_neighbours_title">Wer im Fluss lebt</string>
+    <string name="inspiration_neighbours_text">Auch die Fische und Pflanzen auf den Brettern haben echte Vorbilder. Auf dem Weg flussaufwärts kam die Zährte immer wieder an neuen Nachbarn vorbei, denn jeder braucht etwas anderes. Brachsen mögen langsames Wasser und schlammigen Grund. Barben bleiben über Kies in der Strömung. Äschen und Groppen suchen kühles, sauberes Wasser. Pflanzen geben Sauerstoff und Verstecke, und viele Fische legen ihre Eier an ihnen ab.</string>
+    <string name="inspiration_dam_title">Der versperrte Weg</string>
+    <string name="inspiration_dam_text">Über Generationen wanderte die Zährte auf diesem Weg. Ende der 1960er-Jahre versperrte ihn der Staudamm von Włocławek an der unteren Weichsel. Der Fischpass versagte. Die Fische blieben vor dem Beton stehen, und ihre Laichplätze lagen auf der anderen Seite. Später versuchte man, den Weg wieder zu öffnen. Heute kommen einige Zährten wieder am Staudamm vorbei, doch die alte Wanderung ist nicht vollständig zurückgekehrt.</string>
+    <string name="inspiration_thanks_title">Danke</string>
+    <string name="inspiration_thanks_text">Upstream ist aus klassischen Rätseln entstanden, in denen man Teile verschiebt, um einem von ihnen den Weg frei zu machen. Herzlicher Dank geht an Michael Fogleman, der eine Sammlung solcher Rätsel erstellt und öffentlich zugänglich gemacht hat. Die Bretter, die du im Spiel löst, stammen daraus.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>Die Zährte ist nicht der einzige Fisch, der so wandert. Auch Lachs, Meerforelle und Stör wachsen im Meer auf und schwimmen zum Laichen, also zum Eierlegen, in die Flüsse. Das Meer bietet mehr Nahrung; flussaufwärts schützen sauberer Kies und schnelles Wasser die Eier und versorgen sie mit Sauerstoff.</item>
+        <item>Manche Fische machen es umgekehrt, etwa der Europäische Aal: Er wächst in Flüssen und Seen auf und pflanzt sich im Meer fort. Die Wanderung vom Meer in die Flüsse zum Laichen nennt man anadrom, die in die Gegenrichtung katadrom.\n\nDer Aal schwimmt etwa 5.000 km, manchmal weit mehr, zur Sargassosee im Atlantik. Man nimmt an, dass er dort laicht, einmal im Leben, und stirbt. Strömungen tragen die Larven Richtung Europa. Warum gerade dort? Niemand weiß es sicher.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>Der lateinische Name der Zährte ist Vimba vimba. Carl von Linné beschrieb die Art 1758.</item>
+        <item>Sie lebt in Flüssen, die in die Ostsee (auch in Schweden und Finnland), ins Schwarze und ins Kaspische Meer münden, sowie in den Flüssen von der Elbe bis zur Ems an der Nordsee.</item>
+        <item>Vom Grund sammelt sie meist kleine Muscheln, Schnecken und Insektenlarven auf.</item>
+        <item>Sie wird etwa einen halben Meter lang und fast 1,5 kg schwer und kann 15 Jahre alt werden.</item>
+        <item>In Polen legt das Weibchen nicht alle Eier auf einmal ab, sondern in zwei oder drei Portionen in einer Saison.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Ein schneller Fluss ist ein guter Ort für Eier, bietet aber weniger Nahrung als die Mündung, wo junge Zährten schnell wachsen können.\n\nIm Meer kann die Zährte nicht laichen: Ihre Eier brauchen fließendes Süßwasser. Die Strömung bringt ständig Sauerstoff, und die Steine geben Schutz.</item>
+        <item>Weichsel-Zährten kehrten früher mit 6 oder 7 Jahren in großer Zahl zum Laichen aus dem Meer zurück. Nach dem Laichen kehrt eine Zährte zum Fressen zurück und kann in späteren Jahren erneut aufbrechen. Von der Weichselmündung zum Dunajec, einem Karpatenfluss, und zurück sind es über 1.500 km. Nach einigen solchen Reisen hat dieser kleine Fisch also Tausende Kilometer hinter sich.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Fast alles Wasser Polens fließt in die Ostsee. Regen, der auf Krakau, Warschau oder Breslau fällt, gelangt über Flüsse dorthin, meist über die Weichsel oder die Oder.</item>
+        <item>Vor langer Zeit bedeckte ein Eisschild den Norden Polens: eine sehr dicke Eisschicht, die sich von Skandinavien aus ausgebreitet hatte. Als er schmolz, ließ er Hügel aus Sand und Felsblöcken und mit Wasser gefüllte Senken zurück. So entstanden Masuren und andere Seenplatten.</item>
+        <item>Trotz seiner vielen Seen hat Polen wenig Süßwasser. Seine erneuerbaren Süßwasservorräte betragen im Schnitt etwa 1.600 m³ pro Person und Jahr. Unter 1.700 m³ droht Knappheit. Kroatien hat pro Person fast 20-mal so viel erneuerbares Süßwasser.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>Die Weichsel entspringt am Berg Barania Góra in den Beskiden und fließt 1.022 km weit, vorbei an Krakau, Warschau und Thorn. Sie entwässert mehr als die Hälfte Polens und ergießt im Schnitt etwa eine Million Liter pro Sekunde ins Meer.</item>
+        <item>Die Weichsel ist einer der letzten großen Flüsse Europas, die auf langen Strecken fast natürlich fließen, besonders im Mittellauf. Sie baut ihre eigenen Sandbänke und Inseln, und Hochwasser verlagern sie.</item>
+        <item>Die Danziger Bucht ist brackig: etwa fünfmal weniger salzig als der Ozean. Hier mischt sich Flusswasser mit dem Meer.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Von den Bergen bis zum Meer verändert sich ein Fluss: Zuerst ist er schmal, schnell, kalt und voller Sauerstoff; weiter unten wird er langsamer, wärmer und führt mehr Schlamm. Deshalb teilen Naturforscher Flüsse seit über hundert Jahren in Regionen ein, die nach typischen Fischen benannt sind: Forelle, Äsche, Barbe und Brachse.</item>
+        <item>Etwa 120 Fischarten leben in Polens Flüssen, Seen und Küstengewässern, manche davon vom Menschen eingeführt.\n\nDie meisten verbringen ihr ganzes Leben in einer Art von Wasser: Süßwasserfische in Flüssen und Seen, Meeresfische im Salzwasser. Nur eine Handvoll Wanderer, darunter Lachs, Meerforelle, Zährte, Stör und Aal, wechselt regelmäßig zwischen beiden.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>Der Staudamm steht bei Włocławek an der unteren Weichsel, etwa 270 km vom Meer entfernt. Er wurde vor allem zur Stromerzeugung gebaut.</item>
+        <item>Oberhalb des Staudamms wurden im Schnitt 16 Tonnen Zährten pro Jahr gefangen; nach dem Bau des Damms etwa 100 kg.</item>
+        <item>Um die Zährte zu retten, wurden 1973–1982 etwa 50 Tonnen lebende Fische per Lastwagen am Damm vorbeigebracht, damit sie die Laichplätze erreichen und eine neue Generation beginnen konnten. Einige Jahre später stiegen die Fänge deutlich. Als das Geld ausging, endeten die Transporte.</item>
+        <item>2014 wurde der Fischpass, ein Weg um den Damm mit niedrigen Stufen, umgebaut. Ihn nutzen 24 Fischarten. In einer Studie schafften es die meisten markierten Zährten, die in den Fischpass schwammen, hindurch.</item>
+    </string-array>
+    <string name="inspiration_author_title">Vom Autor</string>
+    <string name="inspiration_author_text">Ich wollte mehr machen als ein Rätsel. Die Reise eines kleinen Fisches gab mir eine Geschichte, die es wert ist, erzählt zu werden.\n\nIch bin kein Naturforscher. Ich habe wissenschaftliche Arbeiten und andere Texte über die Natur genutzt. Künstliche Intelligenz hat mir geholfen, das Material zu finden, auszuwerten und aufzubereiten.\n\nHast du einen Fehler entdeckt oder eine Flussgeschichte, Wissen oder Illustrationen zu teilen? Bitte schreib mir. Ich habe Ideen für ein illustriertes Naturalbum, neue Rätsel und Lebensräume. Ich würde das Spiel gern mit anderen weiterentwickeln und Neugier auf die Natur wecken, besonders bei Kindern.</string>
+    <string name="inspiration_author_contact">Dem Autor schreiben</string>
+</resources>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Short UI checks on the device, only in the separate .test app (./gradlew :app:installDebug -PtestInstall).
+"""Short UI checks on the device, only in the separate .test app (build assembleDebug -PtestInstall, then install on one serial; docs/DEVICE.md).
 
     python3 scripts/uitest.py smoke        # first launch > game > menu > settings/language/about pages/licence document and back
 
@@ -17,6 +17,9 @@ import sys
 import tempfile
 import time
 from pathlib import Path
+from kompakt_device import Device
+
+_device = Device()
 
 ROOT = Path(__file__).resolve().parent.parent
 import os
@@ -31,7 +34,7 @@ _tree = None  # cached nodes of the last dump; any adb call that can change the 
 
 def _run(args, raw=False):
     t = time.time()
-    out = subprocess.run(["adb", *args], capture_output=True).stdout
+    out = _device.run(*args, raw=True)
     STATS["adb"] += 1; STATS["adb_s"] += time.time() - t
     return out if raw else out.decode(errors="replace")
 
@@ -49,13 +52,12 @@ def pause(seconds):
 
 
 def stats():
-    return (f"adb calls {STATS['adb']}, UI dumps {STATS['dumps']} ({STATS['dump_s']:.0f} s), other adb {STATS['adb_s'] - STATS['dump_s']:.0f} s, "
+    return (f"UI adb calls (readiness checks excluded) {STATS['adb']}, UI dumps {STATS['dumps']} ({STATS['dump_s']:.0f} s), other adb {STATS['adb_s'] - STATS['dump_s']:.0f} s, "
             f"sleeps {STATS['sleep_s']:.0f} s")
 
 
 def wake():
-    adb("shell", "input", "keyevent", "KEYCODE_WAKEUP"); pause(0.5)
-    adb("shell", "wm", "dismiss-keyguard"); pause(0.5)
+    _device.ready()
 
 
 def start():
@@ -69,6 +71,7 @@ def kill():
 def nodes(fresh=False):
     """The UI tree. One `uiautomator dump` costs ~2.6 s on the Kompakt whatever the method, so it is the unit of cost:
     the tree is cached until something that can change the screen is sent, and a flow asserts several things per dump."""
+    _device.ready(package=APP)
     global _tree
     if _tree is not None and not fresh:
         return _tree
@@ -151,7 +154,7 @@ def ok(condition, message):
 def shot(name):
     path = Path(name) if "/" in name else SHOTS / name
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.with_suffix(".png").write_bytes(adb("exec-out", "screencap", "-p", raw=True))
+    _device.ready(package=APP, screenshot=path.with_suffix(".png"))
 
 
 def sheet(out, *names, columns=5):
@@ -171,12 +174,15 @@ def _put(local, remote):
 FIXTURES = ROOT / "scripts/fixtures"
 
 
-def reset(language=None, vibration=None, intro_seen=False, fixture=None):
+def reset(language=None, vibration=None, intro_seen=False, fixture=None, control=None):
     """Clears the .test app, writes its settings (data/SettingsStore.kt) and, with [fixture], a saved-game state.
 
     Fixtures (scripts/fixtures/<name>/) are written by the real PuzzleStore in E2eFixturesTest, never by this script.
     One adb shell call does the clearing and the copying; the files are pushed first."""
     entries = []
+    if control is not None:
+        assert control in ("Tap", "Drag", "DragAndTap")
+        entries.append(f'    <string name="control">{control}</string>')
     if language is not None:
         entries.append(f'    <string name="language">{language}</string>')
     if vibration is not None:

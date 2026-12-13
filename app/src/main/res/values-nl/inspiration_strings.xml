@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Wist je dat…</string>
+    <string name="inspiration_facts_back">Terug</string>
+    <string name="inspiration_position">Pagina %1$d van %2$d</string>
+    <string name="inspiration_route_description">Een rivier verbindt de bergen met de zee, en blauwneuzen zwemmen stroomopwaarts.</string>
+    <string name="inspiration_europe_description">Een kaart van Europa: Polen is zwart gekleurd, met de Wisła.</string>
+    <string name="inspiration_places_description">Een kaart van Polen met de Wisła en vijf plaatsen: van 1 bij de riviermond tot 5 in de Karpaten.</string>
+    <string name="inspiration_label_sea">Oostzee</string>
+    <string name="inspiration_label_river">Wisła</string>
+    <string name="inspiration_label_mountains">Karpaten</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Kaarten: Natural Earth, © OpenStreetMap (ODbL). Gravure: 1909.</string>
+    <string name="inspiration_river_title">De echte rivier</string>
+    <string name="inspiration_river_text">De vissen en planten die je over het bord schuift, leven ook daarbuiten. De wereld van dit spel is de Wisła, de langste rivier van Polen, en de route die een vis met de naam blauwneus generaties lang aflegde: van de zee tot de voet van de bergen. De volgende pagina’s stellen de vis en de plaatsen op de borden voor.</string>
+    <string name="inspiration_hero_title">Een kleine vis stroomopwaarts</string>
+    <string name="inspiration_hero_text">Bij het ontwerpen van het spel probeerde de maker verschillende thema’s voor de puzzel uit. Vissen boden de meeste mogelijkheden op een zwart-witscherm. Maar het verschuiven ervan moest iets betekenen. Zo begon de zoektocht naar vissen die echt ver stroomopwaarts trekken. Die leidde naar de Wisła, en naar de blauwneus. Als die naam je niets zegt, is dat niet vreemd.</string>
+    <string name="inspiration_certa_title">En dit is de echte</string>
+    <string name="inspiration_certa_text">De blauwneus is een slanke, zilverkleurige verwant van de brasem. Je herkent de vis aan de neus: vlezig en rond steekt die uit boven een bek die aan de onderkant opengaat. Onder het staarteinde loopt een lange vin. Het grootste deel van het jaar is de blauwneus onopvallend, maar voor de paai maakt de vis zich mooi: de rug van de mannetjes wordt donker en hun wangen worden oranje.</string>
+    <string name="inspiration_journey_title">Van de zee naar de bergen</string>
+    <string name="inspiration_journey_text">Een blauwneus uit de Wisła begon zijn leven op grind in de zijrivieren in de Karpaten. Slechts een paar centimeter lang zwom hij af naar zee, waar hij enkele jaren groeide in het voedselrijke, licht zoute water voor de riviermond. Eenmaal volwassen begon hij aan de terugweg: honderden kilometers stroomopwaarts naar de grindstroomversnellingen, waar een nieuwe generatie kon beginnen.</string>
+    <string name="inspiration_poland_title">Het land van de Wisła</string>
+    <string name="inspiration_poland_text">De Wisła stroomt door Polen, een land in Midden-Europa tussen de Oostzee in het noorden en bergen in het zuiden.</string>
+    <string name="inspiration_places_title">Vijf plaatsen</string>
+    <string name="inspiration_places_text">De borden zijn geïnspireerd op vijf leefgebieden langs de route van de blauwneus. Hij groeide op in het brakke water van de Golf van Gdańsk (1). De Beneden-Wisła (2) is een brede stroom met zandbanken; de Midden-Wisła (3) heeft eilanden, wilgen en oude rivierarmen. In de Uitlopers (4) verandert de bodem in grind en gaat het water sneller. De koele, stenige Karpatenbeken (5) waren het doel.</string>
+    <string name="inspiration_neighbours_title">Wie er in de rivier leeft</string>
+    <string name="inspiration_neighbours_text">Ook de vissen en planten op de borden hebben echte voorbeelden. Op weg stroomopwaarts kwam de blauwneus steeds langs nieuwe buren, want elk heeft iets anders nodig. Brasems houden van traag water en een modderige bodem. Barbelen blijven boven grind in de stroming. Vlagzalm en rivierdonderpad zoeken koel, schoon water. Planten geven zuurstof en schuilplaatsen, en veel vissen leggen er hun eitjes op.</string>
+    <string name="inspiration_dam_title">De versperde weg</string>
+    <string name="inspiration_dam_text">Generaties lang trok de blauwneus langs deze route. Aan het eind van de jaren zestig versperde de dam bij Włocławek de weg op de benedenloop van de Wisła. De vispassage werkte niet. De vissen bleven steken bij het beton, en hun paaiplaatsen lagen aan de andere kant. Later probeerde men de route weer te openen. Nu komen sommige blauwneuzen weer langs de dam, maar de oude trek is niet helemaal teruggekeerd.</string>
+    <string name="inspiration_thanks_title">Dank je wel</string>
+    <string name="inspiration_thanks_text">Upstream is voortgekomen uit klassieke puzzels waarin je stukken verschuift om de weg vrij te maken voor een ervan. Hartelijk dank aan Michael Fogleman, die een verzameling van zulke puzzels heeft gemaakt en openbaar beschikbaar heeft gesteld. De borden die je in het spel oplost, komen daaruit.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>De blauwneus is niet de enige vis die zo trekt. Ook zalm, zeeforel en steur groeien op in zee en zwemmen de rivieren op om te paaien, dat wil zeggen eitjes te leggen. De zee biedt meer voedsel; stroomopwaarts beschermen schoon grind en snel water de eitjes en geven ze zuurstof.</item>
+        <item>Sommige vissen doen het andersom, zoals de Europese paling: die groeit op in rivieren en meren en plant zich voort in zee. Van zee de rivieren op trekken om te paaien heet anadrome trek; de omgekeerde weg heet katadroom.\n\nDe paling zwemt ongeveer 5.000 km, soms veel meer, naar de Sargassozee in de Atlantische Oceaan. Men denkt dat hij daar paait, eens in zijn leven, en sterft. Stromingen voeren de larven naar Europa. Waarom daar? Niemand weet het zeker.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>De Latijnse naam van de blauwneus is Vimba vimba. Carl Linnaeus beschreef de soort in 1758.</item>
+        <item>De vis leeft in rivieren die uitmonden in de Oostzee (ook in Zweden en Finland), de Zwarte en de Kaspische Zee, en in de rivieren van de Elbe tot de Eems bij de Noordzee.</item>
+        <item>De blauwneus pikt vooral kleine schelpdieren, slakken en insectenlarven van de bodem.</item>
+        <item>De vis wordt ongeveer een halve meter lang en bijna 1,5 kg zwaar, en kan 15 jaar leven.</item>
+        <item>In Polen legt het vrouwtje niet al haar eitjes tegelijk, maar in twee of drie porties in één seizoen.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Een snelle rivier is een goede plek voor eitjes, maar biedt minder voedsel dan de riviermond, waar jonge blauwneuzen snel kunnen groeien.\n\nDe blauwneus kan niet in zee paaien: de eitjes hebben zoet, stromend water nodig. De stroming voert steeds zuurstof aan, en de stenen geven beschutting.</item>
+        <item>Blauwneuzen uit de Wisła keerden vroeger in grote aantallen uit zee terug om te paaien op een leeftijd van 6 of 7 jaar. Na het paaien gaat een blauwneus terug om te eten en kan in latere jaren opnieuw vertrekken. Van de monding van de Wisła naar de Dunajec, een rivier in de Karpaten, en terug is meer dan 1.500 km. Na een paar van zulke tochten heeft deze kleine vis dus duizenden kilometers achter zich.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Bijna al het water van Polen stroomt naar de Oostzee. Regen die op Krakau, Warschau of Wrocław valt, komt daar via rivieren terecht, meestal via de Wisła of de Oder.</item>
+        <item>Lang geleden bedekte een ijskap het noorden van Polen: een zeer dikke laag ijs die zich vanuit Scandinavië had uitgebreid. Toen het ijs smolt, liet het heuvels van zand en keien achter, en kuilen vol water. Zo ontstonden Mazurië en andere merengebieden.</item>
+        <item>Ondanks de vele meren heeft Polen weinig zoet water. De hernieuwbare voorraad zoet water is gemiddeld ongeveer 1.600 m³ per persoon per jaar. Onder 1.700 m³ dreigt een tekort. Kroatië heeft per persoon bijna 20 keer zoveel hernieuwbaar zoet water.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>De Wisła ontspringt op de Barania Góra in de Beskiden en stroomt 1.022 km lang, langs Krakau, Warschau en Toruń. De rivier voert het water af van meer dan de helft van Polen en stort gemiddeld ongeveer een miljoen liter per seconde in zee.</item>
+        <item>De Wisła is een van de laatste grote rivieren van Europa die over lange stukken bijna natuurlijk stromen, vooral in de middenloop. De rivier bouwt haar eigen zandbanken en eilanden, en overstromingen verplaatsen ze.</item>
+        <item>De Golf van Gdańsk is brak: ongeveer vijf keer minder zout dan de oceaan. Hier mengt rivierwater zich met de zee.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Van de bergen tot de zee verandert een rivier: eerst is hij smal, snel, koud en vol zuurstof; verder stroomafwaarts wordt hij trager en warmer en voert hij meer slib mee. Daarom verdelen natuuronderzoekers rivieren al meer dan honderd jaar in zones die naar kenmerkende vissen zijn genoemd: forel, vlagzalm, barbeel en brasem.</item>
+        <item>In de rivieren, meren en kustwateren van Polen leven ongeveer 120 vissoorten, waarvan sommige door mensen zijn ingevoerd.\n\nDe meeste brengen hun hele leven door in één soort water: zoetwatervissen in rivieren en meren, zeevissen in zout water. Slechts een handvol trekkers, waaronder zalm, zeeforel, blauwneus, steur en paling, gaat regelmatig van het ene naar het andere.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>De dam staat bij Włocławek, op de benedenloop van de Wisła, ongeveer 270 km van zee. Hij is vooral gebouwd om elektriciteit op te wekken.</item>
+        <item>Boven de dam werd gemiddeld 16 ton blauwneus per jaar gevangen; toen de dam er eenmaal stond, ongeveer 100 kg.</item>
+        <item>Om de blauwneus te redden werd in 1973–1982 ongeveer 50 ton levende vis over de weg voorbij de dam gebracht, om de paaiplaatsen te bereiken en een nieuwe generatie te beginnen. Enkele jaren later stegen de vangsten duidelijk. Toen het geld op was, stopte het vervoer.</item>
+        <item>In 2014 werd de vispassage, een weg om de dam heen met lage treden, verbouwd. Die wordt door 24 vissoorten gebruikt. In één onderzoek kwamen de meeste gemerkte blauwneuzen die de vispassage inzwommen er helemaal doorheen.</item>
+    </string-array>
+    <string name="inspiration_author_title">Van de auteur</string>
+    <string name="inspiration_author_text">Ik wilde meer maken dan een puzzel. De reis van een kleine vis gaf me een verhaal dat het vertellen waard is.\n\nIk ben geen natuuronderzoeker. Ik heb wetenschappelijke artikelen en andere teksten over de natuur gebruikt. Kunstmatige intelligentie heeft me geholpen het materiaal te vinden, te analyseren en te bewerken.\n\nZie je een fout, of heb je een rivierverhaal, kennis of illustraties om te delen? Schrijf me gerust. Ik heb ideeën voor een geïllustreerd natuuralbum, nieuwe puzzels en leefgebieden. Ik zou het spel graag samen met anderen verder ontwikkelen en nieuwsgierigheid naar de natuur wekken, vooral bij kinderen.</string>
+    <string name="inspiration_author_contact">Schrijf de auteur</string>
+</resources>

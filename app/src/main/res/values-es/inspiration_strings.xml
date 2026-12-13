@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">¿Sabías que…?</string>
+    <string name="inspiration_facts_back">Atrás</string>
+    <string name="inspiration_position">Página %1$d de %2$d</string>
+    <string name="inspiration_route_description">Un río une las montañas y el mar, con vimbas que nadan contra la corriente.</string>
+    <string name="inspiration_europe_description">Mapa de Europa: Polonia rellena de negro, con el Vístula.</string>
+    <string name="inspiration_places_description">Mapa de Polonia con el Vístula y cinco lugares: del 1, en la desembocadura, al 5, en los Cárpatos.</string>
+    <string name="inspiration_label_sea">Mar Báltico</string>
+    <string name="inspiration_label_river">Vístula</string>
+    <string name="inspiration_label_mountains">Cárpatos</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Mapas: Natural Earth, © OpenStreetMap (ODbL). Grabado: 1909.</string>
+    <string name="inspiration_river_title">El río de verdad</string>
+    <string name="inspiration_river_text">Los peces y las plantas que deslizas por el tablero también viven fuera de él. El mundo de este juego es el Vístula, el río más largo de Polonia, y el camino que un pez llamado vimba recorrió durante generaciones: desde el mar hasta el pie de las montañas. Las páginas siguientes presentan al pez y los lugares de los tableros.</string>
+    <string name="inspiration_hero_title">Un pececillo contra la corriente</string>
+    <string name="inspiration_hero_text">Mientras diseñaba el juego, su autor probó varios temas para el rompecabezas. Los peces eran los que más posibilidades ofrecían en una pantalla en blanco y negro. Pero moverlos tenía que significar algo. Así empezó la búsqueda de peces que de verdad recorren un largo camino río arriba. Esa búsqueda llevó al Vístula y a la vimba. Si el nombre no te dice nada, no es de extrañar.</string>
+    <string name="inspiration_certa_title">Y así es en realidad</string>
+    <string name="inspiration_certa_text">La vimba es un pariente esbelto y plateado de la brema. Se reconoce por el morro: carnoso y redondeado, sobresale por encima de una boca que se abre por debajo. Una aleta larga recorre la parte de abajo, hacia la cola. Discreta casi todo el año, se engalana para desovar: a los machos se les oscurece el lomo y las mejillas se les vuelven naranjas.</string>
+    <string name="inspiration_journey_title">Del mar a las montañas</string>
+    <string name="inspiration_journey_text">Una vimba del Vístula empezaba su vida sobre la grava de los afluentes de los Cárpatos. Con solo unos centímetros, bajaba hasta el mar y crecía durante varios años en las aguas ligeramente saladas y ricas en alimento frente a la desembocadura. Ya adulta, emprendía el regreso: cientos de kilómetros río arriba hasta los rápidos de grava, donde podía empezar una nueva generación.</string>
+    <string name="inspiration_poland_title">La tierra del Vístula</string>
+    <string name="inspiration_poland_text">El Vístula atraviesa Polonia, un país de Europa Central situado entre el mar Báltico, al norte, y las montañas, al sur.</string>
+    <string name="inspiration_places_title">Cinco lugares</string>
+    <string name="inspiration_places_text">Los tableros se inspiran en cinco hábitats del recorrido de la vimba. Esta crecía en las aguas salobres de la bahía de Gdansk (1). El Bajo Vístula (2) es una corriente ancha con bancos de arena; el curso medio del Vístula (3) tiene islas, sauces y brazos muertos. En el Piedemonte (4) el lecho se vuelve de grava y el agua se acelera. Los Arroyos de los Cárpatos (5), frescos y pedregosos, eran la meta.</string>
+    <string name="inspiration_neighbours_title">Quién vive en el río</string>
+    <string name="inspiration_neighbours_text">Los peces y las plantas de los tableros también tienen modelos reales. Al nadar río arriba, la vimba iba encontrando nuevos vecinos, porque cada uno necesita algo distinto. A las bremas les gustan el agua lenta y los fondos fangosos. Los barbos se quedan sobre la grava, en plena corriente. El tímalo y el cavilat buscan agua fresca y limpia. Las plantas dan oxígeno y escondites, y muchos peces ponen sus huevos en ellas.</string>
+    <string name="inspiration_dam_title">El camino cerrado</string>
+    <string name="inspiration_dam_text">Durante generaciones, la vimba recorrió este camino. A finales de los años sesenta, la presa de Włocławek lo cerró en el Bajo Vístula. El paso para peces fracasó. Los peces se detenían ante el hormigón, y sus zonas de desove quedaban al otro lado. Más tarde se intentó reabrir el camino. Hoy algunas vimbas vuelven a superar la presa, pero el antiguo viaje no se ha recuperado del todo.</string>
+    <string name="inspiration_thanks_title">Gracias</string>
+    <string name="inspiration_thanks_text">Upstream nace de los rompecabezas clásicos en los que se deslizan piezas para abrir paso a una de ellas. Muchas gracias a Michael Fogleman por preparar una colección de estos rompecabezas y ponerla a disposición del público. Los tableros que resuelves en el juego proceden de ella.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>La vimba no es el único pez que viaja así. El salmón, el reo y el esturión también crecen en el mar y remontan los ríos para desovar, es decir, para poner sus huevos. El mar ofrece más alimento; río arriba, la grava limpia y el agua rápida protegen los huevos y les dan oxígeno.</item>
+        <item>Algunos peces lo hacen al revés, como la anguila europea: crece en ríos y lagos y se reproduce en el mar. Ir del mar a los ríos para desovar se llama migración anádroma; el camino contrario, catádroma.\n\nLa anguila nada unos 5000 km, a veces muchos más, hasta el mar de los Sargazos, en el Atlántico. Se cree que allí desova, una sola vez en su vida, y muere. Las corrientes llevan las larvas hacia Europa. ¿Por qué allí? Nadie lo sabe con seguridad.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>El nombre latino de la vimba es Vimba vimba. Carlos Linneo describió la especie en 1758.</item>
+        <item>Vive en ríos que desembocan en el Báltico (también en Suecia y Finlandia), en el mar Negro y el mar Caspio, y en los ríos que van del Elba al Ems, junto al mar del Norte.</item>
+        <item>Recoge del fondo sobre todo pequeñas almejas, caracoles y larvas de insectos.</item>
+        <item>Llega a medir cerca de medio metro y a pesar casi 1,5 kg, y puede vivir 15 años.</item>
+        <item>En Polonia la hembra no pone todos sus huevos de una vez, sino en dos o tres tandas en una misma temporada.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Un río rápido es un buen lugar para los huevos, pero ofrece menos alimento que la desembocadura, donde las vimbas jóvenes pueden crecer deprisa.\n\nLa vimba no puede desovar en el mar: sus huevos necesitan agua dulce y en movimiento. La corriente trae oxígeno sin parar y las piedras dan refugio.</item>
+        <item>Las vimbas del Vístula solían volver del mar en gran número para desovar con 6 o 7 años. Después del desove, la vimba vuelve a alimentarse y puede partir de nuevo en años posteriores. Ir desde la desembocadura del Vístula hasta el Dunajec, un río de los Cárpatos, y volver supone más de 1500 km, así que, tras unos cuantos viajes como este, este pequeño pez lleva miles de kilómetros a sus espaldas.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Casi toda el agua de Polonia va a parar al Báltico. La lluvia que cae en Cracovia, Varsovia o Breslavia llega allí por los ríos, sobre todo por el Vístula o el Óder.</item>
+        <item>Hace mucho tiempo, un manto de hielo cubría el norte de Polonia: una capa de hielo muy gruesa que se extendió desde Escandinavia. Al derretirse, dejó colinas de arena y rocas, y hondonadas llenas de agua. Así se formaron Masuria y otras regiones de lagos.</item>
+        <item>A pesar de sus muchos lagos, Polonia tiene poca agua dulce. Sus recursos renovables de agua dulce rondan de media los 1600 m³ por persona al año. Por debajo de 1700 m³ hay riesgo de escasez. Croacia tiene casi 20 veces más agua dulce renovable por persona.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>El Vístula nace en el monte Barania Góra, en los montes Beskides, y recorre 1022 km pasando por Cracovia, Varsovia y Toruń. Recoge el agua de más de la mitad de Polonia y vierte en el mar, de media, alrededor de un millón de litros por segundo.</item>
+        <item>El Vístula es uno de los últimos grandes ríos de Europa que fluyen de forma casi natural en largos tramos, sobre todo en su curso medio. Forma sus propios bancos de arena e islas, y las crecidas los cambian de sitio.</item>
+        <item>La bahía de Gdansk es salobre: unas cinco veces menos salada que el océano. Aquí el agua del río se mezcla con la del mar.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>De las montañas al mar, un río cambia: al principio es estrecho, rápido, frío y lleno de oxígeno; más abajo se vuelve lento, se calienta y arrastra más barro. Por eso, desde hace más de cien años, los naturalistas dividen los ríos en zonas con el nombre de peces típicos: la trucha, el tímalo, el barbo y la brema.</item>
+        <item>En los ríos, los lagos y las aguas costeras de Polonia viven unas 120 especies de peces, algunas introducidas por las personas.\n\nLa mayoría pasan toda su vida en un solo tipo de agua: los peces de agua dulce en ríos y lagos, los marinos en agua salada. Solo un puñado de viajeros, entre ellos el salmón, el reo, la vimba, el esturión y la anguila, pasan habitualmente de una a otra.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>La presa está en Włocławek, en el Bajo Vístula, a unos 270 km del mar. Se construyó sobre todo para producir electricidad.</item>
+        <item>Por encima de la presa se pescaban de media 16 toneladas de vimba al año; una vez construida la presa, unos 100 kg.</item>
+        <item>Para salvar a la vimba, entre 1973 y 1982 se transportaron por carretera unas 50 toneladas de peces vivos al otro lado de la presa, para que llegaran a las zonas de desove y dieran origen a una nueva generación. Varios años después, las capturas aumentaron claramente. El transporte se interrumpió cuando se acabó el dinero.</item>
+        <item>En 2014 se reconstruyó el paso para peces, una vía que rodea la presa con escalones bajos. Lo utilizan veinticuatro especies de peces. En un estudio, la mayoría de las vimbas marcadas que entraron en el paso lograron atravesarlo.</item>
+    </string-array>
+    <string name="inspiration_author_title">Del autor</string>
+    <string name="inspiration_author_text">Quería hacer algo más que un rompecabezas. El viaje de un pececillo me dio una historia que merecía la pena contar.\n\nNo soy naturalista. He recurrido a artículos científicos y a otros textos sobre la naturaleza. La inteligencia artificial me ayudó a encontrar, analizar y preparar el material.\n\n¿Has visto un error o tienes una historia del río, conocimientos o ilustraciones que compartir? Escríbeme, por favor. Tengo ideas para un álbum ilustrado de naturaleza y para nuevos rompecabezas y hábitats. Me encantaría desarrollar el juego con otras personas y despertar la curiosidad por la naturaleza, sobre todo en los niños.</string>
+    <string name="inspiration_author_contact">Escribir al autor</string>
+</resources>

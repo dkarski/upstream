@@ -1,0 +1,13 @@
+# Labels on buttons and rows: their length against English is limited (translate.py).
+game_undo
+game_restart
+game_restart_confirm
+game_next
+settings_controls
+control_both
+control_drag
+control_tap
+tutorial_skip
+tutorial_next
+tutorial_back
+tutorial_done

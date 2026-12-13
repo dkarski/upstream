@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # One entry point for the test profiles. Profiles are independent; run only what the change needs
+# (see CONTRIBUTING.md).
 #
 #   scripts/test.sh unit [FILTER]   JVM rules: game, controller (model-based), navigation, catalog   (seconds)
 #   scripts/test.sh integration     real files: PuzzleStore crash/recovery, E2E fixtures in sync      (seconds)
