@@ -15,7 +15,9 @@ signed and released.
 
 <!-- After the first signed release, replace the line below with the certificate fingerprint printed by
 scripts/make-keystore.sh (the same value as RELEASE_CERT_SHA256), in an indented block. -->
-Production signing certificate SHA-256: not published yet (no signed release).
+Production signing certificate SHA-256:
+
+    62addaa43582e11b7135fba5379802f05e964498bf202a270937f19cc1dff7fb
 
 Every release is signed with the same key. To check an APK, run `apksigner verify --print-certs upstream-X.Y.Z.apk`
 (Android SDK Build-Tools) and compare the `SHA-256 digest` with the fingerprint above. The `.sha256` file attached to

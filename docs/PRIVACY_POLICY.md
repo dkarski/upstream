@@ -1,6 +1,6 @@
 # Upstream - Privacy Policy
 
-Effective date: to be set at release
+Effective from the first public release of version 1.0.0
 
 Upstream is a sliding-block puzzle app for Mudita Kompakt, made by Daniel Karski (contact: daniel.karski5q@gmail.com).
 

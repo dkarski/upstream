@@ -20,6 +20,7 @@
   "packages": {
     ".": {
       "package-name": "upstream",
+      "release-as": "1.0.0",
       "changelog-path": "CHANGELOG.md"
     }
   }
