@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Czy wiesz, że…</string>
+    <string name="inspiration_facts_back">Wróć</string>
+    <string name="inspiration_position">Strona %1$d z %2$d</string>
+    <string name="inspiration_route_description">Rzeka łączy góry z morzem, a certy płyną pod prąd.</string>
+    <string name="inspiration_europe_description">Mapa Europy: Polska zaznaczona na czarno, z Wisłą.</string>
+    <string name="inspiration_places_description">Mapa Polski z Wisłą i pięcioma miejscami: od 1 przy ujściu do 5 w Karpatach.</string>
+    <string name="inspiration_label_sea">Bałtyk</string>
+    <string name="inspiration_label_river">Wisła</string>
+    <string name="inspiration_label_mountains">Karpaty</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Mapy: Natural Earth, © OpenStreetMap (ODbL). Rycina: 1909.</string>
+    <string name="inspiration_river_title">Prawdziwa rzeka</string>
+    <string name="inspiration_river_text">Ryby i rośliny, które przesuwasz po planszy, żyją także poza nią. Świat tej gry to Wisła, najdłuższa rzeka Polski, i droga, którą przez pokolenia pokonywała certa: z morza aż pod góry. Na następnych stronach poznasz certę i miejsca, które trafiły na plansze.</string>
+    <string name="inspiration_hero_title">Mała ryba pod prąd</string>
+    <string name="inspiration_hero_text">Projektując grę, jej autor próbował różnych motywów dla łamigłówki. Ryby dawały najwięcej możliwości na czarno-białym ekranie. Ich przesuwanie musiało jednak mieć jakiś sens. Zaczęło się więc szukanie ryb, które naprawdę pokonują długą drogę pod prąd. Tak autor trafił nad Wisłę, do certy. Jeśli ta nazwa nic Ci nie mówi, nic dziwnego.</string>
+    <string name="inspiration_certa_title">A tak wygląda naprawdę</string>
+    <string name="inspiration_certa_text">Certa to smukła, srebrzysta krewniaczka leszcza. Najłatwiej poznać ją po nosie: mięsisty i zaokrąglony, sterczy nad pyskiem, który otwiera się od spodu. Pod ogonem ciągnie się długa płetwa. Na co dzień skromna, na tarło się stroi: samcom ciemnieją grzbiety, a policzki robią się pomarańczowe.</string>
+    <string name="inspiration_journey_title">Z morza w góry</string>
+    <string name="inspiration_journey_text">Życie wiślanej certy zaczynało się na żwirze w karpackich dopływach. Kilkucentymetrowa rybka spływała do morza i przez kilka lat rosła w słonawych, pełnych pokarmu wodach u ujścia. Dorosła ruszała z powrotem: setki kilometrów pod prąd, na żwirowe bystrza. Tam mogło zacząć się nowe pokolenie.</string>
+    <string name="inspiration_poland_title">Kraj nad Wisłą</string>
+    <string name="inspiration_poland_text">Wisła płynie przez Polskę, kraj w Europie Środkowej, między Bałtykiem na północy a górami na południu.</string>
+    <string name="inspiration_places_title">Pięć miejsc</string>
+    <string name="inspiration_places_text">Plansze czerpią z pięciu środowisk na drodze certy. W słonawej Zatoce Gdańskiej (1) dorastała. Dolna Wisła (2) to szeroki nurt i piaszczyste łachy, środkowa (3) to wyspy, wikliny i starorzecza. Na Podgórzu (4) dno robi się żwirowe, a woda przyspiesza. Karpackie dopływy (5), chłodne i kamieniste, były celem podróży.</string>
+    <string name="inspiration_neighbours_title">Mieszkańcy rzeki</string>
+    <string name="inspiration_neighbours_text">Ryby i rośliny z plansz też mają swoje pierwowzory. Płynąc w górę, certa mijała coraz to innych sąsiadów, bo każdy potrzebuje czegoś innego. Leszcz lubi wolny nurt i muliste dno. Brzana trzyma się żwiru w nurcie. Lipień i głowacz szukają chłodnej, czystej wody. Rośliny dają im tlen i kryjówki, a wielu także miejsce na ikrę.</string>
+    <string name="inspiration_dam_title">Przegrodzona droga</string>
+    <string name="inspiration_dam_text">Przez pokolenia certy płynęły tą drogą. Pod koniec lat sześćdziesiątych przegrodziła ją zapora we Włocławku, na dolnej Wiśle. Przepławka, czyli przejście dla ryb, zawiodła. Ryby stawały przed betonem, a tarliska zostały po drugiej stronie. Potem próbowano tę drogę naprawić. Dziś część cert znów przechodzi przez zaporę, ale dawna wędrówka nie wróciła w całości.</string>
+    <string name="inspiration_thanks_title">Podziękowania</string>
+    <string name="inspiration_thanks_text">Upstream wyrasta z klasycznych łamigłówek, w których przesuwa się elementy, aby utorować drogę jednemu z nich. Serdeczne podziękowania Michaelowi Foglemanowi za przygotowanie i publiczne udostępnienie zbioru takich łamigłówek. To z niego pochodzą plansze, które rozwiązujesz w grze.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>Certa nie jest jedyną rybą, która tak wędruje. Także łosoś, troć i jesiotr dorastają w morzu, a na tarło, czyli by złożyć ikrę, płyną do rzek. W morzu łatwiej się najeść, a w górze rzek czysty żwir i bystra woda chronią ikrę i dają jej tlen.</item>
+        <item>Niektóre ryby robią to odwrotnie, na przykład węgorz europejski: dorasta w rzekach i jeziorach, a rozmnaża się w morzu. Wędrówka z morza do rzek na tarło jest anadromiczna, a w przeciwnym kierunku katadromiczna.\n\nWęgorz płynie około 5 tysięcy kilometrów, czasem dużo więcej, na Morze Sargassowe na Atlantyku. Uważa się, że tam ma tarło, raz w życiu, i ginie. Prądy niosą larwy w stronę Europy. Dlaczego właśnie tam? Wciąż nie wiadomo na pewno.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>Łacińska nazwa certy to Vimba vimba. Gatunek opisał w 1758 roku Karol Linneusz.</item>
+        <item>Żyje w rzekach uchodzących do Bałtyku (także w Szwecji i Finlandii), Morza Czarnego i Kaspijskiego oraz w rzekach od Łaby po Ems nad Morzem Północnym.</item>
+        <item>Z dna zbiera głównie drobne małże, ślimaki i larwy owadów.</item>
+        <item>Dorasta do około pół metra i blisko 1,5 kg. Może dożyć 15 lat.</item>
+        <item>W Polsce samica nie składa całej ikry naraz, lecz w 2–3 porcjach w jednym sezonie.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Bystra rzeka to dobre miejsce dla ikry, ale pokarmu jest w niej mniej niż przy ujściu, gdzie młode certy mogą szybko rosnąć.\n\nW morzu certa ikry nie złoży: ikra potrzebuje słodkiej, płynącej wody. Nurt stale ją natlenia, a kamienie dają osłonę.</item>
+        <item>Wiślane certy licznie wracały z morza na tarło w wieku 6–7 lat. Po tarle certa wraca żerować i w kolejnych latach może wyruszać znowu. Z ujścia Wisły do karpackiego Dunajca i z powrotem to ponad 1500 km, więc po kilku takich wyprawach ta niewielka ryba ma za sobą tysiące kilometrów.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Prawie cała woda z Polski płynie do Bałtyku. Deszcz, który spadnie w Krakowie, Warszawie czy Wrocławiu, trafia tam rzekami, najczęściej Wisłą albo Odrą.</item>
+        <item>Dawno temu północ Polski przykrywał lądolód: bardzo gruba warstwa lodu, która nasunęła się ze Skandynawii. Topniejąc, zostawił wzgórza z piasku i głazów oraz zagłębienia pełne wody. Tak powstały Mazury i inne krainy jezior.</item>
+        <item>Mimo tylu jezior Polska ma małe zasoby wody słodkiej. W przeliczeniu na mieszkańca odnawia się jej średnio około 1600 m³ rocznie. Poniżej 1700 m³ grozi niedobór. Chorwacja ma prawie 20 razy większe odnawialne zasoby na mieszkańca.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>Wisła wypływa spod Baraniej Góry w Beskidach i płynie 1022 km, przez Kraków, Warszawę i Toruń. Zbiera wodę z ponad połowy Polski, a do morza wlewa jej średnio około miliona litrów na sekundę.</item>
+        <item>Wisła to jedna z ostatnich dużych rzek Europy, które na długich odcinkach płyną prawie naturalnie, zwłaszcza w środkowym biegu. Sama usypuje łachy i wyspy, a wezbrania je przesuwają.</item>
+        <item>Zatoka Gdańska ma wodę słonawą: około pięć razy mniej słoną niż ocean. Tu rzeczna woda miesza się z morską.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Od gór do morza rzeka się zmienia: najpierw jest wąska, bystra, zimna i pełna tlenu; niżej płynie wolniej, ociepla się i niesie więcej mułu. Dlatego od ponad stu lat przyrodnicy dzielą rzeki na krainy nazwane od typowych ryb: pstrąga, lipienia, brzany i leszcza.</item>
+        <item>W rzekach, jeziorach i morzu u brzegów Polski żyje około 120 gatunków ryb, także sprowadzonych przez ludzi.\n\nWiększość spędza całe życie w jednym rodzaju wody: słodkowodne w rzekach i jeziorach, morskie w słonej. Tylko garstka wędrowców, między innymi łosoś, troć, certa, jesiotr i węgorz, regularnie wędruje między nimi.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>Zapora stoi we Włocławku, na dolnej Wiśle, około 270 km od morza. Zbudowano ją głównie po to, by wytwarzać prąd.</item>
+        <item>Powyżej zapory łowiono średnio 16 ton cert rocznie, po jej budowie około 100 kg.</item>
+        <item>Aby ratować certę, w latach 1973–1982 przewieziono samochodami ponad zaporę około 50 ton żywych ryb, by popłynęły na tarliska i dały początek nowemu pokoleniu. To działało: po kilku latach połowy wyraźnie wzrosły. Z braku pieniędzy transport jednak przerwano.</item>
+        <item>W 2014 roku przebudowano przepławkę, czyli obejście dla ryb z niskimi stopniami. Korzystają z niej 24 gatunki ryb. W jednym z badań większość oznakowanych cert, które weszły do przepławki, pokonała ją.</item>
+    </string-array>
+    <string name="inspiration_author_title">Od autora</string>
+    <string name="inspiration_author_text">Chciałem stworzyć coś więcej niż łamigłówkę. Wędrówka małej ryby okazała się historią wartą opowiedzenia.\n\nNie jestem przyrodnikiem. Sięgałem do prac naukowych i opracowań o przyrodzie. Sztuczna inteligencja pomagała mi szukać, analizować i opracowywać materiały.\n\nNapisz, jeśli zauważysz błąd, znasz rzeczną historię lub chcesz podzielić się wiedzą czy ilustracjami. Myślę o ilustrowanym albumie przyrodniczym, nowych planszach i środowiskach. Chętnie rozwinę grę wspólnie z innymi, by budzić ciekawość przyrody, zwłaszcza u dzieci.</string>
+    <string name="inspiration_author_contact">Kontakt z autorem</string>
+</resources>

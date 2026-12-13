@@ -29,13 +29,13 @@ import dev.dkarski.upstream.ui.game.GameController
 import dev.dkarski.upstream.ui.game.GameScreen
 import dev.dkarski.upstream.ui.game.IllustrationAtlas
 
-enum class Screen { Game, Catalog, HowToPlay, Settings, Control, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
+enum class Screen { Game, Catalog, HowToPlay, Inspiration, Settings, Control, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
 /** Where Back goes from each screen; null = leave the app. Add domain screens here. */
 internal fun Screen.parent(): Screen? = when (this) {
     Screen.Game -> null
     Screen.Catalog, Screen.Settings -> Screen.Game
-    Screen.HowToPlay, Screen.Control, Screen.Language, Screen.About -> Screen.Settings
+    Screen.HowToPlay, Screen.Inspiration, Screen.Control, Screen.Language, Screen.About -> Screen.Settings
     Screen.TipJar -> if (AppConfig.TIP_JAR_IN_ABOUT) Screen.About else Screen.Settings
     Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> Screen.About
 }
@@ -107,12 +107,22 @@ fun App(
                         languageName = AppLanguages.find(languageTag)?.nativeName ?: stringResource(R.string.language_system_default),
                         onLanguage = { screenStates.removeState(Screen.Language.name); screen = Screen.Language }, // a fresh list, not the last search
                         onHowToPlay = { screen = Screen.HowToPlay },
-                        onInspiration = {},
+                        onInspiration = { screen = Screen.Inspiration },
                         onTipJar = if (supportEnabled && !AppConfig.TIP_JAR_IN_ABOUT) { { screen = Screen.TipJar } } else null,
                         onAbout = { contactCopied = false; screen = Screen.About },
                         contentPadding = padding,
                     )
                 }
+                Screen.Inspiration -> InspirationScreen(
+                    onBack = back,
+                    onContact = {
+                        if (!openContactEmail(context, AppConfig.CONTACT_SUBJECT)) {
+                            // Reuse About's address and copy action when there is no mail app.
+                            contactCopied = false
+                            screen = Screen.About
+                        }
+                    },
+                )
                 Screen.Control -> ControlScreen(control, onSelect = { onControlChange(it); screen = Screen.Settings }, onBack = back)
                 Screen.Language -> LanguageScreen(languageTag, onSelect = { tag ->
                     screen = Screen.Settings

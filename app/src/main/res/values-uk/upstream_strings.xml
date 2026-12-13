@@ -42,5 +42,6 @@
     <string name="tutorial_5">Тепер виберіть головну рибу. Останній кружечок, за рамкою, — це вихід.</string>
     <string name="tutorial_6">Торкніться цього кружечка, і риба попливе геть. Розв’язано! Поспішати нікуди: кожна головоломка зачекає на вас.</string>
     <string name="tutorial_7">Назва місця зі значком над полем відкриває всі головоломки.</string>
+    <string name="inspiration_entry">Справжня річка</string>
     <string name="tutorial_return">Повернутися до гри</string>
 </resources>

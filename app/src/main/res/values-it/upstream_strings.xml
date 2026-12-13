@@ -42,5 +42,6 @@
     <string name="tutorial_5">Ora seleziona il pesce principale. L\'ultimo cerchietto, fuori dalla cornice, è l\'uscita.</string>
     <string name="tutorial_6">Tocca quel cerchietto e il pesce nuota via. Risolto! Non c\'è fretta: ogni rompicapo ti aspetta.</string>
     <string name="tutorial_7">Il nome del luogo con l’icona sopra il tabellone apre tutti gli enigmi.</string>
+    <string name="inspiration_entry">Il fiume vero</string>
     <string name="tutorial_return">Torna al gioco</string>
 </resources>

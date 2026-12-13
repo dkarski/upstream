@@ -42,5 +42,6 @@
     <string name="tutorial_5">Valitse nyt pääkala. Viimeinen rengas kehyksen ulkopuolella on tie ulos.</string>
     <string name="tutorial_6">Napauta sitä rengasta, niin kala ui pois. Ratkaistu! Kiirettä ei ole: jokainen pulma odottaa sinua.</string>
     <string name="tutorial_7">Paikan nimi ja kuvake laudan yläpuolella avaavat kaikki pulmat.</string>
+    <string name="inspiration_entry">Todellinen joki</string>
     <string name="tutorial_return">Takaisin peliin</string>
 </resources>

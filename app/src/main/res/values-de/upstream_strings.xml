@@ -42,5 +42,6 @@
     <string name="tutorial_5">Wähle jetzt den Hauptfisch aus. Der letzte Ring außerhalb des Rahmens ist der Ausgang.</string>
     <string name="tutorial_6">Tippe auf diesen Ring, und der Fisch schwimmt davon. Gelöst! Es eilt nicht: Jedes Rätsel wartet auf dich.</string>
     <string name="tutorial_7">Der Ortsname mit dem Symbol über dem Spielfeld öffnet alle Rätsel.</string>
+    <string name="inspiration_entry">Der echte Fluss</string>
     <string name="tutorial_return">Zurück zum Spiel</string>
 </resources>

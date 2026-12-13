@@ -42,5 +42,6 @@
     <string name="tutorial_5">ຕອນນີ້ໃຫ້ເລືອກປາຫຼັກ. ວົງມົນສຸດທ້າຍ ທີ່ຢູ່ນອກກອບ, ແມ່ນທາງອອກ.</string>
     <string name="tutorial_6">ແຕະວົງມົນນັ້ນ ແລ້ວປາຈະລອຍອອກໄປ. ແກ້ໄດ້ແລ້ວ. ບໍ່ຕ້ອງຟ້າວ: ທຸກປິດສະໜາລໍຖ້າທ່ານຢູ່.</string>
     <string name="tutorial_7">ຊື່ສະຖານທີ່ ແລະ ໄອຄອນຢູ່ເທິງກະດານເປີດປິດສະໜາທັງໝົດ.</string>
+    <string name="inspiration_entry">ແມ່ນ້ຳຈິງ</string>
     <string name="tutorial_return">ກັບໄປຫາເກມ</string>
 </resources>

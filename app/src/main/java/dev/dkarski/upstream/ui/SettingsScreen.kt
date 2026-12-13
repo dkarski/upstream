@@ -70,6 +70,8 @@ fun SettingsScreen(
             DottedDivider()
             SettingsRow(stringResource(R.string.menu_how_to_play), onClick = onHowToPlay)
             DottedDivider()
+            SettingsRow(stringResource(R.string.inspiration_entry), onClick = onInspiration)
+            DottedDivider()
             SettingsRow(stringResource(R.string.about_title), onClick = onAbout)
             DottedDivider()
             if (onTipJar != null) {

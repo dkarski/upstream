@@ -42,5 +42,6 @@
     <string name="tutorial_5">Sada odaberite glavnu ribu. Posljednji kružić, izvan okvira, izlaz je.</string>
     <string name="tutorial_6">Dodirnite taj kružić i riba će otplivati. Riješeno! Nema žurbe: svaka će vas zagonetka pričekati.</string>
     <string name="tutorial_7">Naziv mjesta s ikonom iznad ploče otvara sve zagonetke.</string>
+    <string name="inspiration_entry">Prava rijeka</string>
     <string name="tutorial_return">Natrag u igru</string>
 </resources>

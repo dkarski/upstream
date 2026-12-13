@@ -42,5 +42,6 @@
     <string name="tutorial_5">अब मुख्य मछली चुनें। चौखट के बाहर आखिरी घेरा बाहर जाने का रास्ता है।</string>
     <string name="tutorial_6">उस घेरे पर टैप करें और मछली तैरकर निकल जाएगी। हल हो गई! कोई जल्दी नहीं: हर पहेली आपका इंतज़ार करती है।</string>
     <string name="tutorial_7">बोर्ड के ऊपर जगह का नाम और चिह्न सभी पहेलियाँ खोलते हैं।</string>
+    <string name="inspiration_entry">असली नदी</string>
     <string name="tutorial_return">खेल में वापस जाएँ</string>
 </resources>
