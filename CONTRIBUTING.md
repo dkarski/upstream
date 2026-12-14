@@ -5,8 +5,8 @@ and what you expected. Use synthetic data in examples and screenshots; please do
 backups. For private security reports, see [SECURITY](SECURITY.md).
 
 UI changes should follow MMD and the existing monochrome components (see [CLAUDE.md](CLAUDE.md)). Run
-`scripts/i18n_check.py` after string edits, keep every language complete and preserve format arguments. No new
-dependency should be added without a reason in the README "Decisions".
+`scripts/i18n_check.py` after string edits, keep every language complete and preserve format arguments. Document the reason for each new
+dependency in [Technical decisions](docs/DECISIONS.md).
 
 Use a small work branch and describe the behavior changed and the checks performed. Commit messages are one or two
 sentences in the passive voice; the pull request title follows the rules in [Pull requests](#pull-requests). See
@@ -61,7 +61,7 @@ requests of the bot are exempt.
 `feat!:` marks a breaking change and makes a major release.
 
 Write the subject for users, as one sentence in the passive voice that starts with a capital letter and has no final
-period: `feat: Daily notes were added`, not `feat: add NoteStore`. Judge it against the latest published release:
+period: `feat: Puzzle selection was added`, not `feat: add PuzzleStore`. Judge it against the latest published release:
 clearer texts are `feat`, not `fix`, and a change to something new in the same unreleased version gets no line of its
 own.
 
@@ -70,13 +70,15 @@ changelog entry:
 
 ```text
 BEGIN_COMMIT_OVERRIDE
-feat: Daily notes were added
-fix: The note list no longer jumps to the top after a language change
+feat: Puzzle selection was added
+fix: The selected puzzle was restored after a language change
 END_COMMIT_OVERRIDE
 ```
 
 ## Project documentation
 
+- [Technical decisions](docs/DECISIONS.md)
+- [Translations](docs/TRANSLATIONS.md)
 - [Releasing and signing keys](docs/RELEASING.md)
 - [Translations of legal texts](docs/i18n/LEGAL_TEXTS.md)
 - [Runtime dependency notices](docs/licenses/README.md)

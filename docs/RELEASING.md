@@ -2,8 +2,7 @@
 
 Releases are made by GitHub Actions only: [release-please](https://github.com/googleapis/release-please) proposes the
 version and the changelog, CI builds and signs the APK and publishes the GitHub Release. The maintainer has one manual
-step: merging the release pull request. This is the shared standard of the Kompakt apps; the first-release setup at the
-end is done once per app.
+step: merging the release pull request. This is the shared standard of the Kompakt apps; the initial setup is complete.
 
 ## Version and changelog
 
@@ -22,7 +21,7 @@ Pull requests are squash-merged and their titles follow Conventional Commits (ch
 3. Pull requests opened by the bot do not trigger CI. Run *Actions > CI > Run workflow* on the release branch, wait for
    the `Build` check, then squash-merge the release pull request. This merge is the release decision.
 4. The workflow tags the commit, creates a draft release and builds the APK without the key. A separate job signs it,
-   verifies the signing certificate, package name, `versionName` and `versionCode`, attaches `<slug>-X.Y.Z.apk` with its
+   verifies the signing certificate, package name, `versionName` and `versionCode`, attaches `upstream-X.Y.Z.apk` with its
    `.sha256` file and publishes the release.
 
 The release title is the tag, `vX.Y.Z`. The release notes are the changelog section without commit links, followed by a
@@ -40,11 +39,11 @@ draft release and its tag, and release a new version.
 
 ## Publishing in InkApps
 
-1. Download `<slug>-X.Y.Z.apk` from the GitHub release and check it: `shasum -a 256 -c <slug>-X.Y.Z.apk.sha256`.
+1. Download `upstream-X.Y.Z.apk` from the GitHub release and check it: `shasum -a 256 -c upstream-X.Y.Z.apk.sha256`.
 2. In the InkApps Developer Portal, add a new version of the app and upload this APK. Do not rebuild it. The portal
    accepts `.apk` only, max 250 MB.
 3. Use the release notes, shortened if needed, as the changelog. If the icon changed, upload `store/icon-100.png`
-   from the release commit (`python3 scripts/store_icon.py check` passes; no border, README "Icons"). The portal
+   from the release commit (`python3 scripts/store_icon.py check` passes; the portal adds the border). The portal
    takes a new icon only with a new version.
 4. Submit it for review. When the status is *Accepted*, release the version.
 
@@ -66,7 +65,7 @@ are part of `main`. Workflow actions are pinned to commit SHAs and updated by De
 
 ### Signing keys
 
-**Every app has its own key**, created by `scripts/make-keystore.sh` as `~/.kompakt/<slug>.jks`. Never reuse the key of
+**Every app has its own key**, created by `scripts/make-keystore.sh` as `~/.kompakt/upstream.jks`. Never reuse the key of
 another app:
 
 - A leaked or lost key affects one app, not all of them.
@@ -81,24 +80,3 @@ when it differs from this rule, and its key is never replaced.
 
 Keep an offline backup of every keystore and its password outside this computer (for example in a password manager and
 on an encrypted external drive). The GitHub secret is not a backup: secrets cannot be read back.
-
-## First release setup
-
-Once per app, before its first release:
-
-1. Create the key: `scripts/make-keystore.sh`. Back up the keystore and the password at once.
-2. Create the `release` environment, limited to `main`:
-
-   ```sh
-   gh api -X PUT 'repos/{owner}/{repo}/environments/release' \
-     -F 'deployment_branch_policy[protected_branches]=false' -F 'deployment_branch_policy[custom_branch_policies]=true'
-   gh api -X POST 'repos/{owner}/{repo}/environments/release/deployment-branch-policies' -f name=main -f type=branch
-   ```
-
-   Add no required reviewers: merging the release pull request is the only approval.
-3. Add the secrets and the variable with the commands that `make-keystore.sh` printed.
-4. Publish the certificate fingerprint in [SECURITY.md](../SECURITY.md).
-5. In the repository settings allow squash merging only, delete head branches after merge and protect `main` with a
-   rule that requires pull requests and the `Build` status check (rulesets need a public repository on the free plan).
-6. Choose the first version. Without it, release-please continues from `version.txt`. For a first public `1.0.0`, add
-   `"release-as": "1.0.0"` to the `"."` package in `release-please-config.json` and remove it after that release.

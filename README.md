@@ -1,36 +1,47 @@
 # Upstream
 
-A calm sliding-block puzzle for Mudita Kompakt. Help a fish swim up the river, make a few moves, and come back whenever you like.
+A calm sliding-block puzzle. Help a fish swim upriver, make a few moves and come back whenever you like.
+Made for the [Mudita Kompakt](https://mudita.com/products/phones/mudita-kompakt/) and its E Ink screen.
 
 <p>
   <img src="store/screenshots/01-lower-vistula-10.png" width="190" alt="Lower Vistula, puzzle 10, with Undo and Restart available">
-  <img src="store/screenshots/02-lower-vistula-20.png" width="190" alt="Lower Vistula, puzzle 20">
+  <img src="store/screenshots/05-puzzles.png" width="190" alt="Puzzles menu with puzzle 10 selected in Lower Vistula">
   <img src="store/screenshots/03-how-to-play.png" width="190" alt="The first illustrated step of How to play">
   <img src="store/screenshots/04-real-river.png" width="190" alt="The first page of The Real River">
 </p>
 
-## Play at your own pace
+## Features
 
-- 120 puzzles in five places, from the sea to the mountain streams.
-- No timer, score or move limit.
-- Tap a piece and then a free place to move it. Dragging can be enabled in Settings.
-- Undo, restart, or choose another puzzle. Every started puzzle waits as you left it.
-- An illustrated guide explains how to play.
-- The Real River: a short illustrated note about the fish and places behind the game.
-- 63 interface languages. The Real River is available in nine languages, with English elsewhere.
-- Fully offline. No ads, accounts or tracking.
+- Find a path through 120 puzzles in five places, from the sea to the mountain streams.
+- Tap a piece and then a free space to move it. You can also enable dragging in Settings.
+- Undo a move, restart or switch puzzles. Each puzzle remembers where you left off.
+- Play at your own pace, with no timer, score or move limit.
+- Learn the moves with an illustrated guide.
+- Explore the fish and places behind the game in The Real River.
+- Choose from 63 interface languages in Settings. The Real River is available in nine languages, with English elsewhere.
+- Fully offline. No account, ads or tracking.
 
-Made for the E Ink screen of Mudita Kompakt. Requires Android 12 or later.
+## Install
 
-## Download
+Download the APK from [GitHub Releases](https://github.com/dkarski/upstream/releases/latest).
+To verify a download, see [SECURITY.md](SECURITY.md).
 
-Download the APK from [Releases](https://github.com/dkarski/upstream/releases).
+Requires Android 12 or later.
 
-## Support and privacy
+## Support and contact
 
-For questions or feedback, open an issue or write to daniel.karski5q@gmail.com.
+Upstream is free. If you enjoy it, you can leave a tip:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/danielkarski)
+
+For bugs and ideas, open an [issue](https://github.com/dkarski/upstream/issues) or email
+daniel.karski5q@gmail.com.
+
+## Privacy and license
+
 Your settings and progress stay on your phone. See the [Privacy Policy](docs/PRIVACY_POLICY.md) and [Terms of Use](docs/TERMS_OF_USE.md).
 
-The app's source code is available under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attributions and the separate terms for the puzzles, name, icon, illustrations and The Real River texts.
+Copyright 2026 Daniel Karski. The application code is licensed under the [Apache License 2.0](LICENSE).
+See [NOTICE](NOTICE) for attributions and the separate terms for the puzzle data, name, icon, illustrations and The Real River texts.
 
-[Contributing](CONTRIBUTING.md)
+To build the app or contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
