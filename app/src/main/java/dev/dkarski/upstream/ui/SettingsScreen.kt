@@ -3,11 +3,8 @@ package dev.dkarski.upstream.ui
 import androidx.annotation.DrawableRes
 import com.mudita.mmd.components.switcher.SwitchMMD
 import androidx.compose.foundation.selection.toggleable
-import androidx.compose.ui.platform.LocalFocusManager
-import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -15,7 +12,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.padding
@@ -35,55 +31,77 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.text.TextMMD
+import com.mudita.mmd.components.radio_button.RadioButtonMMD
+import androidx.compose.foundation.layout.width
+import dev.dkarski.upstream.ui.components.SecondaryLayout
 import dev.dkarski.upstream.R
+import dev.dkarski.upstream.data.ControlMode
 import dev.dkarski.upstream.ui.components.DottedDivider
 import dev.dkarski.upstream.ui.theme.AppTheme
 
 /** Rows of every list. MMD draws 65 to 80 dp; 64 dp shows one more row per E Ink page. */
 val ListRowHeight = 64.dp
 
-/** Common settings. App-specific controls precede the App section; actions stay below the scroll area. */
+/**
+ * Settings, reached from the game's top bar (the template's place for it). One list: how the game is played and the
+ * shared settings first, then the rows that open information: How to play, About, and Tip jar last (the template's order).
+ */
 @Composable
 fun SettingsScreen(
     vibration: Boolean,
     onVibrationChange: (Boolean) -> Unit,
+    controlName: String,
+    onControl: () -> Unit,
     languageName: String,
     onLanguage: () -> Unit,
-    onAbout: () -> Unit,
+    onHowToPlay: () -> Unit,
     onTipJar: (() -> Unit)?,
+    onAbout: () -> Unit,
     contentPadding: PaddingValues = PaddingValues(),
-    appSettings: (@Composable () -> Unit)? = null,
-    bottomAction: (@Composable () -> Unit)? = null,
 ) {
-    val focusManager = LocalFocusManager.current
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
-        Column(
-            modifier = Modifier
-                .weight(1f)
-                .verticalScroll(rememberScrollState())
-                // Tapping empty space ends editing of the domain fields.
-                .pointerInput(Unit) { detectTapGestures { focusManager.clearFocus() } }
-                .padding(start = 16.dp),
-        ) {
-            appSettings?.let { content ->
-                content()
-                Spacer(Modifier.height(32.dp))
-                SettingsSection(stringResource(R.string.settings_section_app)) // a heading only when there is another group
-                DottedDivider()
-            }
-            // The one switch first, then rows that open screens, so the list reads as one block of chevrons.
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(start = 16.dp)) {
+            SettingsRow(stringResource(R.string.settings_controls), onClick = onControl, value = controlName)
+            DottedDivider()
             SettingsSwitchRow(stringResource(R.string.settings_vibration), checked = vibration, onCheckedChange = onVibrationChange)
             DottedDivider()
             SettingsRow(stringResource(R.string.settings_language), onClick = onLanguage, value = languageName)
             DottedDivider()
-            SettingsRow(stringResource(R.string.settings_about), onClick = onAbout)
+            SettingsRow(stringResource(R.string.menu_how_to_play), onClick = onHowToPlay)
+            DottedDivider()
+            SettingsRow(stringResource(R.string.about_title), onClick = onAbout)
             DottedDivider()
             if (onTipJar != null) {
                 SettingsRow(stringResource(R.string.about_tip_jar), onClick = onTipJar)
                 DottedDivider()
             }
         }
-        bottomAction?.invoke()
+    }
+}
+
+@Composable
+fun controlLabel(c: ControlMode) = stringResource(when (c) { ControlMode.DragAndTap -> R.string.control_both; ControlMode.Drag -> R.string.control_drag; ControlMode.Tap -> R.string.control_tap })
+
+/** Controls: one setting with a choice of three, on its own screen like Language (radio rows, the choice returns to Settings). */
+@Composable
+fun ControlScreen(selected: ControlMode, onSelect: (ControlMode) -> Unit, onBack: () -> Unit) {
+    SecondaryLayout(stringResource(R.string.settings_controls), onBack) {
+        Column(Modifier.fillMaxSize()) {
+            ControlMode.entries.forEach { c ->
+                val hint = stringResource(when (c) { ControlMode.DragAndTap -> R.string.control_both_hint; ControlMode.Drag -> R.string.control_drag_hint; ControlMode.Tap -> R.string.control_tap_hint })
+                Column(Modifier.fillMaxWidth().clickable(onClick = { onSelect(c) }, role = Role.RadioButton, interactionSource = null, indication = null)) {
+                    Row(Modifier.fillMaxWidth().heightIn(min = ListRowHeight).padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        RadioButtonMMD(selected = selected == c, onClick = null)
+                        Spacer(Modifier.width(16.dp))
+                        Column(Modifier.weight(1f)) {
+                            TextMMD(controlLabel(c), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
+                            TextMMD(hint, style = MaterialTheme.typography.bodyLarge)
+                        }
+                    }
+                    DottedDivider(Modifier.padding(start = 56.dp))
+                }
+            }
+        }
     }
 }
 
@@ -110,13 +128,6 @@ fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange: (Boolean
     }
 }
 
-/** Section heading (like "System" / "Information" in the system Settings). */
-@Composable
-fun SettingsSection(text: String) {
-    TextMMD(text = text, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-    Spacer(Modifier.height(8.dp))
-}
-
 @Composable
 fun SettingsRow(
     label: String,
@@ -133,7 +144,7 @@ fun SettingsRow(
     ) {
         TextMMD(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
         if (value != null) {
-            // Current value (e.g. the chosen language), like the system Settings rows.
+            // The current value on the right, like the template and the system Settings; values are kept short.
             TextMMD(
                 value,
                 style = MaterialTheme.typography.bodyLarge,
@@ -149,5 +160,5 @@ fun SettingsRow(
 @Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable
 private fun SettingsPreview() {
-    AppTheme { SettingsScreen(true, {}, "English", {}, {}, null) }
+    AppTheme { SettingsScreen(true, {}, "Drag or tap", {}, "English", {}, {}, null, {}) }
 }

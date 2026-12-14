@@ -30,6 +30,8 @@ For device tests use the separate `.test` app, so the data of the `.debug` build
 ```sh
 ./gradlew :app:installDebug -PtestInstall
 python3 scripts/uitest.py smoke        # Home > Settings > Language/About and back, with screenshots
+python3 scripts/ux_smoke.py            # Upstream: 6 short game flows (or one: ux_smoke.py catalog); fixtures from scripts/fixtures
+scripts/test.sh dev                    # unit + integration + static + build, no device; other profiles: scripts/test.sh
 ```
 
 To check R8 on the device with the developer debug certificate:

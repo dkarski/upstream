@@ -1,0 +1,5 @@
+UPSTREAM-PUZZLE 1
+id 1
+solved 0
+history ooooooBBBooEAADooEooDooooooCCCoooooo
+crc 3db18175

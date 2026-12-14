@@ -70,13 +70,6 @@ fun AppOutlinedButton(
     } else DottedButton(text, icon, modifier.height(ButtonHeight))
 }
 
-/** The main action of a screen in the top bar, like Create in Mudita's Alarm: it stays visible above the keyboard. */
-@Composable
-fun HeaderButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
-    val modifier = Modifier.padding(end = HeaderEnd).height(SmallButtonHeight)
-    if (enabled) ButtonMMD(onClick, modifier, contentPadding = SmallPadding) { Label(text) } else DottedButton(text, null, modifier, SmallPadding)
-}
-
 /** A lesser action in the top bar, for example selecting all. */
 @Composable
 fun HeaderOutlinedButton(text: String, onClick: () -> Unit) {

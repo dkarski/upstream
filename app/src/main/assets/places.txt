@@ -1,0 +1,8 @@
+# Places of Upstream and the puzzles in each (ids are positions in levels.txt, from 0).
+# 5 places x 24 puzzles. Change the split here only: ids and saved games do not depend on it.
+# A place's name is the string place_<key> in strings.xml.
+gdansk_bay          0-23
+lower_vistula       24-47
+middle_vistula      48-71
+foothills           72-95
+carpathian_streams  96-119

@@ -12,12 +12,27 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.toArgb
 import dev.dkarski.upstream.data.AppLocale
+import dev.dkarski.upstream.data.PuzzleStore
+import dev.dkarski.upstream.game.Catalog
+import dev.dkarski.upstream.game.Levels
+import dev.dkarski.upstream.game.Species
+import dev.dkarski.upstream.ui.game.IllustrationAtlas
+import dev.dkarski.upstream.ui.game.GameController
+import java.io.File
 import dev.dkarski.upstream.data.SettingsStore
 import dev.dkarski.upstream.ui.App
 import dev.dkarski.upstream.ui.theme.AppTheme
 import dev.dkarski.upstream.ui.theme.appColors
 
 class MainActivity : ComponentActivity() {
+    private lateinit var game: GameController
+
+    /** Queued saves are written to disk whenever the app leaves the screen. */
+    override fun onStop() {
+        super.onStop()
+        game.flush()
+    }
+
     /** Applies the app language chosen in Settings (or keeps the system language). */
     override fun attachBaseContext(newBase: Context) {
         super.attachBaseContext(AppLocale.wrap(newBase))
@@ -26,12 +41,25 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val settingsStore = SettingsStore(this)
+        val levels = Levels.parse(assets.open(Levels.ASSET).bufferedReader().use { it.readText() })
+        val catalog = Catalog.parse(assets.open(Catalog.ASSET).bufferedReader().use { it.readText() }, levels.size)
+        val species = Species.parse(assets.open(Species.ASSET).bufferedReader().use { it.readText() })
+        val atlas = IllustrationAtlas(assets)
+        game = GameController(levels, catalog, PuzzleStore(File(filesDir, "puzzles")))
         applySystemBars()
 
         setContent {
             var vibration by remember { mutableStateOf(settingsStore.vibration) }
+            var control by remember { mutableStateOf(settingsStore.control) }
             AppTheme {
                 App(
+                    game = game,
+                    atlas = atlas,
+                    species = species,
+                    control = control,
+                    onControlChange = { control = it; settingsStore.control = it },
+                    introSeen = settingsStore.introSeen,
+                    onIntroSeen = { settingsStore.introSeen = true },
                     languageTag = settingsStore.languageTag,
                     vibration = vibration,
                     onVibrationChange = { on ->

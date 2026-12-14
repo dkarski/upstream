@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Upstream texts: English and Polish only for now (owner decision 2026-12-10). The other languages follow after the UX
+     and copy are stable: then these strings move into strings.xml and go through scripts/translate.py.
+     scripts/i18n_check.py reads strings.xml only, so it stays green until then. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="game_number">Puzzle %1$d</string>
+    <string name="game_header_description">%1$s, puzzle %2$d. Opens the puzzles</string>
+    <string name="game_board_description">Puzzle board</string>
+    <string name="game_undo">Undo</string>
+    <string name="game_restart">Restart</string>
+    <string name="game_restart_ask">Restart this puzzle? Your moves will be cleared.</string>
+    <string name="game_restart_confirm">Restart</string>
+    <string name="game_solved">Solved.</string>
+    <string name="game_next">Next puzzle</string>
+
+    <string name="menu_puzzles">Puzzles</string>
+    <string name="menu_how_to_play">How to play</string>
+
+    <string name="catalog_previous_place">Previous place</string>
+    <string name="catalog_next_place">Next place</string>
+    <string name="catalog_puzzle_description">Puzzle %1$d</string>
+    <string name="catalog_state_open">open now</string>
+    <string name="catalog_state_started">started</string>
+    <string name="catalog_state_solved">solved before</string>
+
+
+    <string name="settings_controls">Controls</string>
+    <string name="control_both">Both ways</string>
+    <string name="control_drag">Drag</string>
+    <string name="control_tap">Tap</string>
+
+    <!-- Working names of the places (Art System D-005, provisional). -->
+    <string name="place_gdansk_bay">Gdańsk Bay</string>
+    <string name="place_lower_vistula">Lower Vistula</string>
+    <string name="place_middle_vistula">Middle Vistula</string>
+    <string name="place_foothills">Foothills</string>
+    <string name="place_carpathian_streams">Carpathian Streams</string>
+    <string name="control_both_hint">Drag a piece, or tap it and then a ring</string>
+    <string name="control_drag_hint">Drag a piece along its line</string>
+    <string name="control_tap_hint">Tap a piece, then a ring</string>
+    <string name="tutorial_skip">Skip</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_back">Back</string>
+    <string name="tutorial_done">Done</string>
+    <string name="tutorial_step">Step %1$d of %2$d</string>
+    <string name="catalog_place_position">Place %1$d of %2$d</string>
+    <string name="tutorial_1">The main fish has to swim out through the gap on the right, but a plant is in the way.</string>
+    <string name="tutorial_2">Pieces slide only along their line: fish sideways, plants up and down. The arrows show where each can go.</string>
+    <string name="tutorial_3">Tap the plant to select it. Rings show the free places it can slide to. You can also drag it.</string>
+    <string name="tutorial_4">Tap a ring and the plant slides there. The way is open.</string>
+    <string name="tutorial_5">Now select the main fish. The last ring, outside the frame, is the way out.</string>
+    <string name="tutorial_6">Tap that ring and the fish swims away. Solved! There is no hurry: every puzzle waits for you.</string>
+</resources>
