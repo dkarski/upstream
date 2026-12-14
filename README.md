@@ -2,6 +2,13 @@
 
 A calm sliding-block puzzle for Mudita Kompakt. Help a fish swim up the river, make a few moves, and come back whenever you like.
 
+<p>
+  <img src="store/screenshots/01-lower-vistula-10.png" width="190" alt="Lower Vistula, puzzle 10, with Undo and Restart available">
+  <img src="store/screenshots/02-lower-vistula-20.png" width="190" alt="Lower Vistula, puzzle 20">
+  <img src="store/screenshots/03-how-to-play.png" width="190" alt="The first illustrated step of How to play">
+  <img src="store/screenshots/04-real-river.png" width="190" alt="The first page of The Real River">
+</p>
+
 ## Play at your own pace
 
 - 120 puzzles in five places, from the sea to the mountain streams.
@@ -18,13 +25,6 @@ Made for the E Ink screen of Mudita Kompakt. Requires Android 12 or later.
 ## Download
 
 Download the APK from [Releases](https://github.com/dkarski/upstream/releases).
-
-## A look inside
-
-![Lower Vistula, puzzle 10](store/screenshots/01-lower-vistula-10.png)
-![Lower Vistula, puzzle 20](store/screenshots/02-lower-vistula-20.png)
-![How to play](store/screenshots/03-how-to-play.png)
-![The Real River](store/screenshots/04-real-river.png)
 
 ## Support and privacy
 
