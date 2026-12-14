@@ -1,6 +1,6 @@
 # Upstream - Terms of Use
 
-Effective date: to be set at release
+Effective from the first public release of version 1.0.0
 
 ## Free and without warranty
 
@@ -13,7 +13,7 @@ is not liable for damage caused by using the app. Your statutory consumer rights
 
 ## Independence
 
-Upstream is an independent app. It contains no third-party trademarks.
+Upstream is an independent app.
 
 ## Illustrations
 
@@ -27,3 +27,7 @@ The 120 puzzles are selected from the puzzle database of Michael Fogleman (micha
 ## Contact
 
 Daniel Karski - daniel.karski5q@gmail.com
+
+## Source code licence
+
+The application source code is available under the [Apache License 2.0](https://github.com/dkarski/upstream/blob/main/LICENSE). See [NOTICE](https://github.com/dkarski/upstream/blob/main/NOTICE) for attributions and the material outside that licence.
