@@ -38,6 +38,7 @@ fun SecondaryLayout(
     title: String,
     onBack: () -> Unit,
     close: Boolean = false,
+    showBack: Boolean = true,
     titleContent: (@Composable () -> Unit)? = null,
     actions: @Composable RowScope.() -> Unit = {},
     content: @Composable (PaddingValues) -> Unit,
@@ -50,7 +51,7 @@ fun SecondaryLayout(
             // One line: a long translated title is cut instead of growing the top bar.
             title = titleContent ?: { TextMMD(title, fontWeight = FontWeight.Black, maxLines = 1, overflow = TextOverflow.Ellipsis) },
             navigationIcon = {
-                IconButton(onClick = onBack) {
+                if (showBack) IconButton(onClick = onBack) {
                     Icon(
                         painterResource(if (close) R.drawable.ic_close else R.drawable.ic_arrow_back),
                         contentDescription = stringResource(if (close) R.string.cancel else R.string.back),

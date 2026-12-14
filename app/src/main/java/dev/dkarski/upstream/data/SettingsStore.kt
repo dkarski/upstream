@@ -16,9 +16,9 @@ class SettingsStore(context: Context) {
         get() = prefs.getString(KEY_LANGUAGE, null)?.takeIf { AppLanguages.find(it) != null }
         set(value) = prefs.edit().apply { if (value == null) remove(KEY_LANGUAGE) else putString(KEY_LANGUAGE, value) }.apply()
 
-    /** How pieces are moved (still to be judged on the device). */
+    /** How pieces are moved; an existing choice is preserved. */
     var control: ControlMode
-        get() = ControlMode.entries.firstOrNull { it.name == prefs.getString(KEY_CONTROL, null) } ?: ControlMode.DragAndTap
+        get() = ControlMode.entries.firstOrNull { it.name == prefs.getString(KEY_CONTROL, null) } ?: ControlMode.Tap
         set(value) = prefs.edit().putString(KEY_CONTROL, value.name).apply()
 
     /** The first-launch instruction has been shown. */

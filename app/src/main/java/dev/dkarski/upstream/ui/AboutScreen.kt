@@ -60,7 +60,8 @@ private val OPEN_SOURCE_PARTS = listOf(
     OpenSourcePart("Mudita Mindful Design (MMD)", "Apache 2.0", "© Mudita Sp. z o.o."),
     OpenSourcePart("ZXing Core", "Apache 2.0", "© ZXing authors"),
     OpenSourcePart("Lato", "SIL Open Font License 1.1", "© Łukasz Dziedzic"),
-    // The 120 puzzles are selected from this database; the source is credited. No code of the
+    // The 120 puzzles are selected from this database; the source is credited. No code of its author is used, so no
+    // licence text is bundled. The licence of this repository does not cover the data (NOTICE).
     OpenSourcePart("Puzzle source: Michael Fogleman", "michaelfogleman.com/rush", ""),
 )
 

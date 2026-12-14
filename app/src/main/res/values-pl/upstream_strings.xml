@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<resources>
     <string name="game_number">Łamigłówka %1$d</string>
     <string name="game_header_description">%1$s, łamigłówka %2$d. Otwiera listę łamigłówek</string>
     <string name="game_board_description">Plansza łamigłówki</string>
@@ -9,23 +9,18 @@
     <string name="game_restart_confirm">Od nowa</string>
     <string name="game_solved">Rozwiązane.</string>
     <string name="game_next">Następna łamigłówka</string>
-
     <string name="menu_puzzles">Łamigłówki</string>
     <string name="menu_how_to_play">Jak grać</string>
-
     <string name="catalog_previous_place">Poprzednie miejsce</string>
     <string name="catalog_next_place">Następne miejsce</string>
     <string name="catalog_puzzle_description">Łamigłówka %1$d</string>
     <string name="catalog_state_open">aktualnie otwarta</string>
     <string name="catalog_state_started">rozpoczęta</string>
     <string name="catalog_state_solved">rozwiązana wcześniej</string>
-
-
     <string name="settings_controls">Sterowanie</string>
     <string name="control_both">Oba sposoby</string>
     <string name="control_drag">Przeciąganie</string>
     <string name="control_tap">Dotyk</string>
-
     <string name="place_gdansk_bay">Zatoka Gdańska</string>
     <string name="place_lower_vistula">Dolna Wisła</string>
     <string name="place_middle_vistula">Środkowa Wisła</string>
@@ -37,7 +32,7 @@
     <string name="tutorial_skip">Pomiń</string>
     <string name="tutorial_next">Dalej</string>
     <string name="tutorial_back">Wstecz</string>
-    <string name="tutorial_done">Gotowe</string>
+    <string name="tutorial_done">Zagraj</string>
     <string name="tutorial_step">Krok %1$d z %2$d</string>
     <string name="catalog_place_position">Miejsce %1$d z %2$d</string>
     <string name="tutorial_1">Główna ryba ma wypłynąć przez przerwę po prawej, ale zagradza jej drogę roślina.</string>
@@ -46,4 +41,6 @@
     <string name="tutorial_4">Dotknij kółka, a roślina tam się przesunie. Droga jest wolna.</string>
     <string name="tutorial_5">Zaznacz teraz główną rybę. Ostatnie kółko, poza ramką, to wyjście.</string>
     <string name="tutorial_6">Dotknij tego kółka, a ryba odpłynie. Rozwiązane! Nie ma pośpiechu: każda łamigłówka poczeka.</string>
+    <string name="tutorial_7">Nazwa miejsca z ikoną nad planszą otwiera wszystkie łamigłówki.</string>
+    <string name="tutorial_return">Wróć do gry</string>
 </resources>

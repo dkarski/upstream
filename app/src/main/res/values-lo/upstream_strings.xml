@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">ປິດສະໜາ %1$d</string>
+    <string name="game_header_description">%1$s, ປິດສະໜາ %2$d. ເປີດລາຍການປິດສະໜາ</string>
+    <string name="game_board_description">ກະດານປິດສະໜາ</string>
+    <string name="game_undo">ຍົກເລີກ</string>
+    <string name="game_restart">ເລີ່ມໃໝ່</string>
+    <string name="game_restart_ask">ເລີ່ມປິດສະໜານີ້ໃໝ່ບໍ? ການຍ້າຍຂອງທ່ານຈະຖືກລຶບ.</string>
+    <string name="game_restart_confirm">ເລີ່ມໃໝ່</string>
+    <string name="game_solved">ແກ້ໄດ້ແລ້ວ.</string>
+    <string name="game_next">ປິດສະໜາຕໍ່ໄປ</string>
+    <string name="menu_puzzles">ປິດສະໜາ</string>
+    <string name="menu_how_to_play">ວິທີຫຼິ້ນ</string>
+    <string name="catalog_previous_place">ສະຖານທີ່ກ່ອນໜ້າ</string>
+    <string name="catalog_next_place">ສະຖານທີ່ຕໍ່ໄປ</string>
+    <string name="catalog_puzzle_description">ປິດສະໜາ %1$d</string>
+    <string name="catalog_state_open">ເປີດຢູ່ຕອນນີ້</string>
+    <string name="catalog_state_started">ເລີ່ມແລ້ວ</string>
+    <string name="catalog_state_solved">ເຄີຍແກ້ໄດ້ແລ້ວ</string>
+    <string name="settings_controls">ການຄວບຄຸມ</string>
+    <string name="control_both">ທັງສອງແບບ</string>
+    <string name="control_drag">ລາກ</string>
+    <string name="control_tap">ແຕະ</string>
+    <string name="place_gdansk_bay">ອ່າວກະດັນສ໌</string>
+    <string name="place_lower_vistula">ວິສຕູລາຕອນລຸ່ມ</string>
+    <string name="place_middle_vistula">ວິສຕູລາຕອນກາງ</string>
+    <string name="place_foothills">ຕີນພູ</string>
+    <string name="place_carpathian_streams">ຫ້ວຍຄາປາທຽນ</string>
+    <string name="control_both_hint">ລາກຊິ້ນ ຫຼື ແຕະຊິ້ນແລ້ວແຕະວົງມົນ</string>
+    <string name="control_drag_hint">ລາກຊິ້ນໄປຕາມແນວຂອງມັນ</string>
+    <string name="control_tap_hint">ແຕະຊິ້ນ, ແລ້ວແຕະວົງມົນ</string>
+    <string name="tutorial_skip">ຂ້າມ</string>
+    <string name="tutorial_next">ຕໍ່ໄປ</string>
+    <string name="tutorial_back">ກັບຄືນ</string>
+    <string name="tutorial_done">ຫຼິ້ນ</string>
+    <string name="tutorial_step">ຂັ້ນຕອນ %1$d ຈາກ %2$d</string>
+    <string name="catalog_place_position">ສະຖານທີ່ %1$d ຈາກ %2$d</string>
+    <string name="tutorial_1">ປາຫຼັກຕ້ອງລອຍອອກທາງຊ່ອງດ້ານຂວາ, ແຕ່ມີພືດນ້ຳຂວາງທາງຢູ່.</string>
+    <string name="tutorial_2">ຊິ້ນເລື່ອນໄດ້ຕາມແນວຂອງມັນເທົ່ານັ້ນ: ປາເລື່ອນຊ້າຍຂວາ, ພືດນ້ຳເລື່ອນຂຶ້ນລົງ. ລູກສອນສະແດງທິດທີ່ແຕ່ລະຊິ້ນໄປໄດ້.</string>
+    <string name="tutorial_3">ແຕະພືດນ້ຳເພື່ອເລືອກ. ວົງມົນສະແດງບ່ອນວ່າງທີ່ເລື່ອນໄປໄດ້. ທ່ານລາກກໍໄດ້.</string>
+    <string name="tutorial_4">ແຕະວົງມົນ ແລ້ວພືດນ້ຳຈະເລື່ອນໄປບ່ອນນັ້ນ. ທາງເປີດແລ້ວ.</string>
+    <string name="tutorial_5">ຕອນນີ້ໃຫ້ເລືອກປາຫຼັກ. ວົງມົນສຸດທ້າຍ ທີ່ຢູ່ນອກກອບ, ແມ່ນທາງອອກ.</string>
+    <string name="tutorial_6">ແຕະວົງມົນນັ້ນ ແລ້ວປາຈະລອຍອອກໄປ. ແກ້ໄດ້ແລ້ວ. ບໍ່ຕ້ອງຟ້າວ: ທຸກປິດສະໜາລໍຖ້າທ່ານຢູ່.</string>
+    <string name="tutorial_7">ຊື່ສະຖານທີ່ ແລະ ໄອຄອນຢູ່ເທິງກະດານເປີດປິດສະໜາທັງໝົດ.</string>
+    <string name="tutorial_return">ກັບໄປຫາເກມ</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Оньсого %1$d</string>
+    <string name="game_header_description">%1$s, оньсого %2$d. Оньсогуудыг нээнэ</string>
+    <string name="game_board_description">Оньсогын талбар</string>
+    <string name="game_undo">Буцаах</string>
+    <string name="game_restart">Дахин эхлэх</string>
+    <string name="game_restart_ask">Энэ оньсогыг дахин эхлүүлэх үү? Таны нүүдлүүд арилна.</string>
+    <string name="game_restart_confirm">Дахин эхлэх</string>
+    <string name="game_solved">Тайллаа.</string>
+    <string name="game_next">Дараагийн оньсого</string>
+    <string name="menu_puzzles">Оньсогууд</string>
+    <string name="menu_how_to_play">Хэрхэн тоглох</string>
+    <string name="catalog_previous_place">Өмнөх газар</string>
+    <string name="catalog_next_place">Дараагийн газар</string>
+    <string name="catalog_puzzle_description">Оньсого %1$d</string>
+    <string name="catalog_state_open">одоо нээлттэй</string>
+    <string name="catalog_state_started">эхэлсэн</string>
+    <string name="catalog_state_solved">өмнө нь тайлсан</string>
+    <string name="settings_controls">Удирдлага</string>
+    <string name="control_both">Хоёр аргаар</string>
+    <string name="control_drag">Чирэх</string>
+    <string name="control_tap">Товших</string>
+    <string name="place_gdansk_bay">Гданьскийн булан</string>
+    <string name="place_lower_vistula">Доод Висла</string>
+    <string name="place_middle_vistula">Дунд Висла</string>
+    <string name="place_foothills">Уулын бэл</string>
+    <string name="place_carpathian_streams">Карпатын горхинууд</string>
+    <string name="control_both_hint">Хэсгийг чирэх эсвэл түүн дээр, дараа нь цагираг дээр товшино уу</string>
+    <string name="control_drag_hint">Хэсгийг шугамынх нь дагуу чирнэ үү</string>
+    <string name="control_tap_hint">Хэсэг дээр, дараа нь цагираг дээр товшино уу</string>
+    <string name="tutorial_skip">Алгасах</string>
+    <string name="tutorial_next">Дараах</string>
+    <string name="tutorial_back">Буцах</string>
+    <string name="tutorial_done">Тоглох</string>
+    <string name="tutorial_step">%2$d алхмын %1$d-р алхам</string>
+    <string name="catalog_place_position">%2$d газрын %1$d-р газар</string>
+    <string name="tutorial_1">Гол загас баруун талын завсраар сэлэн гарах ёстой ч ургамал зам хааж байна.</string>
+    <string name="tutorial_2">Хэсгүүд зөвхөн өөрийн шугамын дагуу гулсана: загаснууд хажуу тийш, ургамлууд дээш доош. Сумнууд хэсэг бүр хаашаа явж болохыг харуулна.</string>
+    <string name="tutorial_3">Ургамлыг сонгохын тулд түүн дээр товшино уу. Цагирагууд түүний гулсаж очих чөлөөтэй газрыг харуулна. Мөн чирж болно.</string>
+    <string name="tutorial_4">Цагираг дээр товшиход ургамал тийш гулсана. Зам нээлттэй боллоо.</string>
+    <string name="tutorial_5">Одоо гол загасаа сонгоно уу. Хүрээний гаднах сүүлчийн цагираг бол гарц юм.</string>
+    <string name="tutorial_6">Тэр цагираг дээр товшиход загас сэлээд явна. Тайллаа! Яарах хэрэггүй: оньсого бүр таныг хүлээнэ.</string>
+    <string name="tutorial_7">Самбарын дээрх газрын нэр болон дүрс бүх тааврыг нээнэ.</string>
+    <string name="tutorial_return">Тоглоом руу буцах</string>
+</resources>

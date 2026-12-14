@@ -40,5 +40,5 @@
     <string name="privacy_data_title">Twoje dane</string>
     <string name="privacy_data">Ustawienia i postęp gry są zapisane tylko w tym telefonie i znikają po odinstalowaniu aplikacji. Nic nie jest zbierane, wysyłane ani udostępniane innym.</string>
     <string name="about_legal">Informacje prawne</string>
-    <string name="legal_notes">%1$s to niezależna aplikacja. Nie zawiera cudzych znaków towarowych. Ilustracje zostały wygenerowane przy użyciu AI i zredagowane przez autora.</string>
+    <string name="legal_notes">%1$s to niezależna aplikacja. Ilustracje zostały wygenerowane przy użyciu AI i zredagowane przez autora.</string>
 </resources>

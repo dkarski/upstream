@@ -34,11 +34,11 @@ class IllustrationAtlas(private val assets: AssetManager) {
 }
 
 /**
- * How the water is framed (UX iterations 1 and 2; variants in research/ux-iteration-2). All share one margin set, so
+ * How the water is framed. All share one margin set, so
  * the board is the same size and the side margins are symmetric in every variant.
  */
 enum class FrameStyle(val margins: Margins = Margins(.3f, .38f, .54f, .38f)) {
-    /** Fine closed frame of one thickness; the gap in the right edge and the arrow alone show the exit (owner's choice, iteration 3). */
+    /** Fine closed frame of one thickness; the gap in the right edge and the arrow alone show the exit. */
     Plain,
 }
 

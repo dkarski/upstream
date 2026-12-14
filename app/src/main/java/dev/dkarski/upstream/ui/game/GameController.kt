@@ -49,6 +49,8 @@ class GameController(val levels: List<Level>, val catalog: Catalog, private val 
 
     fun move(piece: Int, delta: Int) {
         if (delta == 0 || board.isSolved) return
+        // A drag ends with what it measured when it started: Undo or Next under a second finger can change the board meanwhile.
+        if (piece !in board.pieces.indices || delta !in board.moveRange(piece)) return
         val next = board.move(piece, delta)
         update(currentId, record.copy(history = record.history + next.encode(), solvedBefore = record.solvedBefore || next.isSolved))
     }

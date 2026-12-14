@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Galvolauzis %1$d</string>
+    <string name="game_header_description">%1$s, galvolauzis %2$d. Atver galvolaužu sarakstu</string>
+    <string name="game_board_description">Galvolauža laukums</string>
+    <string name="game_undo">Atsaukt</string>
+    <string name="game_restart">Sākt no jauna</string>
+    <string name="game_restart_ask">Vai sākt šo galvolauzi no jauna? Jūsu gājieni tiks dzēsti.</string>
+    <string name="game_restart_confirm">Sākt no jauna</string>
+    <string name="game_solved">Atrisināts.</string>
+    <string name="game_next">Nākamais galvolauzis</string>
+    <string name="menu_puzzles">Galvolauži</string>
+    <string name="menu_how_to_play">Kā spēlēt</string>
+    <string name="catalog_previous_place">Iepriekšējā vieta</string>
+    <string name="catalog_next_place">Nākamā vieta</string>
+    <string name="catalog_puzzle_description">Galvolauzis %1$d</string>
+    <string name="catalog_state_open">pašlaik atvērts</string>
+    <string name="catalog_state_started">iesākts</string>
+    <string name="catalog_state_solved">atrisināts agrāk</string>
+    <string name="settings_controls">Vadība</string>
+    <string name="control_both">Abi veidi</string>
+    <string name="control_drag">Vilkšana</string>
+    <string name="control_tap">Pieskāriens</string>
+    <string name="place_gdansk_bay">Gdaņskas līcis</string>
+    <string name="place_lower_vistula">Vislas lejtece</string>
+    <string name="place_middle_vistula">Vislas vidustece</string>
+    <string name="place_foothills">Priekškalnes</string>
+    <string name="place_carpathian_streams">Karpatu strauti</string>
+    <string name="control_both_hint">Velciet elementu vai pieskarieties tam un tad aplītim</string>
+    <string name="control_drag_hint">Velciet elementu pa tā līniju</string>
+    <string name="control_tap_hint">Pieskarieties elementam, tad aplītim</string>
+    <string name="tutorial_skip">Izlaist</string>
+    <string name="tutorial_next">Tālāk</string>
+    <string name="tutorial_back">Atpakaļ</string>
+    <string name="tutorial_done">Spēlēt</string>
+    <string name="tutorial_step">%1$d. solis no %2$d</string>
+    <string name="catalog_place_position">%1$d. vieta no %2$d</string>
+    <string name="tutorial_1">Galvenajai zivij jāizpeld pa spraugu labajā pusē, bet ceļā ir augs.</string>
+    <string name="tutorial_2">Elementi slīd tikai pa savu līniju: zivis sāniski, augi augšup un lejup. Bultiņas rāda, kurp katrs var pārvietoties.</string>
+    <string name="tutorial_3">Pieskarieties augam, lai to atlasītu. Aplīši rāda brīvās vietas, uz kurām tas var aizslīdēt. Augu var arī vilkt.</string>
+    <string name="tutorial_4">Pieskarieties aplītim, un augs aizslīdēs turp. Ceļš ir brīvs.</string>
+    <string name="tutorial_5">Tagad atlasiet galveno zivi. Pēdējais aplītis, ārpus rāmja, ir izeja.</string>
+    <string name="tutorial_6">Pieskarieties šim aplītim, un zivs aizpeldēs. Atrisināts! Nav jāsteidzas: katrs galvolauzis jūs pagaidīs.</string>
+    <string name="tutorial_7">Vietas nosaukums ar ikonu virs laukuma atver visas mīklas.</string>
+    <string name="tutorial_return">Atgriezties spēlē</string>
+</resources>

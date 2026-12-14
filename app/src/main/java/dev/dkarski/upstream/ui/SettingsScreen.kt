@@ -55,15 +55,16 @@ fun SettingsScreen(
     languageName: String,
     onLanguage: () -> Unit,
     onHowToPlay: () -> Unit,
+    onInspiration: () -> Unit,
     onTipJar: (() -> Unit)?,
     onAbout: () -> Unit,
     contentPadding: PaddingValues = PaddingValues(),
 ) {
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(start = 16.dp)) {
-            SettingsRow(stringResource(R.string.settings_controls), onClick = onControl, value = controlName)
-            DottedDivider()
             SettingsSwitchRow(stringResource(R.string.settings_vibration), checked = vibration, onCheckedChange = onVibrationChange)
+            DottedDivider()
+            SettingsRow(stringResource(R.string.settings_controls), onClick = onControl, value = controlName)
             DottedDivider()
             SettingsRow(stringResource(R.string.settings_language), onClick = onLanguage, value = languageName)
             DottedDivider()
@@ -160,5 +161,5 @@ fun SettingsRow(
 @Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable
 private fun SettingsPreview() {
-    AppTheme { SettingsScreen(true, {}, "Drag or tap", {}, "English", {}, {}, null, {}) }
+    AppTheme { SettingsScreen(true, {}, "Drag or tap", {}, "English", {}, {}, {}, null, {}) }
 }

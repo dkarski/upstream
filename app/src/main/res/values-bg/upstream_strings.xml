@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_number">Пъзел %1$d</string>
+    <string name="game_header_description">%1$s, пъзел %2$d. Отваря списъка с пъзели</string>
+    <string name="game_board_description">Дъска на пъзела</string>
+    <string name="game_undo">Отмени</string>
+    <string name="game_restart">Отначало</string>
+    <string name="game_restart_ask">Да започна ли този пъзел отначало? Ходовете ви ще бъдат изтрити.</string>
+    <string name="game_restart_confirm">Отначало</string>
+    <string name="game_solved">Решен.</string>
+    <string name="game_next">Следващ пъзел</string>
+    <string name="menu_puzzles">Пъзели</string>
+    <string name="menu_how_to_play">Как се играе</string>
+    <string name="catalog_previous_place">Предишно място</string>
+    <string name="catalog_next_place">Следващо място</string>
+    <string name="catalog_puzzle_description">Пъзел %1$d</string>
+    <string name="catalog_state_open">отворен сега</string>
+    <string name="catalog_state_started">започнат</string>
+    <string name="catalog_state_solved">решаван преди</string>
+    <string name="settings_controls">Управление</string>
+    <string name="control_both">И двата начина</string>
+    <string name="control_drag">Плъзгане</string>
+    <string name="control_tap">Докосване</string>
+    <string name="place_gdansk_bay">Гданският залив</string>
+    <string name="place_lower_vistula">Долна Висла</string>
+    <string name="place_middle_vistula">Средна Висла</string>
+    <string name="place_foothills">Предпланини</string>
+    <string name="place_carpathian_streams">Карпатски потоци</string>
+    <string name="control_both_hint">Плъзнете елемент или го докоснете, а после кръгче</string>
+    <string name="control_drag_hint">Плъзнете елемент по неговата линия</string>
+    <string name="control_tap_hint">Докоснете елемент, после кръгче</string>
+    <string name="tutorial_skip">Пропусни</string>
+    <string name="tutorial_next">Напред</string>
+    <string name="tutorial_back">Назад</string>
+    <string name="tutorial_done">Играй</string>
+    <string name="tutorial_step">Стъпка %1$d от %2$d</string>
+    <string name="catalog_place_position">Място %1$d от %2$d</string>
+    <string name="tutorial_1">Главната риба трябва да изплува през отвора вдясно, но едно растение ѝ пречи.</string>
+    <string name="tutorial_2">Елементите се плъзгат само по своята линия: рибите настрани, растенията нагоре и надолу. Стрелките показват накъде може всеки.</string>
+    <string name="tutorial_3">Докоснете растението, за да го изберете. Кръгчетата показват свободните места, до които може да се плъзне. Можете и да го издърпате.</string>
+    <string name="tutorial_4">Докоснете кръгче и растението ще се плъзне там. Пътят е свободен.</string>
+    <string name="tutorial_5">Сега изберете главната риба. Последното кръгче, извън рамката, е изходът.</string>
+    <string name="tutorial_6">Докоснете това кръгче и рибата ще отплува. Решен! Няма закъде да бързате: всеки пъзел ви чака.</string>
+    <string name="tutorial_7">Името на мястото с иконата над дъската отваря всички пъзели.</string>
+    <string name="tutorial_return">Обратно към играта</string>
+</resources>
