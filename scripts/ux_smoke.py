@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """Smoke E2E of Upstream on the device (the .test app: ./gradlew :app:installDebug -PtestInstall).
 
-    python3 scripts/ux_smoke.py [first-launch gesture catalog recovery restart navigation exit]
+    python3 scripts/ux_smoke.py [first-launch gesture catalog recovery restart navigation exit language]
 
-Six short flows. They check only what the JVM tests cannot: that the layers are wired together on the real screen
+Short flows. They check only what the JVM tests cannot: that the layers are wired together on the real screen
 (the node labels the UI exposes, a real drag gesture, the saved game surviving a killed process, system Back).
-The rules themselves (undo, restart, solved marks, paging, order, persistence formats) are in the JVM tests, see
-One `uiautomator dump` costs ~2.6 s, so a flow gets a screen once and asserts
+The rules themselves (undo, restart, solved marks, paging, order, persistence formats) are in the JVM tests. One `uiautomator dump` costs ~2.6 s, so a flow gets a screen once and asserts
 everything on it; states come from fixtures written by the real PuzzleStore (scripts/fixtures), not from playing.
-Function only: legibility, discoverability and ergonomics need a person with the Kompakt (H-1 ... H-9).
+Function only: legibility, discoverability and ergonomics need a person with the Kompakt.
 """
 import sys
 import time
@@ -19,7 +18,7 @@ from uitest import *  # noqa: F401,F403,E402
 import uitest  # noqa: E402
 from ux_scenarios import parse, solve  # noqa: E402
 
-# FrameStyle.Fine margins (UX iteration 1, ui/game/UpstreamPainter.kt): the board node is (6 + L + R) cells wide and
+# FrameStyle.Fine margins (ui/game/UpstreamPainter.kt): the board node is (6 + L + R) cells wide and
 # (6 + T + B) high; the grid starts L cells from its left and T cells from its top.
 MARGIN_L, MARGIN_T, MARGIN_R = 0.3, 0.38, 0.54
 
@@ -48,8 +47,8 @@ def is_solved():
     return bool(find("Solved.")) or bool(n and "Solved." in n["d"])
 
 
-def start_with(fixture):
-    wake(); reset(language="en", intro_seen=True, fixture=fixture); start()
+def start_with(fixture, control=None):
+    wake(); reset(language="en", intro_seen=True, fixture=fixture, control=control); start()
 
 
 def saved_board(fixture, puzzle_id):
@@ -75,20 +74,21 @@ def drag_on_board(code, piece, delta):
 
 def first_launch():  # UX-01: the illustrated tutorial, skippable, shown once
     wake(); reset(language="en"); start()
-    ok(find("Step 1 of 6*") and find("Skip") and find("How to play"), "UX-01 first launch shows the tutorial, step 1, with Skip")
-    for n in (2, 3, 4, 5, 6):
-        tap_node(node("Next")); ok(find(f"Step {n} of 6*"), f"UX-01 step {n}")
-    ok(find("Done") and enabled("Back"), "UX-01 the last step ends with Done")
-    tap_node(node("Done"))
+    ok(find("Step 1 of 7*") and find("Skip") and find("How to play"), "UX-01 first launch shows the tutorial, step 1, with Skip")
+    for n in (2, 3, 4, 5, 6, 7):
+        tap_node(node("Next")); ok(find(f"Step {n} of 7*"), f"UX-01 step {n}")
+    ok(find("Play") and enabled("Back"), "UX-01 the last step ends with Play")
+    ok(find("The place name and icon above the board open all the puzzles.") and find("Gdańsk Bay*"), "the last step shows the header and says what it opens"); shot("tutorial-header")
+    tap_node(node("Play"))
     ok(header("Gdańsk Bay", 1) and find("Undo") and not enabled("Undo"), "UX-01 then straight to the first puzzle, nothing to undo")
     kill(); start()
-    ok(header("Gdańsk Bay", 1) and not find("Step 1 of 6*"), "UX-01 the tutorial is not shown again")
+    ok(header("Gdańsk Bay", 1) and not find("Step 1 of 7*"), "UX-01 the tutorial is not shown again")
     wake(); reset(language="en"); start(); tap_node(node("Skip"))
     ok(header("Gdańsk Bay", 1), "Skip leaves the tutorial for the first puzzle")
 
 
 def gesture():  # UX-03/11/12/13 wiring: a real drag, the solved screen, the next puzzle, the catalog marks
-    start_with("one-move-left")
+    start_with("one-move-left", control="DragAndTap")
     ok(header("Gdańsk Bay", 1) and enabled("Undo"), "saved attempt shown on start (history kept: Undo active)")
     code = saved_board("one-move-left", 0)
     piece, delta = solve(code)[0]
@@ -104,7 +104,7 @@ def gesture():  # UX-03/11/12/13 wiring: a real drag, the solved screen, the nex
     ok(one and "solved before" in one["d"] and two and "open now" in two["d"], "UX-15 the catalog marks the solved and the open puzzle")
 
 
-def exit_target():  # leaving is the last move; tap control (select the fish, tap the exit target)
+def exit_target():  # experiment: leaving is the last move; tap control (select the fish, tap the exit target)
     start_with("one-move-left")
     b = node("Puzzle board"); x1, y1, x2, y2 = b["b"]
     cell = (x2 - x1) / (6 + MARGIN_L + MARGIN_R)
@@ -159,24 +159,43 @@ def navigation():  # UX-19/20/21 wiring: no menu; Settings from the game's top b
     start_with("two-started")
     ok(not find("Menu"), "there is no separate menu")
     tap_node(node("Settings"))
-    rows = [find(t) for t in ("Controls", "Vibration", "Language", "How to play", "Tip jar", "About")]
-    ok(all(rows), "Settings lists controls, vibration, language, how to play, tip jar and about")
+    rows = [find(t) for t in ("Controls", "Vibration", "Language", "How to play", "The Real River", "Tip jar", "About")]
+    ok(all(rows), "Settings lists controls, vibration, language, how to play, The Real River, tip jar and about")
     ok(find("About")["b"][1] < find("Tip jar")["b"][1], "Tip jar is the last row, below About (the template's order)")
-    ok(find("Both ways"), "the controls value is short and on the row")
-    tap_node(find("How to play")); ok(find("Step 1 of 6*") and not find("Skip"), "UX-20 the tutorial opens from Settings, without Skip")
-    tap_node(node("Next")); tap_node(node("Next")); ok(find("Step 3 of 6*"), "tutorial moved to step 3")
+    ok(find("Tap"), "the default control is tap")
+    ok(find("Vibration")["b"][1] < find("Controls")["b"][1] < find("Language")["b"][1], "the vibration switch stands above the language")
+    tap_node(find("How to play")); ok(find("Step 1 of 7*") and not find("Skip"), "UX-20 the tutorial opens from Settings, without Skip")
+    tap_node(node("Next")); tap_node(node("Next")); ok(find("Step 3 of 7*"), "tutorial moved to step 3")
     back(); ok(find("Vibration"), "UX-20 Back from the tutorial returns to Settings")
-    tap_node(find("How to play")); ok(find("Step 1 of 6*"), "the tutorial always opens at step 1")
+    tap_node(find("How to play")); ok(find("Step 1 of 7*"), "the tutorial always opens at step 1")
     back()
+    tap_node(find("The Real River")); ok(find("1 / 10") or find("Page 1 of 10"), "The Real River opens at page 1")
+    tap_node(node("Next")); tap_node(node("Next")); tap_node(node("Next")); tap_node(node("Next")); tap_node(find("Did you know*"))
+    ok(find("Did you know*") and not find("The Real River"), "the facts are a page of their own, under their own title")
+    ok(find("Despite its many lakes, Poland has little fresh water*") and not node("Next"), "all the facts of a page are on one screen")
+    back(); ok(find("The land of the Vistula"), "Back from the facts returns to the page")
+    back(); ok(find("Vibration"), "Back from the note returns to Settings")
     tap_node(find("Controls")); ok(find("Both ways*") and find("Tap*"), "controls are one choice on a screen of its own")
     tap_node(find("Tap, *") or find("Tap*")); ok(find("Vibration"), "choosing a control returns to Settings")
-    tap_node(find("Vibration")); back()
+    tap_node(find("Vibration")); ok(find("Vibration")["c"] == "false", "the switch turns vibration off"); back()
     ok(header("Gdańsk Bay", 1) and enabled("Undo"), "UX-19 changing a setting keeps the game")
     tap_node(node("Settings")); tap_node(find("About")); ok(find("Privacy"), "about opens")
     back(); back(); ok(header("Gdańsk Bay", 1) and enabled("Undo"), "UX-21 Back through About and Settings loses no work")
+    kill(); start(); tap_node(node("Settings"))
+    ok(find("Vibration")["c"] == "false", "the choice is kept after a restart")
 
 
-FLOWS = {"first-launch": first_launch, "gesture": gesture, "catalog": catalog, "recovery": recovery, "restart": restart, "navigation": navigation, "exit": exit_target}
+def language():  # changing the language in the middle of a game recreates the activity and must lose nothing
+    start_with("two-started")
+    tap_node(node("Settings")); tap_node(find("Language")); assert scroll_to("Polski"), "Polski in the list"; tap_node(find("Polski")); pause(1)
+    ok(find("Wibracje") and find("Język"), "the settings follow the chosen language")
+    back()
+    ok(find("Zatoka Gdańska, łamigłówka 1*") and enabled("Cofnij"), "UX-19 the game and its moves survive a language change")
+    kill(); start()
+    ok(find("Zatoka Gdańska, łamigłówka 1*") and enabled("Cofnij"), "the language and the game survive a restart")
+
+
+FLOWS = {"first-launch": first_launch, "gesture": gesture, "catalog": catalog, "recovery": recovery, "restart": restart, "navigation": navigation, "exit": exit_target, "language": language}
 
 if __name__ == "__main__":
     if "package:" not in adb("shell", "pm", "path", APP):

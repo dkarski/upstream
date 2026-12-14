@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Le saviez-vous…</string>
+    <string name="inspiration_facts_back">Retour</string>
+    <string name="inspiration_position">Page %1$d sur %2$d</string>
+    <string name="inspiration_route_description">Un fleuve relie les montagnes et la mer, et des vimbes remontent le courant.</string>
+    <string name="inspiration_europe_description">Une carte de l\'Europe : la Pologne coloriée en noir, avec la Vistule.</string>
+    <string name="inspiration_places_description">Une carte de la Pologne avec la Vistule et cinq lieux : de 1 à l\'embouchure du fleuve à 5 dans les Carpates.</string>
+    <string name="inspiration_label_sea">Mer Baltique</string>
+    <string name="inspiration_label_river">Vistule</string>
+    <string name="inspiration_label_mountains">Carpates</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Cartes : Natural Earth, © OpenStreetMap (ODbL). Gravure : 1909.</string>
+    <string name="inspiration_river_title">Le vrai fleuve</string>
+    <string name="inspiration_river_text">Les poissons et les plantes que vous faites glisser sur le plateau vivent aussi en dehors de lui. Le monde de ce jeu, c\'est la Vistule, le plus long fleuve de Pologne, et la route qu\'un poisson appelé la vimbe a suivie pendant des générations : de la mer jusqu\'au pied des montagnes. Les pages suivantes présentent le poisson et les lieux des plateaux.</string>
+    <string name="inspiration_hero_title">Un petit poisson à contre-courant</string>
+    <string name="inspiration_hero_text">En concevant le jeu, son auteur a essayé différents thèmes pour le casse-tête. Les poissons offraient le plus de possibilités sur un écran en noir et blanc. Mais les déplacer devait avoir un sens. Il a donc cherché des poissons qui remontent vraiment le courant sur une longue distance. Cette recherche l\'a mené à la Vistule, et à la vimbe. Si ce nom ne vous dit rien, ce n\'est pas étonnant.</string>
+    <string name="inspiration_certa_title">Et voici la vraie</string>
+    <string name="inspiration_certa_text">La vimbe est une cousine de la brème, élancée et argentée. On la reconnaît à son nez : charnu et arrondi, il avance au-dessus d\'une bouche qui s\'ouvre par en dessous. Une longue nageoire s\'étire sous l\'arrière de son corps, près de la queue. Discrète presque toute l\'année, elle se fait belle pour frayer : le dos des mâles devient sombre et leurs joues deviennent orange.</string>
+    <string name="inspiration_journey_title">De la mer aux montagnes</string>
+    <string name="inspiration_journey_text">Une vimbe de la Vistule commençait sa vie sur le gravier, dans les affluents des Carpates. Longue de quelques centimètres seulement, elle descendait jusqu\'à la mer et grandissait pendant plusieurs années dans l\'eau un peu salée et riche en nourriture au large de l\'embouchure. Devenue adulte, elle repartait en sens inverse : des centaines de kilomètres à contre-courant jusqu\'aux rapides sur fond de gravier, où une nouvelle génération pouvait commencer.</string>
+    <string name="inspiration_poland_title">Le pays de la Vistule</string>
+    <string name="inspiration_poland_text">La Vistule traverse la Pologne, un pays d\'Europe centrale situé entre la mer Baltique au nord et des montagnes au sud.</string>
+    <string name="inspiration_places_title">Cinq lieux</string>
+    <string name="inspiration_places_text">Les plateaux s\'inspirent de cinq milieux de vie sur la route de la vimbe. Elle grandissait dans l\'eau saumâtre de la Baie de Gdańsk (1). La Basse Vistule (2) est un large courant avec des bancs de sable ; la Moyenne Vistule (3) a des îles, des saules et des bras morts. Dans les Contreforts (4), le lit se couvre de gravier et l\'eau accélère. Les Torrents des Carpates (5), frais et pierreux, étaient le but.</string>
+    <string name="inspiration_neighbours_title">Qui vit dans le fleuve</string>
+    <string name="inspiration_neighbours_text">Les poissons et les plantes des plateaux ont eux aussi de vrais modèles. En remontant le courant, la vimbe croisait sans cesse de nouveaux voisins, car chacun a des besoins différents. Les brèmes aiment l\'eau lente et les fonds vaseux. Les barbeaux restent au-dessus du gravier, dans le courant. L\'ombre et le chabot recherchent une eau fraîche et propre. Les plantes donnent de l\'oxygène et des cachettes, et beaucoup de poissons pondent leurs œufs dessus.</string>
+    <string name="inspiration_dam_title">La route barrée</string>
+    <string name="inspiration_dam_text">Pendant des générations, les vimbes ont suivi cette route. À la fin des années 1960, le barrage de Włocławek l\'a coupée sur la Basse Vistule. La passe à poissons n\'a pas fonctionné. Les poissons s\'arrêtaient devant le béton, et leurs frayères se trouvaient de l\'autre côté. Plus tard, on a essayé de rouvrir la route. Aujourd\'hui, des vimbes franchissent de nouveau le barrage, mais l\'ancien voyage n\'est pas entièrement revenu.</string>
+    <string name="inspiration_thanks_title">Merci</string>
+    <string name="inspiration_thanks_text">Upstream est né des casse-têtes classiques où l\'on fait glisser des pièces pour ouvrir la voie à l\'une d\'elles. Un grand merci à Michael Fogleman, qui a préparé une collection de ces casse-têtes et l\'a mise à la disposition du public. Les plateaux que vous résolvez dans le jeu en sont tirés.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>La vimbe n\'est pas le seul poisson à voyager ainsi. Le saumon, la truite de mer et l\'esturgeon grandissent eux aussi en mer et remontent les rivières pour frayer, c\'est-à-dire pondre leurs œufs. La mer offre plus de nourriture ; en amont, le gravier propre et l\'eau rapide protègent les œufs et leur apportent de l\'oxygène.</item>
+        <item>Certains poissons font l\'inverse, comme l\'anguille européenne : elle grandit dans les rivières et les lacs et se reproduit en mer. La migration de la mer vers les rivières pour frayer est dite anadrome ; dans l\'autre sens, catadrome.\n\nL\'anguille nage environ 5 000 km, parfois bien plus, jusqu\'à la mer des Sargasses, dans l\'océan Atlantique. On pense qu\'elle y fraie, une seule fois dans sa vie, puis meurt. Les courants transportent les larves vers l\'Europe. Pourquoi là-bas ? Personne ne le sait avec certitude.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>Le nom latin de la vimbe est Vimba vimba. Carl von Linné a décrit l\'espèce en 1758.</item>
+        <item>Elle vit dans les cours d\'eau qui se jettent dans la mer Baltique (en Suède et en Finlande aussi), la mer Noire et la mer Caspienne, et, du côté de la mer du Nord, de l\'Elbe à l\'Ems.</item>
+        <item>Elle ramasse sur le fond surtout des petits coquillages, des escargots et des larves d\'insectes.</item>
+        <item>Elle atteint environ un demi-mètre et près de 1,5 kg, et peut vivre 15 ans.</item>
+        <item>En Pologne, la femelle ne pond pas tous ses œufs en une fois, mais en deux ou trois fois au cours d\'une saison.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>Une rivière rapide est un bon endroit pour les œufs, mais elle offre moins de nourriture que l\'embouchure, où les jeunes vimbes peuvent grandir vite.\n\nLa vimbe ne peut pas frayer en mer : ses œufs ont besoin d\'eau douce qui coule. Le courant apporte sans cesse de l\'oxygène, et les pierres offrent un abri.</item>
+        <item>Les vimbes de la Vistule revenaient autrefois en grand nombre de la mer pour frayer à l\'âge de 6 ou 7 ans. Après la ponte, la vimbe retourne se nourrir et peut repartir les années suivantes. De l\'embouchure de la Vistule au Dunajec, une rivière des Carpates, l\'aller-retour fait plus de 1 500 km ; après quelques voyages de ce genre, ce petit poisson a donc des milliers de kilomètres derrière lui.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Presque toute l\'eau de la Pologne s\'écoule vers la mer Baltique. La pluie qui tombe sur Cracovie, Varsovie ou Wrocław y parvient par les cours d\'eau, surtout la Vistule ou l\'Oder.</item>
+        <item>Il y a très longtemps, une calotte glaciaire recouvrait le nord de la Pologne : une couche de glace très épaisse venue de Scandinavie. En fondant, elle a laissé des collines de sable et de blocs de roche, et des creux remplis d\'eau. C\'est ainsi que se sont formées la Mazurie et d\'autres régions de lacs.</item>
+        <item>Malgré ses nombreux lacs, la Pologne a peu d\'eau douce. Ses ressources renouvelables en eau douce sont en moyenne d\'environ 1 600 m³ par personne et par an. En dessous de 1 700 m³, il y a un risque de pénurie. La Croatie a près de 20 fois plus d\'eau douce renouvelable par personne.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>La Vistule prend sa source sur la montagne Barania Góra, dans les Beskides, et parcourt 1 022 km en passant par Cracovie, Varsovie et Toruń. Elle draine plus de la moitié de la Pologne et déverse en moyenne environ un million de litres par seconde dans la mer.</item>
+        <item>La Vistule est l\'un des derniers grands fleuves d\'Europe qui coulent presque naturellement sur de longues distances, surtout dans son cours moyen. Elle construit elle-même ses bancs de sable et ses îles, et les crues les déplacent.</item>
+        <item>La Baie de Gdańsk est saumâtre : environ cinq fois moins salée que l\'océan. Ici, l\'eau du fleuve se mélange à la mer.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>Des montagnes à la mer, une rivière change : elle est d\'abord étroite, rapide, froide et pleine d\'oxygène ; plus bas, elle ralentit, se réchauffe et transporte plus de vase. C\'est pourquoi, depuis plus de cent ans, les naturalistes divisent les rivières en zones qui portent le nom de poissons typiques : la truite, l\'ombre, le barbeau et la brème.</item>
+        <item>Environ 120 espèces de poissons vivent dans les rivières, les lacs et les eaux côtières de Pologne, dont certaines introduites par l\'être humain.\n\nLa plupart passent toute leur vie dans un seul type d\'eau : les poissons d\'eau douce dans les rivières et les lacs, les poissons de mer dans l\'eau salée. Seuls quelques voyageurs, parmi lesquels le saumon, la truite de mer, la vimbe, l\'esturgeon et l\'anguille, passent régulièrement de l\'une à l\'autre.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>Le barrage se trouve à Włocławek, sur la Basse Vistule, à environ 270 km de la mer. Il a été construit surtout pour produire de l\'électricité.</item>
+        <item>En amont du barrage, on pêchait en moyenne 16 tonnes de vimbes par an ; après sa construction, environ 100 kg.</item>
+        <item>Pour sauver la vimbe, environ 50 tonnes de poissons vivants ont été transportées par la route au-delà du barrage de 1973 à 1982, pour qu\'ils atteignent les frayères et donnent naissance à une nouvelle génération. Quelques années plus tard, les prises ont nettement augmenté. Le transport s\'est arrêté quand l\'argent a manqué.</item>
+        <item>En 2014, la passe à poissons, un chemin à petites marches qui contourne le barrage, a été reconstruite. Vingt-quatre espèces de poissons l\'utilisent. Dans une étude, la plupart des vimbes marquées qui sont entrées dans la passe ont réussi à la franchir.</item>
+    </string-array>
+    <string name="inspiration_author_title">Le mot de l\'auteur</string>
+    <string name="inspiration_author_text">Je voulais créer plus qu\'un casse-tête. Le voyage d\'un petit poisson m\'a offert une histoire qui mérite d\'être racontée.\n\nJe ne suis pas naturaliste. Je me suis servi d\'articles scientifiques et d\'autres écrits sur la nature. L\'intelligence artificielle m\'a aidé à trouver, analyser et préparer la documentation.\n\nVous avez repéré une erreur, ou vous avez une histoire de rivière, des connaissances ou des illustrations à partager ? Écrivez-moi. J\'ai des idées pour un album nature illustré, de nouveaux casse-têtes et de nouveaux milieux de vie. J\'aimerais développer le jeu avec d\'autres et éveiller la curiosité pour la nature, surtout chez les enfants.</string>
+    <string name="inspiration_author_contact">Contacter l\'auteur</string>
+</resources>

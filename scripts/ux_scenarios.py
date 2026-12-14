@@ -113,7 +113,7 @@ def level(i):
 
 
 def fresh():
-    wake(); reset(language="en", intro_seen=True); start()
+    wake(); reset(control="DragAndTap", language="en", intro_seen=True); start()
 
 
 def undo_enabled():
@@ -166,14 +166,14 @@ def solve_current(code):
 # -------------------------------------------------------------------------------------------------- scenarios
 
 def ux01():
-    wake(); reset(language="en"); start()
-    ok(find("Step 1 of 6*") and find("Skip") and find("How to play"), "UX-01 first launch: the tutorial with Skip"); shot("ux01-howto")
-    for _ in range(5):
+    wake(); reset(control="DragAndTap", language="en"); start()
+    ok(find("Step 1 of 7*") and find("Skip") and find("How to play"), "UX-01 first launch: the tutorial with Skip"); shot("ux01-howto")
+    for _ in range(6):
         tap("Next")
-    tap("Done"); ok(header("Gdańsk Bay", 1) and find("Undo"), "UX-01 then straight to the first puzzle")
+    tap("Play"); ok(header("Gdańsk Bay", 1) and find("Undo"), "UX-01 then straight to the first puzzle")
     kill(); start()
-    ok(header("Gdańsk Bay", 1) and not find("Step 1 of 6*"), "UX-01 the tutorial is not shown again")
-    tap("Settings"); tap("How to play"); ok(find("Step 1 of 6*") and not find("Skip"), "UX-20 the tutorial is available from Settings"); shot("ux20-howto-from-settings")
+    ok(header("Gdańsk Bay", 1) and not find("Step 1 of 7*"), "UX-01 the tutorial is not shown again")
+    tap("Settings"); tap("How to play"); ok(find("Step 1 of 7*") and not find("Skip"), "UX-20 the tutorial is available from Settings"); shot("ux20-howto-from-settings")
     back(); ok(find("Vibration"), "UX-20 Back returns to Settings")
     back(); ok(header("Gdańsk Bay", 1), "UX-20 and Back returns to the game, state kept")
 

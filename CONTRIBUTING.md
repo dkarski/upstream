@@ -28,9 +28,10 @@ python3 scripts/launcher_icon.py check   # themed icon: the monochrome layer mus
 For device tests use the separate `.test` app, so the data of the `.debug` build stays untouched:
 
 ```sh
-./gradlew :app:installDebug -PtestInstall
+./gradlew :app:assembleDebug -PtestInstall
+adb -s "$ANDROID_SERIAL" install -r "$(python3 -c 'import json,pathlib; p=pathlib.Path("app/build/outputs/apk/debug/output-metadata.json"); print(p.parent / json.loads(p.read_text())["elements"][0]["outputFile"])')"
 python3 scripts/uitest.py smoke        # Home > Settings > Language/About and back, with screenshots
-python3 scripts/ux_smoke.py            # Upstream: 6 short game flows (or one: ux_smoke.py catalog); fixtures from scripts/fixtures
+python3 scripts/ux_smoke.py            # Upstream: short game flows (or one: ux_smoke.py catalog); fixtures from scripts/fixtures
 scripts/test.sh dev                    # unit + integration + static + build, no device; other profiles: scripts/test.sh
 ```
 
@@ -79,3 +80,5 @@ END_COMMIT_OVERRIDE
 - [Releasing and signing keys](docs/RELEASING.md)
 - [Translations of legal texts](docs/i18n/LEGAL_TEXTS.md)
 - [Runtime dependency notices](docs/licenses/README.md)
+
+Device commands require the intended `ANDROID_SERIAL`. Read [device readiness](docs/DEVICE.md) before installation or UI checks; build first and install on that serial only.

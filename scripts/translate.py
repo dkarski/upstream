@@ -570,7 +570,7 @@ def cmd_lint(_):
 
 
 def cmd_import(args):
-    """Store translations made outside the API (e.g. by Claude in a session): a JSON file {id: text}. Same validation."""
+    """Store translations made outside the API (e.g. from a translation file): a JSON file {id: text}. Same validation."""
     entries = load_catalog()
     got = json.loads(Path(args.file).read_text(encoding="utf-8"))
     data = load_lang(args.tag)

@@ -1,28 +1,72 @@
 {
   "note": "Glossary for machine translation (scripts/translate.py). 'terms' keep one translation per concept across the app; the model gets the English term, the Polish term as an anchor and the meaning. 'keep' are names and technical tokens that stay as they are in every language. 'app' is shown to the translator. 'verbatim' lists texts that are the same in every language on purpose (they are exempt from the quality warnings).",
   "keep": [
+    "A4",
+    "E Ink",
+    "GitHub",
+    "InkApps",
+    "Ko-fi",
     "Kompakt",
     "Mudita",
-    "Mudita Kompakt",
-    "InkApps",
     "Mudita InkApps",
-    "E Ink",
-    "QR",
-    "A4",
-    "PDF",
+    "Mudita Kompakt",
     "MuditaOS",
-    "GitHub"
+    "PDF",
+    "QR",
+    "Upstream"
   ],
-  "terms": [],
+  "terms": [
+    {
+      "en": "puzzle",
+      "pl": "łamigłówka",
+      "meaning": "one of the 120 numbered sliding-block boards"
+    },
+    {
+      "en": "place",
+      "pl": "miejsce",
+      "meaning": "one of five river areas that group the puzzles"
+    },
+    {
+      "en": "main fish",
+      "pl": "główna ryba",
+      "meaning": "the one fish that has to leave the board"
+    },
+    {
+      "en": "plant",
+      "pl": "roślina",
+      "meaning": "a water plant piece, slides up and down"
+    },
+    {
+      "en": "piece",
+      "pl": "element",
+      "meaning": "any sliding fish or plant"
+    },
+    {
+      "en": "ring",
+      "pl": "kółko",
+      "meaning": "small circle marking a free place a piece can move to"
+    },
+    {
+      "en": "Restart",
+      "pl": "Od nowa",
+      "meaning": "start the current puzzle again"
+    },
+    {
+      "en": "Undo",
+      "pl": "Cofnij",
+      "meaning": "take back the last move"
+    }
+  ],
   "style": [
     "Calm, plain, second person, no pressure: never congratulate, never scold, no exclamation marks unless the English has one.",
     "Use the form that fits a button (short imperative or infinitive as the language normally does on buttons).",
     "Keep every placeholder token such as {1}, {2} exactly; keep HTML-like tags such as <nw>...</nw> and their content order meaningful.",
-    "Keep runs of underscores (____) exactly as in the source: they are writing lines on the printed sheet."
+    "Keep runs of underscores (____) exactly as in the source: they are writing lines on the printed sheet.",
+    "Vistula, Gdańsk Bay and the Carpathians are real geographic names: use the established name in the target language."
   ],
   "app": {
-    "name": "My App",
-    "description": "describe the app in one line for the translator (what it is, who uses it, the screen)"
+    "name": "Upstream",
+    "description": "a calm offline sliding-block puzzle for a small black-and-white E Ink phone: the player slides fish sideways and plants up and down on a river board so that the main fish can swim out through a gap on the right; puzzles are grouped into five places along the river Vistula"
   },
   "verbatim": []
 }
