@@ -50,6 +50,16 @@ class GameControllerTest {
         assertEquals(start, g.board); assertFalse(g.hasHistory)
     }
 
+    @Test fun `a drag released after the board changed under it is ignored`() {
+        val g = game()
+        val start = g.board
+        val (piece, delta) = g.wiggle()
+        val after = g.board
+        g.move(piece, delta + delta * 10) // no such move on this board
+        g.move(start.pieces.size, 1) // no such piece
+        assertEquals(after, g.board); assertEquals(1, g.record.history.size)
+    }
+
     @Test fun `restoring the starting layout by moves keeps the history, so the actions stay active`() {
         val g = game()
         val start = g.board

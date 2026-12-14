@@ -8,6 +8,7 @@ import org.junit.rules.TemporaryFolder
 import java.io.File
 
 /**
+ * Real files, every possible interruption: the process may die while a file is being written (UX-22 on the
  * file level). A file cut at ANY byte, or flipped at any byte, is never accepted as valid; the last good backup is used.
  */
 class PuzzleStoreCrashTest {

@@ -42,5 +42,6 @@
     <string name="tutorial_5">Sekarang pilih ikan utama. Lingkaran terakhir, di luar bingkai, adalah jalan keluar.</string>
     <string name="tutorial_6">Ketuk lingkaran itu dan ikan akan berenang pergi. Terpecahkan. Tidak perlu terburu-buru: setiap teka-teki menunggu Anda.</string>
     <string name="tutorial_7">Nama tempat dengan ikon di atas papan membuka semua teka-teki.</string>
+    <string name="inspiration_entry">Sungai yang Nyata</string>
     <string name="tutorial_return">Kembali ke permainan</string>
 </resources>

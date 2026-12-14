@@ -42,5 +42,6 @@
     <string name="tutorial_5">Ara selecciona el peix principal. L\'últim cercle, fora del marc, és la sortida.</string>
     <string name="tutorial_6">Toca aquell cercle i el peix se\'n va nedant. Resolt! No hi ha pressa: cada trencaclosques t\'espera.</string>
     <string name="tutorial_7">El nom del lloc amb la icona sobre el tauler obre tots els trencaclosques.</string>
+    <string name="inspiration_entry">El riu de veritat</string>
     <string name="tutorial_return">Torna al joc</string>
 </resources>

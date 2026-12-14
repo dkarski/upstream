@@ -42,5 +42,6 @@
     <string name="tutorial_5">Most jelöld ki a fő halat. Az utolsó karika, a kereten kívül, a kiút.</string>
     <string name="tutorial_6">Koppints arra a karikára, és a hal elúszik. Megoldva! Nem kell sietni: minden rejtvény megvár.</string>
     <string name="tutorial_7">A tábla feletti helynév az ikonnal megnyitja az összes feladványt.</string>
+    <string name="inspiration_entry">Az igazi folyó</string>
     <string name="tutorial_return">Vissza a játékhoz</string>
 </resources>

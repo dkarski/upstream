@@ -42,5 +42,6 @@
     <string name="tutorial_5">Şimdi ana balığı seçin. Çerçevenin dışındaki son halka çıkış yoludur.</string>
     <string name="tutorial_6">O halkaya dokunun, balık yüzüp gider. Çözüldü! Acele yok: her bulmaca sizi bekler.</string>
     <string name="tutorial_7">Tahtanın üzerindeki simgeli yer adı tüm bulmacaları açar.</string>
+    <string name="inspiration_entry">Gerçek Nehir</string>
     <string name="tutorial_return">Oyuna dön</string>
 </resources>

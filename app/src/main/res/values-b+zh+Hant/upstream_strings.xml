@@ -42,5 +42,6 @@
     <string name="tutorial_5">現在選取主角魚。框外的最後一個圓圈就是出口。</string>
     <string name="tutorial_6">點按那個圓圈，魚就會游走。解開了！不用急：每道謎題都會等你。</string>
     <string name="tutorial_7">點按盤面上方的地點名稱與圖示，可開啟所有謎題。</string>
+    <string name="inspiration_entry">真實的河流</string>
     <string name="tutorial_return">返回遊戲</string>
 </resources>

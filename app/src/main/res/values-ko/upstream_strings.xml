@@ -42,5 +42,6 @@
     <string name="tutorial_5">이제 주인공 물고기를 선택하세요. 틀 밖에 있는 마지막 동그라미가 출구입니다.</string>
     <string name="tutorial_6">그 동그라미를 누르면 물고기가 헤엄쳐 나갑니다. 풀었습니다! 서두를 필요 없습니다. 모든 퍼즐이 기다리고 있습니다.</string>
     <string name="tutorial_7">보드 위의 장소 이름과 아이콘을 누르면 모든 퍼즐이 열립니다.</string>
+    <string name="inspiration_entry">진짜 강</string>
     <string name="tutorial_return">게임으로 돌아가기</string>
 </resources>

@@ -42,5 +42,6 @@
     <string name="tutorial_5">次は主役の魚を選びます。枠の外にある最後の丸印が出口です。</string>
     <string name="tutorial_6">その丸印をタップすると、魚は泳いでいきます。クリア！急ぐ必要はありません。どのパズルも待っています。</string>
     <string name="tutorial_7">盤面の上にある場所名とアイコンをタップすると、すべてのパズルが開きます。</string>
+    <string name="inspiration_entry">本物の川</string>
     <string name="tutorial_return">ゲームに戻る</string>
 </resources>

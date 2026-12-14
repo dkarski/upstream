@@ -42,5 +42,6 @@
     <string name="tutorial_5">ตอนนี้เลือกปลาหลัก วงกลมสุดท้ายที่อยู่นอกกรอบคือทางออก</string>
     <string name="tutorial_6">แตะวงกลมนั้น แล้วปลาจะว่ายออกไป แก้ได้แล้ว ไม่ต้องรีบ ปริศนาทุกข้อรอคุณอยู่</string>
     <string name="tutorial_7">ชื่อสถานที่พร้อมไอคอนเหนือกระดานใช้เปิดปริศนาทั้งหมด</string>
+    <string name="inspiration_entry">แม่น้ำจริง</string>
     <string name="tutorial_return">กลับสู่เกม</string>
 </resources>

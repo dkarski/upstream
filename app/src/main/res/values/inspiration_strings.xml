@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Real River only. Translated into es, fr, de, it, pt, nl and cs besides en and pl; every other language
+     shows the English text. These files are written by hand, not by scripts/translate.py. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- The Real River: the illustrated note about the game’s real models (Settings). -->
+    <string name="inspiration_facts">Did you know…</string>
+    <string name="inspiration_facts_back">Back</string>
+    <string name="inspiration_position">Page %1$d of %2$d</string>
+    <string name="inspiration_route_description">A river connecting the mountains and the sea, with vimba swimming upstream.</string>
+    <string name="inspiration_europe_description">A map of Europe: Poland filled in black, with the Vistula.</string>
+    <string name="inspiration_places_description">A map of Poland with the Vistula and five places: from 1 at the river mouth to 5 in the Carpathians.</string>
+    <string name="inspiration_label_sea">Baltic Sea</string>
+    <string name="inspiration_label_river">Vistula</string>
+    <string name="inspiration_label_mountains">Carpathians</string>
+    <string name="inspiration_address">michaelfogleman.com/rush</string>
+    <string name="inspiration_credits">Maps: Natural Earth, © OpenStreetMap (ODbL). Engraving: 1909.</string>
+    <string name="inspiration_river_title">The Real River</string>
+    <string name="inspiration_river_text">The fish and plants you slide across the board also live beyond it. The world of this game is the Vistula, Poland’s longest river, and the route a fish called the vimba took for generations: from the sea to the foot of the mountains. The next pages introduce the fish and the places on the boards.</string>
+    <string name="inspiration_hero_title">A small fish upstream</string>
+    <string name="inspiration_hero_text">While designing the game, its author tried out various themes for the puzzle. Fish offered the most scope on a black-and-white screen. But moving them had to mean something. So the search began for fish that really do travel a long way upstream. It led to the Vistula, and to the vimba. If the name means nothing to you, that is no surprise.</string>
+    <string name="inspiration_certa_title">And this is the real one</string>
+    <string name="inspiration_certa_text">The vimba is a slender, silvery relative of the bream. You can tell it by its nose: fleshy and rounded, it juts out over a mouth that opens underneath. A long fin runs below its tail end. Modest for most of the year, it dresses up to spawn: the males’ backs turn dark and their cheeks turn orange.</string>
+    <string name="inspiration_journey_title">From the sea to the mountains</string>
+    <string name="inspiration_journey_text">A Vistula vimba began life on gravel in the Carpathian tributaries. Just a few centimetres long, it travelled down to the sea and grew for several years in the food-rich, slightly salty water off the river mouth. Grown up, it set off back: hundreds of kilometres upstream to the gravel rapids, where a new generation could begin.</string>
+    <string name="inspiration_poland_title">The land of the Vistula</string>
+    <string name="inspiration_poland_text">The Vistula flows through Poland, a country in Central Europe between the Baltic Sea in the north and mountains in the south.</string>
+    <string name="inspiration_places_title">Five places</string>
+    <string name="inspiration_places_text">The boards draw on five habitats along the vimba’s route. It grew up in brackish Gdańsk Bay (1). The Lower Vistula (2) is a broad current with sandbars; the Middle Vistula (3) has islands, willows and oxbow lakes. In the Foothills (4) the bed turns to gravel and the water speeds up. The cool, stony Carpathian Streams (5) were the goal.</string>
+    <string name="inspiration_neighbours_title">Who lives in the river</string>
+    <string name="inspiration_neighbours_text">The fish and plants on the boards have real models too. Swimming upstream, the vimba kept passing new neighbours, because each needs something different. Bream like slow water and muddy beds. Barbel stay over gravel in the current. Grayling and bullhead look for cool, clean water. Plants give oxygen and hiding places, and many fish lay eggs on them.</string>
+    <string name="inspiration_dam_title">The barred way</string>
+    <string name="inspiration_dam_text">For generations the vimba travelled this route. In the late 1960s the Włocławek dam barred it on the lower Vistula. The fish pass failed. The fish stopped at the concrete, and their spawning grounds lay on the other side. Later, people tried to reopen the route. Today some vimba get past the dam again, but the old journey has not fully returned.</string>
+    <string name="inspiration_thanks_title">Thank you</string>
+    <string name="inspiration_thanks_text">Upstream grows out of classic puzzles in which you slide pieces to clear the way for one of them. Warm thanks go to Michael Fogleman for preparing a collection of such puzzles and making it publicly available. The boards you solve in the game come from it.</string>
+    <string-array name="inspiration_hero_facts">
+        <item>The vimba is not the only fish that travels like this. Salmon, sea trout and sturgeon also grow up at sea and swim into rivers to spawn, that is, to lay eggs. The sea offers more food; upriver, clean gravel and fast water protect the eggs and give them oxygen.</item>
+        <item>Some fish do it the other way round, like the European eel: it grows up in rivers and lakes and breeds in the sea. Going from the sea into rivers to spawn is called anadromous migration; the opposite way, catadromous.\n\nThe eel swims about 5,000 km, sometimes far more, to the Sargasso Sea in the Atlantic. It is believed to spawn there, once in its life, and die. Currents carry the larvae towards Europe. Why there? No one knows for sure.</item>
+    </string-array>
+    <string-array name="inspiration_certa_facts">
+        <item>The vimba’s Latin name is Vimba vimba. Carl Linnaeus described the species in 1758.</item>
+        <item>It lives in rivers flowing to the Baltic (in Sweden and Finland too), the Black and Caspian Seas, and from the Elbe to the Ems by the North Sea.</item>
+        <item>It picks mostly small clams, snails and insect larvae from the bottom.</item>
+        <item>It grows to about half a metre and nearly 1.5 kg, and can live 15 years.</item>
+        <item>In Poland the female does not lay all her eggs at once, but in two or three batches in one season.</item>
+    </string-array>
+    <string-array name="inspiration_journey_facts">
+        <item>A fast river is a good place for eggs, but it offers less food than the river mouth, where young vimba can grow quickly.\n\nThe vimba cannot spawn in the sea: its eggs need fresh, flowing water. The current keeps bringing oxygen, and the stones give cover.</item>
+        <item>Vistula vimba used to return from the sea in large numbers to spawn at 6 or 7 years old. After spawning, a vimba returns to feed and can set out again in later years. From the mouth of the Vistula to the Dunajec, a Carpathian river, and back is over 1,500 km, so after a few such trips this small fish has thousands of kilometres behind it.</item>
+    </string-array>
+    <string-array name="inspiration_poland_facts">
+        <item>Almost all of Poland’s water flows to the Baltic. Rain falling on Kraków, Warsaw or Wrocław gets there by river, mostly the Vistula or the Oder.</item>
+        <item>Long ago an ice sheet covered northern Poland: a very thick layer of ice that spread from Scandinavia. As it melted, it left hills of sand and boulders, and hollows full of water. That is how Masuria and other lake districts formed.</item>
+        <item>Despite its many lakes, Poland has little fresh water. Its renewable freshwater resources average about 1,600 m³ per person a year. Below 1,700 m³ there is a risk of shortage. Croatia has almost 20 times as much renewable fresh water per person.</item>
+    </string-array>
+    <string-array name="inspiration_places_facts">
+        <item>The Vistula rises on Barania Góra in the Beskid Mountains and runs 1,022 km past Kraków, Warsaw and Toruń. It drains more than half of Poland and pours on average about a million litres a second into the sea.</item>
+        <item>The Vistula is one of Europe’s last large rivers that flow almost naturally over long stretches, especially in its middle course. It builds its own sandbars and islands, and floods move them around.</item>
+        <item>Gdańsk Bay is brackish: about five times less salty than the ocean. Here river water mixes with the sea.</item>
+    </string-array>
+    <string-array name="inspiration_neighbours_facts">
+        <item>From mountains to sea a river changes: first it is narrow, fast, cold and full of oxygen; lower down it slows, warms and carries more mud. That is why, for over a hundred years, naturalists have divided rivers into zones named after typical fish: trout, grayling, barbel and bream.</item>
+        <item>About 120 fish species live in Poland’s rivers, lakes and coastal sea, some brought in by people.\n\nMost spend their whole lives in one kind of water: freshwater fish in rivers and lakes, sea fish in salt water. Only a handful of travellers, among them salmon, sea trout, vimba, sturgeon and eel, regularly move between the two.</item>
+    </string-array>
+    <string-array name="inspiration_dam_facts">
+        <item>The dam stands at Włocławek, on the lower Vistula, about 270 km from the sea. It was built mainly to make electricity.</item>
+        <item>Above the dam the catch of vimba averaged 16 tonnes a year; once the dam was built, about 100 kg.</item>
+        <item>To save the vimba, about 50 tonnes of live fish were transported by road past the dam in 1973–1982 to reach spawning grounds and start a new generation. Several years later, catches clearly rose. Transport stopped when funding ran out.</item>
+        <item>In 2014 the fish pass, a way around the dam in low steps, was rebuilt. Twenty-four fish species use it. In one study, most tagged vimba that entered the fish pass made it through.</item>
+    </string-array>
+    <string name="inspiration_author_title">From the Author</string>
+    <string name="inspiration_author_text">I wanted to make more than a puzzle. A small fish’s journey gave me a story worth telling.\n\nI’m not a naturalist. I used scientific papers and other writing about nature. Artificial intelligence helped me find, analyse and prepare the material.\n\nSpot a mistake or have a river story, knowledge or illustrations to share? Please write. I have ideas for an illustrated nature album, new puzzles and habitats. I’d love to develop the game with others and spark curiosity about nature, especially in children.</string>
+    <string name="inspiration_author_contact">Contact the Author</string>
+</resources>

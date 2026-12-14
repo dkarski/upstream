@@ -42,5 +42,6 @@
     <string name="tutorial_5">Veldu nú aðalfiskinn. Síðasti hringurinn, utan rammans, er leiðin út.</string>
     <string name="tutorial_6">Ýttu á þann hring og fiskurinn syndir burt. Leyst! Það liggur ekkert á: hver þraut bíður eftir þér.</string>
     <string name="tutorial_7">Heiti staðarins með tákninu fyrir ofan borðið opnar allar þrautirnar.</string>
+    <string name="inspiration_entry">Raunverulega áin</string>
     <string name="tutorial_return">Til baka í leikinn</string>
 </resources>

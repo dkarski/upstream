@@ -42,5 +42,6 @@
     <string name="tutorial_5">Agora selecione o peixe principal. O último círculo, fora da moldura, é a saída.</string>
     <string name="tutorial_6">Toque nesse círculo e o peixe vai-se embora a nadar. Resolvido! Não há pressa: cada puzzle espera por si.</string>
     <string name="tutorial_7">O nome do lugar com o ícone acima do tabuleiro abre todos os puzzles.</string>
+    <string name="inspiration_entry">O rio verdadeiro</string>
     <string name="tutorial_return">Voltar ao jogo</string>
 </resources>

@@ -42,5 +42,6 @@
     <string name="tutorial_5">Nüüd vali põhikala. Viimane rõngas, väljaspool raami, on väljapääs.</string>
     <string name="tutorial_6">Puuduta seda rõngast ja kala ujub minema. Lahendatud! Kiiret pole: iga mõistatus ootab sind.</string>
     <string name="tutorial_7">Koha nimi koos ikooniga laua kohal avab kõik mõistatused.</string>
+    <string name="inspiration_entry">Päris jõgi</string>
     <string name="tutorial_return">Tagasi mängu</string>
 </resources>
